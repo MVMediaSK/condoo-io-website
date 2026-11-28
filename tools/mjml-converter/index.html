@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0E1A2B">
+<title>MJML Converter – E-Mail-HTML in MJML umwandeln · condooOS</title>
+<meta name="description" content="Wandle E-Mail-HTML aus Stripo, Mailchimp und Co. kostenlos in sauberes, geprüftes MJML um – passend für MJML-Builder, mit Vorschau für Desktop und Handy.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/space-grotesk-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/fonts.css?v=556a7a80">
+<link rel="stylesheet" href="/assets/site/basis.css?v=949a5a1c">
+<link rel="stylesheet" href="/assets/site/seiten.css?v=05d62c21">
+<script src="/assets/site/site.js?v=d70676bd" defer></script><script src="/assets/site/motion.js?v=f7531816" defer></script>
+<link rel="stylesheet" href="/tools/dns-check/dns.css?v=84d0cdf6">
+<link rel="stylesheet" href="/tools/mjml-converter/mj.css?v=4df11611">
+<script src="/tools/mjml-converter/mjml-browser-4.15.3.js?v=e42d7f13" defer></script>
+<script src="/tools/mjml-converter/mj.js?v=b5155396" defer></script>
+<link rel="stylesheet" href="/assets/site/motion.css?v=0a2bcaab">
+<link rel="stylesheet" href="/assets/site/footer.css?v=1cc7069b">
+<!--#seo h=b2d39b08cd d=2026-11-28-->
+<link rel="canonical" href="https://condoo.io/tools/mjml-converter/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="condooOS">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://condoo.io/tools/mjml-converter/">
+<meta property="og:title" content="MJML Converter – E-Mail-HTML in MJML umwandeln · condooOS">
+<meta property="og:description" content="Wandle E-Mail-HTML aus Stripo, Mailchimp und Co. kostenlos in sauberes, geprüftes MJML um – passend für MJML-Builder, mit Vorschau für Desktop und Handy.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MJML Converter – E-Mail-HTML in MJML umwandeln · condooOS">
+<meta name="twitter:description" content="Wandle E-Mail-HTML aus Stripo, Mailchimp und Co. kostenlos in sauberes, geprüftes MJML um – passend für MJML-Builder, mit Vorschau für Desktop und Handy.">
+<meta property="og:image" content="https://condoo.io/assets/og/condooos-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="condooOS – Die All-in-One für Europa">
+<meta name="twitter:image" content="https://condoo.io/assets/og/condooos-share.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://condoo.io/#org","name":"condoo Systems OOD","brand":{"@type":"Brand","name":"condooOS"},"url":"https://condoo.io/","logo":"https://condoo.io/assets/icons/icon-512.png","email":"kontakt@condoo.systems","vatID":"BG207078733","sameAs":["https://www.youtube.com/@condooOS","https://www.facebook.com/condoo.os"],"address":{"@type":"PostalAddress","streetAddress":"Rilski Manastir 68","postalCode":"9022","addressLocality":"Varna","addressCountry":"BG"}},{"@type":"WebPage","@id":"https://condoo.io/tools/mjml-converter/","url":"https://condoo.io/tools/mjml-converter/","name":"MJML Converter – E-Mail-HTML in MJML umwandeln · condooOS","description":"Wandle E-Mail-HTML aus Stripo, Mailchimp und Co. kostenlos in sauberes, geprüftes MJML um – passend für MJML-Builder, mit Vorschau für Desktop und Handy.","inLanguage":"de","isPartOf":{"@id":"https://condoo.io/#web"},"dateModified":"2026-11-28","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"condooOS","item":"https://condoo.io/"},{"@type":"ListItem","position":2,"name":"MJML Converter","item":"https://condoo.io/tools/mjml-converter/"}]}}]}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<!--#kopf-->
+<header class="nav" id="top">
+  <div class="nav-in">
+    <a href="/" class="nav-brand" aria-label="condooOS Startseite"><img src="/assets/condooos-logo.svg" alt="condooOS" width="150" height="44"></a>
+    <nav class="nav-links" id="nav" aria-label="Hauptnavigation">
+      <a href="/features/">Funktionen</a>
+      <a href="/warum/">Warum condooOS?</a>
+      <a href="/fuer-wen/">Für wen?</a>
+      <a href="/dsgvo/">DSGVO</a>
+      <a href="/preise/">Preise</a>
+      <a href="https://app.condoo.io" class="nav-login-m">Login</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="https://app.condoo.io" class="nav-login">Login</a>
+      <a href="/checkout-complete" class="btn btn-sm">10 Tage testen</a>
+      <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!--/kopf-->
+
+<main id="main">
+
+<div class="dc mj">
+<section class="dc-hero">
+  <div class="dc-wrap">
+    <p class="dc-kicker"><a href="/tools/">Tools</a> <span aria-hidden="true">/</span> MJML Converter</p>
+    <h1>Dein E-Mail-HTML. <span class="grad">Sauberes MJML.</span></h1>
+    <p class="dc-sub">Füge Deine Mail aus Stripo, Mailchimp oder einem anderen Editor ein. Du bekommst geprüftes MJML, das direkt in Deinen MJML-Builder passt.</p>
+  </div>
+</section>
+<section class="dc-results">
+  <div class="dc-wrap mj-grid">
+    <div class="mj-col">
+      <section class="mj-card" aria-labelledby="mj-in-title">
+        <div class="mj-head">
+          <h2 id="mj-in-title"><span id="mj-in-label">HTML einfügen</span></h2>
+          <div class="mj-seg" role="group" aria-label="Modus">
+            <button type="button" id="mj-mode-convert" aria-pressed="true">HTML → MJML</button>
+            <button type="button" id="mj-mode-repair" aria-pressed="false">MJML reparieren</button>
+          </div>
+        </div>
+        <textarea id="mj-input" spellcheck="false" aria-labelledby="mj-in-title" placeholder="Füge hier Dein E-Mail-HTML ein …"></textarea>
+        <div class="mj-meta">
+          <span>Erkennt HTML aus Stripo, Mailchimp und Co.</span>
+          <span><span class="mj-count" id="mj-in-size"></span> · <button type="button" class="mj-link" id="mj-clear">Leeren</button></span>
+        </div>
+        <label class="dc-label" for="mj-extra" style="margin:0">Zusatzwunsch <small style="font-weight:400;color:var(--dc-muted)">(optional)</small></label>
+        <input class="mj-extra" id="mj-extra" type="text" maxlength="300" placeholder="z. B. „Text 17px, Buttons grün“" autocomplete="off">
+        <div class="mj-run-row">
+          <button type="button" class="dc-btn" id="mj-run"><span id="mj-run-label">Umwandeln</span></button>
+          <button type="button" class="mj-btn" id="mj-stop" hidden>Stopp</button>
+        </div>
+        <p class="mj-note">Zur Umwandlung schicken wir den Inhalt Deiner Mail an unseren KI-Anbieter Anthropic. Wir speichern ihn nicht. Füge bitte keine echten Kundendaten ein. <a href="/datenschutz/#mjml">Mehr dazu</a></p>
+      </section>
+
+      <section class="mj-card" aria-labelledby="mj-check-title">
+        <h2 id="mj-check-title">Prüfung</h2>
+        <p class="mj-status" id="mj-status" data-state="idle" aria-live="polite"><span class="mj-dot" aria-hidden="true"></span><span id="mj-status-text">Starte eine Umwandlung, um das Prüfergebnis zu sehen.</span></p>
+        <div class="mj-checks" id="mj-checks"></div>
+        <ul class="mj-rules" aria-label="Was automatisch beachtet wird">
+          <li>Offizieller MJML-Validator. Findet er Fehler, wird automatisch nachgebessert.</li>
+          <li>Builder-Regeln: Bilder und Buttons in eigener Zeile, ein Textblock pro Absatz, alle Angaben direkt am Block.</li>
+          <li>Texte, Links und Platzhalter wie {{contact.first_name}} bleiben unverändert.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="mj-card" aria-label="Ergebnis">
+      <div class="mj-head">
+        <div class="mj-tabs" role="tablist" aria-label="Ansicht">
+          <button type="button" role="tab" id="mj-tab-code" aria-selected="true">MJML-Code</button>
+          <button type="button" role="tab" id="mj-tab-preview" aria-selected="false">Vorschau</button>
+        </div>
+        <div class="mj-tools">
+          <div class="mj-seg" id="mj-devices" role="group" aria-label="Gerät" hidden>
+            <button type="button" id="mj-dev-desktop" aria-pressed="true">Desktop</button>
+            <button type="button" id="mj-dev-mobile" aria-pressed="false">Handy</button>
+          </div>
+          <button type="button" class="mj-btn" id="mj-copy">Kopieren</button>
+          <button type="button" class="mj-btn" id="mj-save">.mjml speichern</button>
+        </div>
+      </div>
+      <div class="mj-empty" id="mj-empty" hidden>
+        <b>Dein MJML erscheint hier.</b>
+        <p>Füge links Dein HTML ein und klick auf „Umwandeln“. <button type="button" class="mj-link" id="mj-load-example">Beispiel laden</button></p>
+      </div>
+      <textarea id="mj-output" spellcheck="false" aria-label="MJML-Ergebnis"></textarea>
+      <div class="mj-preview" id="mj-preview" data-device="desktop" hidden>
+        <iframe id="mj-frame" title="Vorschau der E-Mail" sandbox="allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+      </div>
+    </section>
+  </div>
+</section>
+</div>
+<script type="text/plain" id="mj-ex-html"><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office">
+  <head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <meta name="x-apple-disable-message-reformatting">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta content="telephone=no" name="format-detection">
+    <title></title>
+    <!--[if (mso 16)]>
+    <style type="text/css">
+    a {text-decoration: none;}
+    </style>
+    <![endif]-->
+    <!--[if gte mso 9]><style>sup { font-size: 100% !important; }</style><![endif]-->
+  </head>
+  <body class="body">
+    <div dir="ltr" class="es-wrapper-color">
+      <!--[if gte mso 9]>
+ <v:background xmlns:v="urn:schemas-microsoft-com:vml" fill="t">
+   <v:fill type="tile"  color="#fbfbfb" ></v:fill>
+ </v:background>
+<![endif]-->
+      <table width="100%" cellspacing="0" cellpadding="0" class="es-wrapper">
+        <tbody>
+          <tr>
+            <td valign="top" class="esd-email-paddings">
+              <table cellspacing="0" cellpadding="0" align="center" class="esd-header-popover es-header">
+                <tbody>
+                  <tr>
+                    <td align="center" class="esd-stripe">
+                      <table width="600" cellspacing="0" cellpadding="0" bgcolor="#ffffff" align="center" class="es-header-body">
+                        <tbody>
+                          <tr>
+                            <td align="left" class="esd-structure es-p30">
+                              <table cellspacing="0" cellpadding="0" align="right" class="es-right">
+                                <tbody>
+                                  <tr>
+                                    <td width="540" align="left" class="esd-container-frame">
+                                      <table width="100%" cellspacing="0" cellpadding="0">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" height="10" class="esd-block-spacer" style="font-size: 0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+              <table cellspacing="0" cellpadding="0" align="center" class="es-content">
+                <tbody>
+                  <tr>
+                    <td align="center" class="esd-stripe">
+                      <table width="600" cellspacing="0" cellpadding="0" bgcolor="transparent" align="center" class="es-content-body" style="background-color: transparent">
+                        <tbody>
+                          <tr>
+                            <td align="left" bgcolor="#ffffff" class="esd-structure es-p30 es-m-p0b" style="border-radius: 30px 30px 0 0; background-color: #ffffff">
+                              <table width="100%" cellspacing="0" cellpadding="0">
+                                <tbody>
+                                  <tr>
+                                    <td width="540" valign="top" align="center" class="esd-container-frame">
+                                      <table width="100%" cellspacing="0" cellpadding="0">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" height="180" class="esd-block-image es-p40b es-m-p20b h-auto" style="font-size: 0">
+                                              <a target="_blank" href="https://condoo.io">
+                                                <img src="https://fmbovvc.stripocdn.email/content/guids/CABINET_f52665b88b19687a5876d52a1d7354d81cdf2138e3dac0ba2427ef5a66e934da/images/condooosemailheader.png" alt="condooOS Logo" height="180" title="condooOS Logo" class="esd-gen-image adapt-img">
+                                              </a>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" esd-text-align="left" class="esd-block-text">
+                                              <p>
+                                                Hi {{contact.first_name}}, willkommen bei condooOS
+                                              </p>
+                                              <p>
+                                                <br>Du hast Dich nicht für das nächste einzelne Tool entschieden. Du hast Dich für einen Ort entschieden, an dem Dein Marketing, Deine Kontakte, Termine, Kommunikation und Automationen endlich zusammenlaufen können.
+                                              </p>
+                                              <p>
+                                                <br>Und das Beste: Dein Zugang ist bereits aktiv. Deine Karte ist hinterlegt, Du musst nichts mehr freischalten und kannst direkt loslegen.
+                                              </p>
+                                              <p>
+                                                <br>Bitte versuche heute nicht, jede Funktion auf einmal zu verstehen. Das wäre ungefähr so, als würdest Du in ein neues Haus ziehen und sofort jede Schublade perfekt sortieren wollen. Wir gehen die nächsten Tage gemeinsam Schritt für Schritt durch die Dinge, die Dir wirklich Zeit sparen und Kunden bringen können.
+                                              </p>
+                                              <p>
+                                                <br>Dein einziger Auftrag für heute: Logge Dich ein, schau Dich kurz um und mach condooOS zu Deinem neuen Zuhause für Dein Business.
+                                              </p>
+                                              <p>
+                                                <br>Jetzt bei condooOS einloggen und das Onboarding aufrufen:<br><a target="_blank" href="https://app.condoo.io/quick-start" style="color: #2563eb">https://app.condoo.io/quick-start</a>
+                                              </p>
+                                              <p>
+                                                <br>Damit Du jederzeit weißt, wo Du weitermachen kannst:<br>- <a target="_blank" href="https://my.condoo.community/communities/groups/condooos/home?invite=6ab595d6dca5b01ef553e3bf" style="color: #2563eb">[Zur condooOS Community]</a> – Austausch, Ideen und Updates<br>- <a target="_blank" href="https://app.condoo.io/quick-start" style="color: #2563eb">[Willkommensvideo ansehen]</a> – Dein schneller Überblick zum Start
+                                              </p>
+                                              <p>
+                                                <br>Morgen räumen wir erst einmal auf – damit Du endlich wieder Überblick hast.
+                                              </p>
+                                              <p>
+                                                <br>Marco & das condooOS Team
+                                              </p>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+              <table cellspacing="0" cellpadding="0" align="center" class="es-content">
+                <tbody>
+                  <tr>
+                    <td align="center" bgcolor="transparent" class="esd-stripe">
+                      <table width="600" cellpadding="0" cellspacing="0" bgcolor="transparent" align="center" class="es-content-body" style="background-color: transparent">
+                        <tbody>
+                          <tr>
+                            <td class="es-p30b">
+                              <table width="600" bgcolor="#ffffff" style="border-radius: 0 0 30px 30px; border-collapse: separate; background-color: #ffffff">
+                                <tr>
+                                  <td align="left" class="esd-structure es-p30r es-p30l es-p50b">
+                                    <table cellspacing="0" width="100%" cellpadding="0">
+                                      <tbody>
+                                        <tr>
+                                          <td align="left" width="540" class="esd-container-frame">
+                                            <table width="540" cellpadding="0" cellspacing="0" role="presentation">
+                                              <tbody>
+                                                <tr>
+                                                  <td align="center" class="esd-block-button">
+                                                    <!--[if mso]><a href="https://app.condoo.io/quick-start/" target="_blank" hidden>
+	<v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" esdevVmlButton href="https://app.condoo.io/quick-start/" style="height:41px; v-text-anchor:middle; width:212px" arcsize="50%" stroke="f"   fillcolor="#2563eb">
+		<w:anchorlock></w:anchorlock>
+		<center style='color:#ffffff; font-family:-apple-system, "system-ui", Aptos, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size:15px; font-weight:400; line-height:15px;  mso-text-raise:1px'>Onboarding öffnen</center>
+	</v:roundrect></a>
+<![endif]-->
+                                                    <!--[if !mso]><!-- -->
+                                                    <span class="es-button-border" style="background: #2563eb"> <a href="https://app.condoo.io/quick-start/" target="_blank" class="es-button" style="background: #2563eb; mso-border-alt: 10px solid #2563eb">
+                                                        Onboarding öffnen
+                                                      </a> </span>
+                                                    <!--<![endif]-->
+                                                  </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+              <table cellspacing="0" cellpadding="0" align="center" class="esd-footer-popover es-footer">
+                <tbody>
+                  <tr>
+                    <td align="center" class="esd-stripe">
+                      <table width="600" cellspacing="0" cellpadding="0" bgcolor="#ffffff" align="center" class="es-footer-body">
+                        <tbody>
+                          <tr>
+                            <td align="left" class="esd-structure es-p30r es-p30b es-p30l">
+                              <table cellspacing="0" cellpadding="0" align="right" class="es-right">
+                                <tbody>
+                                  <tr>
+                                    <td width="540" align="left" class="esd-container-frame">
+                                      <table width="100%" cellspacing="0" cellpadding="0">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" esd-text-align="center" class="esd-block-text es-text-4635">
+                                              <p class="es-text-mobile-size-10" style="font-size: 10px">
+                                                Du erhältst diese E-Mail als Nutzer von condooOS, der All-In-One Plattform für Europa. Dies ist Deine ganz persönliche Onboarding Serie. Du kannst Dich natürlich wieder austragen, aber dann können wir Dich nicht auf Deiner Reise mit condooOS begleiten.
+                                              </p>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
+</script>
+<script type="text/plain" id="mj-ex-mjml"><mjml>
+  <mj-head>
+    <mj-title>Willkommen bei condooOS</mj-title>
+  </mj-head>
+
+  <mj-body background-color="#f2f5fa" width="600px">
+
+    <!-- Abstand oben -->
+    <mj-section padding="0">
+      <mj-column padding="0">
+        <mj-spacer height="40px" />
+      </mj-column>
+    </mj-section>
+
+    <!-- Headerbild (allein in eigener Zeile) -->
+    <mj-section background-color="#ffffff" border-radius="30px 30px 0 0" padding="30px 30px 40px 30px">
+      <mj-column padding="0">
+        <mj-image src="https://fmbovvc.stripocdn.email/content/guids/CABINET_f52665b88b19687a5876d52a1d7354d81cdf2138e3dac0ba2427ef5a66e934da/images/condooosemailheader.png" href="https://condoo.io" alt="condooOS Logo" title="condooOS Logo" padding="0" />
+      </mj-column>
+    </mj-section>
+
+    <!-- Inhalt -->
+    <mj-section background-color="#ffffff" padding="0 30px">
+      <mj-column padding="0">
+        <mj-text font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16px" line-height="26px" color="#333333" align="left" padding="0 0 20px 0">Hi {{contact.first_name}}, willkommen bei condooOS</mj-text>
+        <mj-text font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16px" line-height="26px" color="#333333" align="left" padding="0 0 20px 0">Du hast Dich nicht für das nächste einzelne Tool entschieden. Du hast Dich für einen Ort entschieden, an dem Dein Marketing, Deine Kontakte, Termine, Kommunikation und Automationen endlich zusammenlaufen können.</mj-text>
+        <mj-text font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16px" line-height="26px" color="#333333" align="left" padding="0 0 20px 0">Und das Beste: Dein Zugang ist bereits aktiv. Deine Karte ist hinterlegt, Du musst nichts mehr freischalten und kannst direkt loslegen.</mj-text>
+        <mj-text font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16px" line-height="26px" color="#333333" align="left" padding="0 0 20px 0">Bitte versuche heute nicht, jede Funktion auf einmal zu verstehen. Das wäre ungefähr so, als würdest Du in ein neues Haus ziehen und sofort jede Schublade perfekt sortieren wollen. Wir gehen die nächsten Tage gemeinsam Schritt für Schritt durch die Dinge, die Dir wirklich Zeit sparen und Kunden bringen können.</mj-text>
+        <mj-text font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16px" line-height="26px" color="#333333" align="left" padding="0 0 20px 0">Dein einziger Auftrag für heute: Logge Dich ein, schau Dich kurz um und mach condooOS zu Deinem neuen Zuhause für Dein Business.</mj-text>
+        <mj-text font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16px" line-height="26px" color="#333333" align="left" padding="0 0 20px 0">Jetzt bei condooOS einloggen und das Onboarding aufrufen:<br /><a href="https://app.condoo.io/quick-start" target="_blank" style="color:#2563eb; text-decoration:underline;">https://app.condoo.io/quick-start</a></mj-text>
+        <mj-text font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16px" line-height="26px" color="#333333" align="left" padding="0 0 20px 0">Damit Du jederzeit weißt, wo Du weitermachen kannst:<br />– <a href="https://my.condoo.community/communities/groups/condooos/home?invite=6ab595d6dca5b01ef553e3bf" target="_blank" style="color:#2563eb; text-decoration:underline;">Zur condooOS Community</a> – Austausch, Ideen und Updates<br />– <a href="https://app.condoo.io/quick-start" target="_blank" style="color:#2563eb; text-decoration:underline;">Willkommensvideo ansehen</a> – Dein schneller Überblick zum Start</mj-text>
+        <mj-text font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16px" line-height="26px" color="#333333" align="left" padding="0 0 20px 0">Morgen räumen wir erst einmal auf – damit Du endlich wieder Überblick hast.</mj-text>
+        <mj-text font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16px" line-height="26px" color="#333333" align="left" padding="4px 0 32px 0">Marco &amp; das condooOS Team</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Button -->
+    <mj-section background-color="#ffffff" border-radius="0 0 30px 30px" padding="0 30px 50px 30px">
+      <mj-column padding="0">
+        <mj-button href="https://app.condoo.io/quick-start/" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" background-color="#2563eb" color="#ffffff" font-size="16px" font-weight="600" line-height="20px" border-radius="24px" inner-padding="14px 32px" padding="0" align="center">Onboarding öffnen</mj-button>
+      </mj-column>
+    </mj-section>
+
+    <!-- Footer -->
+    <mj-section padding="24px 30px 40px 30px">
+      <mj-column padding="0">
+        <mj-text font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11px" line-height="17px" color="#8a8f98" align="center" padding="0">Du erhältst diese E-Mail als Nutzer von condooOS, der All-In-One Plattform für Europa. Dies ist Deine ganz persönliche Onboarding Serie. Du kannst Dich natürlich wieder austragen, aber dann können wir Dich nicht auf Deiner Reise mit condooOS begleiten.</mj-text>
+      </mj-column>
+    </mj-section>
+
+  </mj-body>
+</mjml>
+</script>
+
+</main>
+
+<!--#fuss-->
+<footer class="foot ft">
+  <div class="ft-in">
+    <div class="ft-top">
+      <p class="ft-claim">Dein Business. Ein System.<br><span>Ohne Tool-Chaos.</span></p>
+      <div class="ft-cta"><a class="ft-btn" href="/checkout-complete">10 Tage kostenlos testen <span aria-hidden="true">→</span></a><a class="ft-ghost" href="https://app.condoo.io">Login</a></div>
+    </div>
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a href="/" aria-label="condooOS Startseite"><img src="/assets/condooos-logo-light.svg" alt="condooOS – Built for Europe" width="168" height="49" loading="lazy"></a>
+        <p>Die All-in-One für Europa. Websites, CRM, Kommunikation, Automationen und Kurse in einem System – mit Servern in Frankfurt.</p>
+        <a class="ft-status" href="https://status.condoo.io" target="_blank" rel="noopener"><i aria-hidden="true"></i>Systemstatus ansehen <span aria-hidden="true">↗</span></a>
+      </div>
+      <nav aria-label="Produkt"><b>Produkt</b><a href="/features/">Funktionen</a><a href="/ki-website-builder/">KI-Website-Builder</a><a href="/preise/">Preise</a><a href="/fuer-wen/">Für wen?</a><a href="/warum/">Warum condooOS?</a></nav>
+      <nav aria-label="Vergleiche und Umstieg"><b>Vergleiche &amp; Umstieg</b><a href="/highlevel-alternative/">condooOS vs. HighLevel</a><a href="/builderall-alternative/">condooOS vs. Builderall</a><a href="/simvoly-alternative/">condooOS vs. Simvoly</a><a href="/highlevel-alternative/#umzug">Kostenlose Umzugshilfe</a><a href="/dsgvo/">DSGVO &amp; Datenschutz</a></nav>
+      <nav aria-label="Hilfe und Ressourcen"><b>Hilfe &amp; Ressourcen</b><a href="https://app.condoo.io/help-centre.html?lang=de" target="_blank" rel="noopener">Hilfe-Center <span aria-hidden="true">↗</span></a><a href="https://status.condoo.io" target="_blank" rel="noopener">Systemstatus <span aria-hidden="true">↗</span></a><a href="/changelog/">Changelog</a><a href="/gebuehren/">Gebühren</a><a href="/tools/">Kostenlose Tools</a><a href="/warum/#persoenlich">Persönlicher Support</a><a href="/kontakt/">Kontakt</a></nav>
+      <nav aria-label="Partner"><b>Partner</b><a href="/reseller/">Reseller</a><a href="/whitelabel/">Whitelabel</a><a href="/affiliate-programm/">Affiliate-Programm</a><a href="/condoo-paws/">condoo.Paws</a></nav>
+      <nav aria-label="Rechtliches"><b>Rechtliches</b><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a><a href="/avv/">AVV</a><a href="/nutzungsbedingungen/">Nutzungsbedingungen</a><a href="/affiliate-agb/">Affiliate-AGB</a><a href="/agb-reseller/">Reseller &amp; Whitelabel</a></nav>
+    </div>
+    <div class="ft-bottom"><span>© 2026 condoo Systems OOD · Varna, Bulgarien</span><span class="ft-badges"><span>Server in Frankfurt</span><span>DSGVO-ready</span><span class="mono">Built for Europe ✦</span></span></div>
+  </div>
+</footer>
+<script src="/assets/site/partner-zuordnung.js?v=a2d5a93e" defer></script>
+<!--/fuss-->
+</body>
+</html>
