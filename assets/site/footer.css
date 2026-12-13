@@ -22,6 +22,12 @@ footer.ft a{color:inherit;text-decoration:none}
 .ft-status:hover{border-color:var(--ft-mint)}
 .ft-status i{width:8px;height:8px;border-radius:50%;background:var(--ft-mint);box-shadow:0 0 0 0 #68D2BF88;animation:ftPulse 2s ease-out infinite}
 @keyframes ftPulse{to{box-shadow:0 0 0 7px #68D2BF00}}
+.ft-kontakt{display:flex;align-items:center;flex-wrap:wrap;gap:14px 18px}
+.ft-kontakt .ft-status{align-self:center}
+.ft-social{display:flex;align-items:center;gap:6px;margin-left:-7px}
+.ft-social a{display:grid;place-items:center;width:44px;height:44px;transition:transform .2s ease,filter .2s ease}
+.ft-social svg{display:block;width:30px;height:30px}
+.ft-social a:hover{transform:translateY(-3px);filter:brightness(1.12)}
 .ft-grid nav{display:flex;flex-direction:column;gap:9px;min-width:0}
 .ft-grid nav b{margin-bottom:6px;font:600 11.5px/1.3 ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ft-dim)}
 .ft-grid nav a{color:var(--ft-text);transition:color .2s;hyphens:manual;-webkit-hyphens:manual}
@@ -40,4 +46,4 @@ footer.ft a:focus-visible{outline:2px solid var(--ft-mint);outline-offset:3px;bo
   .ft-grid{grid-template-columns:1fr 1fr;gap:30px 20px}
   .ft-bottom{flex-direction:column;align-items:flex-start}
 }
-@media (prefers-reduced-motion:reduce){.ft-status i{animation:none}.ft-btn{transition:none}}
+@media (prefers-reduced-motion:reduce){.ft-status i{animation:none}.ft-btn,.ft-social a{transition:none}.ft-social a:hover{transform:none}}
