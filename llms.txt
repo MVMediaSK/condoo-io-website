@@ -17,7 +17,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - Begleitung: deutschsprachiger Support per Ticketsystem, über 1.000 Hilfeartikel auf Deutsch, Community mit zwei Live-Calls pro Woche (dienstags und donnerstags), kostenlose Live-Workshops
 - Zielgruppen: Agenturen, Coaches und Berater, Dienstleister und KMU, Online-Unternehmer
 
-## Funktionen (23 Bereiche, alle in Complete)
+## Funktionen (30 Bereiche, alle in Complete)
 
 - KI Page- & Funnel-Builder: Websites, Funnels und Landingpages per Prompt oder aus hunderten Design-Blöcken und Seitenvorlagen; jede KI-Seite zu 100 % per Drag & Drop oder im Code bearbeitbar
 - Formularbuilder & Umfragen; Onlineshop, Checkouts, Upsells & Gutscheine; Angebote & Rechnungen; Abonnementverwaltung
@@ -26,13 +26,23 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - E-Mail-Marketing & Broadcasts, Reporting & Analytics, eigenes Affiliate-Programm
 - Automationen & Workflows, KI-Agenten, Livechat & KI-Chatbots
 - Onlinekurse & Videohosting, Memberbereiche & Communities, Webinarplattform, Quizze & Zertifikate, Mediathek
-- Angekündigt (noch nicht verfügbar): Social Media Planner, Reputationsmanagement, E-Signatur
+- Social Media Planner, Reputationsmanagement (Bewertungen), E-Signatur
+- KI-Agenten per Chat und Voice (über 70 Sprachen) auf allen verbundenen Kanälen (WhatsApp, Facebook, Instagram, Webchat, SMS, E-Mail, Telefon)
+- Double-Opt-in als eigener Workflow-Schritt mit Weg für bestätigt / nicht bestätigt; Opt-in-Listen, Opt-out-Wörter, Einwilligungs-Export
+- Eigene Affiliate-Programme: Programme, Provisionen, Partner-Portal, Werbemittel, Auszahlungen
+- Screen Recorder (Bildschirm & Mikrofon) für Support, Anleitungen und Kurse
+- Whitelabel: eigener KI-Assistent mit eigenem Namen für die Nutzer der Unterkonten
+- Posteingang mit 14 Kanälen: E-Mail, SMS, WhatsApp privat & Business, Messenger, Instagram, Android-SMS, iMessage, Telegram, Slack, Telefon, Live-Chat, Team-Chat, API
+- Telefonsystem (eigene Nummern kaufen, Anrufverlauf), Domains & E-Mail-Postfächer über condoo Hosting
+- Blueprints & Schnellstart, Konto-Importer, condooOS-App fürs Handy, Whiteboard, Tracking-Links, gespeicherte Antworten, Google Sheets, API & eigene Apps
+- Rollen & Berechtigungen: pro Funktion Lesen/Erstellen/Ändern/Löschen in 25 Bereichen, Abteilungen, Audit-Protokolle
+- Whitelabel & Reseller: eigene Pläne mit Funktionsschaltern pro Plan, Aufschläge auf Nutzung, Unterkonten, eigene Domain und Branding
 
 ## Seiten
 
 - [Startseite](https://condoo.io/): Überblick über condooOS
 - [Preise](https://condoo.io/preise/): Plan Complete, weitere Accounts, Nutzungsguthaben
-- [Funktionen](https://condoo.io/features/): alle 23 Funktionsbereiche im Detail
+- [Funktionen](https://condoo.io/features/): alle 30 Funktionsbereiche im Detail
 - [KI-Website-Builder](https://condoo.io/ki-website-builder/): Seiten per Prompt bauen, klonen und per Drag & Drop bearbeiten
 - [Für wen](https://condoo.io/fuer-wen/): Agenturen, Coaches, Dienstleister, Online-Unternehmer
 - [Warum condooOS](https://condoo.io/warum/): Community, Support, Onboarding
