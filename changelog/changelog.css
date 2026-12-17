@@ -58,3 +58,15 @@
   .cl-count{margin-left:0}
   .cl-stats b{font-size:17px}
 }
+
+/* Ganze Changelog-Seite in Space Grotesk */
+main#main,main#main *:not(svg):not(path){font-family:var(--display)!important}
+main#main .cl-search input,main#main .cl-months button{font-family:var(--display)!important}
+/* Handy: Tageseinträge gut lesbar */
+@media (max-width:560px){
+  .cl-topic h3{font-size:18px;line-height:1.3}
+  .cl-topic p,.cl-topic li{font-size:16px!important;line-height:1.7;letter-spacing:0}
+  .cl-date small{font-size:14px}
+  .cl-date small.mono,.cl-new{font-size:11px}
+  .cl-months button{font-size:15px}
+}
