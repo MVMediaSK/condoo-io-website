@@ -1,0 +1,67 @@
+/* Wichtel-Werkstatt auf der Startseite, gilt nur mit <html class="xmas"> (Enddatum steht im Kopf der index.html) */
+.xmas .hero-head{margin-bottom:166px}
+.wk{--w:72px;--s:150px;position:absolute;z-index:3;left:calc(32px + 2.5%);right:calc(32px + 2.5%);bottom:calc(100% - 3px);height:150px;pointer-events:none}
+.wk svg{display:block;width:100%;height:auto;overflow:visible;fill:none}
+.wk-haube{position:absolute;z-index:2;left:-5px;top:-11px;width:calc(100% + 10px)!important;height:26px!important;pointer-events:none;filter:drop-shadow(0 3px 4px #1D3B7A26)}
+
+/* Bühne: unten abgeschnitten, damit die Wichtel hinter dem Fenster auftauchen */
+.wk-buehne{position:absolute;inset:0;clip-path:inset(-160px -80px 0 -80px)}
+.wi{position:absolute;bottom:0;left:0;width:var(--w);z-index:2;pointer-events:auto;cursor:pointer}
+.wi-in{position:relative;translate:0 190px}
+.wi.steht .wi-in{translate:0 0}
+.wi g,.wi path,.wi circle,.wi ellipse{transform-box:view-box}
+.wi .hoch{opacity:0}
+.wi.traegt .hoch,.wi.jubelt .hoch{opacity:1}
+.wi.traegt .runter,.wi.jubelt .runter{opacity:0}
+.wi .bein{transform-origin:40px 92px}
+.wi.geht .bein.l{animation:wk-schritt .42s ease-in-out infinite alternate}
+.wi.geht .bein.r{animation:wk-schritt .42s ease-in-out infinite alternate-reverse}
+@keyframes wk-schritt{from{transform:rotate(24deg)}to{transform:rotate(-24deg)}}
+.wi.geht .wi-k{animation:wk-wippen .42s ease-in-out infinite alternate}
+@keyframes wk-wippen{from{transform:translateY(0) rotate(-2.5deg)}to{transform:translateY(-5px) rotate(2.5deg)}}
+.wi-k{transform-origin:50% 100%}
+.wi .zipfel{transform-origin:40px 26px;animation:wk-zipfel 1.7s ease-in-out infinite alternate}
+@keyframes wk-zipfel{from{transform:rotate(-5deg)}to{transform:rotate(7deg)}}
+.wi .augen{transform-origin:40px 55px;animation:wk-blinzeln 4.3s infinite}
+.wi:nth-child(2n) .augen{animation-delay:-1.7s}
+@keyframes wk-blinzeln{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+
+/* Die Tools */
+.wk-tool{position:absolute;left:50%;bottom:82%;translate:-50% 0;display:flex;align-items:center;gap:7px;white-space:nowrap;padding:7px 11px 7px 7px;border-radius:10px;background:#fff;border:1px solid #D5DEEA;box-shadow:0 8px 16px -8px #0E1A2B55;font:600 13px/1 var(--display);color:var(--ink)}
+.wk-tool i{flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:6px;background:var(--c)}
+.wk-tool svg{width:14px;height:14px;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wk-tool.fliegt{left:0;top:0;bottom:auto;translate:none;z-index:2}
+
+/* Der Sack */
+.sack{position:absolute;right:8%;bottom:0;width:var(--s);aspect-ratio:160/156;padding:0;pointer-events:auto;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:40% 40% 12px 12px}
+.sack-hinten,.sack-vorn{position:absolute;inset:0;transform-origin:50% 100%;transform:scale(var(--voll,.8));transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.sack-hinten{z-index:1}.sack-vorn{z-index:3}
+.sack-ebene{position:absolute;right:8%;bottom:0;width:var(--s);aspect-ratio:160/156;z-index:1;pointer-events:none}
+.sack{z-index:3}
+.sack .zu,.sack-ebene.ist-zu .offen{opacity:0}
+.sack.ist-zu .zu{opacity:1}
+.sack.ist-zu .offen{opacity:0}
+.sack-logo{position:absolute;left:12%;top:53%;width:76%;height:auto}
+.sack-zahl{position:absolute;right:-9%;top:25%;rotate:8deg;transform-origin:20% 0;padding:5px 8px;border-radius:6px;background:#FFF6DF;color:#7A4B00;font:700 12px/1 var(--mono);box-shadow:0 4px 8px -4px #0E1A2B88;white-space:nowrap}
+.sack-zahl::before{content:"";position:absolute;left:6px;top:-9px;width:1.5px;height:10px;background:#F2C14E}
+
+.wk-blase{position:absolute;z-index:5;left:0;bottom:128px;max-width:290px;padding:10px 14px;border-radius:14px;background:var(--ink);color:#fff;font:500 14px/1.35 var(--display);opacity:0;scale:.8;transform-origin:var(--px,50%) 100%;transition:opacity .2s,scale .35s cubic-bezier(.3,1.6,.5,1);width:max-content}
+.wk-blase.da{opacity:1;scale:1}
+.wk-blase::after{content:"";position:absolute;left:var(--px,50%);top:100%;margin:-1px 0 0 -6px;border:6px solid transparent;border-top-color:var(--ink)}
+.wk-flocke{position:absolute;z-index:4;left:0;top:0;border-radius:50%}
+
+@media (max-width:860px){
+  .xmas .hero-head{margin-bottom:164px}
+  .wk-haube{height:17px!important;top:-9px}
+  .wk{--w:54px;--s:118px;left:26px;right:26px;height:125px}
+  .sack,.sack-ebene{right:6px}
+  .wk-tool{font-size:12px;padding:5px 9px 5px 5px}
+  .wk-tool i{width:20px;height:20px}
+  .sack-zahl{font-size:11px;padding:4px 6px}
+  .wk-blase{bottom:96px;font-size:13px;max-width:190px}
+}
+@media (prefers-reduced-motion:reduce){.wi *,.sack *{animation:none!important;transition:none!important}}
+
+/* Mütze auf dem Logo: Maße in Prozent der Logobreite, passt sich also mit an */
+.wk-logo{position:relative;display:inline-block}
+.wk-muetze{position:absolute;left:4%;top:-25%;width:20%!important;height:auto!important;aspect-ratio:60/46;overflow:visible;rotate:-7deg;pointer-events:none}
