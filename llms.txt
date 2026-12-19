@@ -43,6 +43,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - [Startseite](https://condoo.io/): Überblick über condooOS
 - [Preise](https://condoo.io/preise/): Plan Complete, weitere Accounts, Nutzungsguthaben
 - [Funktionen](https://condoo.io/features/): alle 30 Funktionsbereiche im Detail
+- [KI-Agenten](https://condoo.io/ki-agenten/): Digitale Mitarbeiter für Chat und Telefon, Beispiele und Test-Agent
 - [KI-Website-Builder](https://condoo.io/ki-website-builder/): Seiten per Prompt bauen, klonen und per Drag & Drop bearbeiten
 - [Für wen](https://condoo.io/fuer-wen/): Agenturen, Coaches, Dienstleister, Online-Unternehmer
 - [Warum condooOS](https://condoo.io/warum/): Community, Support, Onboarding
