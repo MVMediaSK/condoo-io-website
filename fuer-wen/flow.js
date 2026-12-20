@@ -57,3 +57,29 @@
     show(0); updateToggle(); schedule();
   });
 })();
+
+// Tafeln oben: weiche Fahrt zum Bereich (bricht ab, sobald man selbst scrollt)
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const ease = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+  let lauf = 0;
+  const stopp = () => { lauf++; };
+  ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(e => addEventListener(e, stopp, { passive: true }));
+  document.querySelectorAll('.fw-t[href^="#"]').forEach(a => a.addEventListener('click', e => {
+    const ziel = document.querySelector(a.getAttribute('href'));
+    if (!ziel || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    const nav = document.querySelector('.nav');
+    const ende = () => ziel.getBoundingClientRect().top + scrollY - (nav ? nav.offsetHeight : 0);
+    const von = scrollY, dauer = Math.min(2400, 1100 + Math.abs(ende() - von) * .2), t0 = performance.now(), ich = ++lauf;
+    const schritt = t => {
+      if (ich !== lauf) return;
+      const p = Math.min(1, Math.max(0, (t - t0) / dauer));
+      scrollTo({ top: von + (ende() - von) * ease(p), behavior: 'instant' });
+      if (p < 1) return requestAnimationFrame(schritt);
+      history.pushState(null, '', a.getAttribute('href'));
+      ziel.tabIndex = -1; ziel.focus({ preventScroll: true });
+    };
+    requestAnimationFrame(schritt);
+  }));
+})();
