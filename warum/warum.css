@@ -1,0 +1,85 @@
+/* Warum condooOS? – Farbwelten wie „Für wen?“ */
+.wa-hero{position:relative;background:var(--ink);color:#fff;overflow:hidden;min-height:min(780px,88vh);display:flex;align-items:center;padding:80px 0 120px}
+.wa-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 35%}
+.wa-hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--ink) 0%,#0E1A2BF2 30%,#0E1A2B99 52%,transparent 74%),linear-gradient(0deg,var(--ink) 0%,transparent 26%)}
+.wa-hero .wrap{position:relative;z-index:2;width:100%}
+.wa-tx{max-width:720px}
+.wa-hero .kicker{color:#C3CDDC}
+.wa-hero h1{font:500 clamp(40px,5vw,72px)/1.02 var(--display);letter-spacing:-.05em}
+.wa-hero .grad{background:linear-gradient(100deg,#7FB6FF 0%,#FF8FA9 52%,#FFC774 100%);-webkit-background-clip:text;background-clip:text}
+.wa-hero .lead{color:#D5DDE8;max-width:52ch}
+.wa-hero .fine{color:#9FB0C6}
+.wa-hero .btn-ghost{color:#fff;border-color:#ffffff55}
+.wa-chat{position:absolute;z-index:2;right:max(16px,calc((100vw - 1280px)/2));bottom:28px;width:330px;transform:rotate(1.5deg);animation:waSchweb 7s ease-in-out infinite}
+@keyframes waSchweb{50%{transform:rotate(1.5deg) translateY(-8px)}}
+.wa-chat .win{box-shadow:0 40px 80px -30px #000c}
+/* Hürden */
+.wa-pains{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.wa-pain{border-radius:20px;overflow:hidden;background:var(--k);color:#fff;display:flex;flex-direction:column}
+.wa-pain img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.wa-pain div{padding:22px 22px 26px}
+.wa-pain b{display:block;font:500 21px/1.2 var(--display);letter-spacing:-.02em;margin-bottom:10px}
+.wa-pain span{font-size:15px;line-height:1.5;color:#ffffffe0}
+/* Farbwelten */
+.wa-k{position:relative;background:var(--k);color:#fff;padding-bottom:100px;overflow:hidden}
+.wa-sz{position:relative;height:min(700px,80vh);min-height:520px}
+.wa-sz img{position:absolute;inset:0;width:100%;height:84%;object-fit:cover;object-position:var(--pos,60% 30%)}
+.wa-sz::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 36%,color-mix(in srgb,var(--k) 72%,transparent) 66%,var(--k) 83%)}
+.wa-sz .wrap{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:36px}
+.wa-wer{align-self:flex-start;margin-bottom:18px;padding:9px 16px;border-radius:99px;background:#fff;color:var(--k);font-size:15px;line-height:1.2;font-weight:600}
+.wa-sz h2{max-width:19ch;font:500 clamp(36px,5.2vw,70px)/1 var(--display);letter-spacing:-.045em}
+.wa-sz h2 .dim{color:#ffffffb3}
+.wa-k .body{color:#ffffffde;font-size:17.500px;line-height:1.65;max-width:60ch}
+.wa-mi{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center;padding-top:20px}
+.wa-mi>*{min-width:0}
+.wa-k .points li b{color:#fff}
+.wa-k .points li span{color:#ffffffcc}
+.wa-k .flow-chips span{background:#ffffff1f;border-color:#ffffff38;color:#fff}
+.wa-k .win{border:0;box-shadow:0 50px 80px -40px #000a}
+.wa-k .week{margin-top:40px}
+.wa-k .day{background:#ffffff14;border-color:#ffffff2e}
+.wa-k .day small{color:#ffffffa8}
+.wa-k .day.call{background:#fff;color:var(--ink)}
+.wa-k .day.call small{color:var(--k)}
+.wa-k .day.call b{color:var(--ink)}
+.wa-k .day.call span{color:#475467}
+.wa-k .day.feed b{color:#ffffffd9}
+.wa-k .week-cap{color:#ffffffbf}
+.wa-k .week-cap b{color:#fff;background:#ffffff26;padding:4px 10px;border-radius:99px}
+.wa-k .meet{background:#ffffff14;border:1px dashed #ffffff66}
+.wa-k .meet b{color:#fff}
+.wa-k .meet span{color:#ffffffcc}
+.wa-k .meet .pill-s{background:#fff;color:var(--k)}
+.wa-k .link-w{display:inline-flex;margin-top:24px;padding:13px 19px;border-radius:10px;background:#fff;color:var(--k);font-weight:600;font-size:15px}
+.wa-tile{aspect-ratio:1;border-radius:10px;overflow:hidden;position:relative;background:var(--ink);display:grid;place-items:center;color:#fff;font-weight:600}
+.wa-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wa-tile small{position:absolute;left:6px;bottom:6px;z-index:1;font:600 11px/1 var(--sans);background:#0E1A2Bb3;padding:4px 6px;border-radius:5px}
+/* Extras */
+.wa-x .x3{border:0;color:#fff;background:var(--k);position:relative;overflow:hidden}
+.wa-x .x3 .mono{color:#ffffffc4!important}
+.wa-x .x3 p{color:#ffffffde}
+.wa-x .x3 .tags span{background:#ffffff1f;border-color:#ffffff38;color:#fff}
+.wa-x .worth s{color:#ffffff99}
+.wa-x .worth b{color:#fff}
+.wa-koepfe{display:flex;justify-content:center;margin-bottom:26px}
+.wa-koepfe span{width:84px;height:84px;border-radius:50%;overflow:hidden;border:4px solid var(--ink);margin-left:-18px}
+.wa-koepfe span:first-child{margin-left:0}
+.wa-koepfe img{width:100%;height:100%;object-fit:cover}
+.wa-fuss{margin:-32px 0 40px;text-align:center;font-size:13px;color:var(--muted)}
+@media (max-width:1100px){.wa-chat{display:none}}
+@media (max-width:860px){
+  .wa-hero{min-height:0;padding:0 0 56px;display:block}
+  .wa-hero>img{position:relative;height:360px;object-position:78% 30%}
+  .wa-hero::before{background:linear-gradient(0deg,var(--ink) 0%,var(--ink) calc(100% - 360px),transparent calc(100% - 150px))}
+  .wa-hero .wrap{margin-top:-90px}
+  .wa-pains{grid-template-columns:1fr 1fr;gap:12px}
+  .wa-k{padding-bottom:64px}
+  .wa-sz{height:540px;min-height:0}
+  .wa-sz img{object-position:var(--mpos,var(--pos,60% 30%))}
+  .wa-sz .wrap{padding-bottom:24px}
+  .wa-mi{grid-template-columns:1fr;gap:36px;padding-top:4px}
+}
+@media (max-width:560px){.wa-pains{grid-template-columns:1fr}.wa-pain{display:grid;grid-template-columns:120px 1fr}.wa-pain img{height:100%;aspect-ratio:auto}.wa-pain div{padding:16px}.wa-pain b{font-size:18px}.wa-pain span{font-size:14px}}
+@media (prefers-reduced-motion:reduce){.wa-chat{animation:none}}
+.wa-hero .lead{margin-top:22px}
+@media (max-width:860px){.wa-k div:has(>.wa-tile){flex-direction:row!important}.wa-tile{flex:1;aspect-ratio:4/3}}
