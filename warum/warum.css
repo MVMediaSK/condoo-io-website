@@ -83,3 +83,5 @@
 @media (prefers-reduced-motion:reduce){.wa-chat{animation:none}}
 .wa-hero .lead{margin-top:22px}
 @media (max-width:860px){.wa-k div:has(>.wa-tile){flex-direction:row!important}.wa-tile{flex:1;aspect-ratio:4/3}}
+.wa-k+.final{margin-top:96px}
+@media (max-width:860px){.wa-k+.final{margin-top:56px}}
