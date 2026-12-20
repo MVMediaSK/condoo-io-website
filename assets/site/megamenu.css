@@ -5,7 +5,7 @@
 .nav .mm.open .mm-btn svg{transform:rotate(180deg)}
 .nav .mm.open>.mm-a,.nav .mm.open .mm-btn{color:#2A4DD1}
 .mm-pan,.mm-pan *{box-sizing:border-box}
-.mm-in{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;text-align:left}
+.mm-in{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;text-align:left}
 .nav .mm-pan a{text-decoration:none}
 .mm-ic{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:13px;background:linear-gradient(140deg,var(--c1),var(--c2));color:#fff;box-shadow:0 8px 16px -10px var(--c1)}
 .mm-ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}

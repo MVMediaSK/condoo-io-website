@@ -8,7 +8,7 @@
   --blue:#2A4DD1;--blue-h:#2141B8;--sky:#4BA2E3;--teal:#55B5A6;--mint:#68D2BF;
   --grad:linear-gradient(100deg,#2A4DD1 0%,#4BA2E3 55%,#55B5A6 100%);
   --display:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;
-  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --sans:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;
   --mono:ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace;
   --r:14px;--r-lg:20px;
   --wrap:1200px;
@@ -538,3 +538,14 @@ svg{width:18px;height:18px;fill:currentColor}
 .kurz-k{margin:0 0 6px;font:600 12px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
 .kurz-a{margin:0;font-size:17px;line-height:1.6;color:var(--text)}
 @media (max-width:560px){.kurz{padding-top:40px}.kurz-box{padding:18px 18px 18px 22px}.kurz-a{font-size:16px}}
+
+/* ===== Lesbarkeit am Handy: einheitliche Untergrenzen (Lesetext 16px, Kleingedrucktes 14px, Schildchen 13px).
+   body:not(#_) hebt die Gewichtung an, damit seitenspezifische kleinere Werte sicher überschrieben werden.
+   App-Nachbauten (.db, .win, .fp usw.) bleiben bewusst unberührt. ===== */
+@media (max-width:860px){
+  body:not(#_) main :is(.pp span,.st-t p,.fw-t-x span,.eu-facts span,.pc-list li,.checks li,.feat-copy li,.feat-copy p,.mb-card p,.extra span,.week-cap span,.x3 p,.icard p,.more-paths p,.more-paths li,.callout,.step3 span,.note,.group p,.pc-sub,.hl-card p,.hl-note,.rs-arrow p,.rs-for,.rs-count,.rs-field span,.rs-vs-row span,.rs-sum dt,.rs-calc dt,.af-why-i span,.af-tier span,.af-plan-row span,dd,.ig-kat-t p,.ig-kat p,.ig-kat li,.rg-kt p,.ka-b,.ka-frag,.ob-prep li,.ob-chips li,.kt-f,.teams-lead,.fee-usd,.fee-table>p,.week-cap b,.who-row p,.founder figcaption span,.founder figcaption b,.wa-tx p,.fw-mi p,.fw-li,.hub-lines,.seats-cap,.doi-body>p,.doi-steps li,.lw-f,.ki-clone p,.mb-card li,.wa-pain span,.ig-kat li span,.ka-fertig li,.ka-dk li,.hl-check li,.hl-check b,.f-term span,.af-slip-sum span,.pot span){font-size:16px;line-height:1.55}
+  body:not(#_) main :is(.link,.btn,.btn-ghost,.fw-li,.back){font-size:16px}
+  body:not(#_) main :is(.fine,.logos-title,.lw-rest small,.st-fuss,.fu-fuss,.wa-fuss,.fw-fuss,.gc-small,.fee-fn,.hl-src-intro,.hl-src li,.hl-src a,.rs-calc-fine,.af-slip-fine,.kt-note,.doi-note,.bk-tz,.ig-marken,.calc-hint,.ka-klein,.ka-slot-start small,.hl-doi-f,.rg-meta,.rg-klein,figcaption,.fine a,td small,.photo span,.vid span,.day span){font-size:14px;line-height:1.55}
+  body:not(#_) main :is(.pc-badge,.rs-badge,.ig-gratis,.ig-b,.st,.ne,.mid,.tags span,.flow-chips span,.rg-kat,.hl-dest span,.doi-status){font-size:13px}
+  body:not(#_) main td,body:not(#_) main th{font-size:15px}
+}

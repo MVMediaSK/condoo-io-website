@@ -59,3 +59,11 @@ footer.ft a:focus-visible{outline:2px solid var(--ft-mint);outline-offset:3px;bo
   .ft-bottom{flex-direction:column;align-items:flex-start}
 }
 @media (prefers-reduced-motion:reduce){.ft-status i{animation:none}.ft-btn,.ft-social a,.ft-fam{transition:none}.ft-social a:hover,.ft-fam:hover{transform:none}}
+
+/* Lesbarkeit am Handy */
+@media (max-width:860px){
+  body:not(#_) .foot :is(.ft-brand p,.ft-fam-tx strong,.ft-cols a,.ft-col a){font-size:16px}
+  body:not(#_) .foot :is(.ft-fam-tx small,.ft-bottom span,.ft-bottom a,.ft-status){font-size:14px}
+  body:not(#_) .foot .ft-badges span{font-size:13px}
+  body:not(#_) .foot{font-size:16px}
+}

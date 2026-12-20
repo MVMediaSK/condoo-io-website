@@ -1,4 +1,4 @@
-// Preise: Zahlweise-Schalter und Projekt-Rechner
+// Preise: Zahlweise-Schalter
 (function () {
   const set = (sel, txt) => document.querySelectorAll(sel).forEach(el => { el.textContent = txt; });
   const buttons = [...document.querySelectorAll('[data-billing]')];
@@ -13,29 +13,4 @@
   };
   buttons.forEach(b => b.addEventListener('click', () => update(b.dataset.billing)));
 
-  const range = document.getElementById('projekte');
-  if (!range) return;
-  const out = document.getElementById('projekte-out');
-  const rows = document.getElementById('calc-rows');
-  const sum = document.getElementById('calc-sum');
-  const reg_ = document.getElementById('calc-reg');
-  const eur = n => n.toLocaleString('de-DE') + ' €';
-  const names = ['Dein erstes Business', 'Deine zweite Marke', 'Dein nächstes Projekt'];
-  const calc = () => {
-    const n = +range.value;
-    out.textContent = n;
-    let html = '';
-    for (let i = 0; i < Math.min(n, 3); i++) {
-      html += `<li><span>${names[i]}</span><span class="mono">${i === 0 ? '97 €' : '33 €'}</span></li>`;
-    }
-    if (n > 3) html += `<li><span>${n - 3} weitere${n - 3 === 1 ? 's' : ''} Projekt${n - 3 === 1 ? '' : 'e'}</span><span class="mono">${n - 3} × 33 €</span></li>`;
-    rows.innerHTML = html;
-    const pay = 97 + 33 * (n - 1), reg = 97 * n;
-    sum.textContent = eur(pay);
-    reg_.textContent = eur(reg);
-    reg_.hidden = n < 2;
-    sum.setAttribute('aria-label', n < 2 ? eur(pay) : eur(pay) + ' statt regulär ' + eur(reg));
-  };
-  range.addEventListener('input', calc);
-  calc();
 })();

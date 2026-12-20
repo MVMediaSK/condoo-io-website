@@ -7,9 +7,10 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 ## Fakten auf einen Blick
 
 - Plan: genau einer – Complete, 97 € pro Monat zzgl. USt.; bei jährlicher Zahlung 2 Monate gratis; monatlich kündbar
-- Enthalten: alle Funktionen, unbegrenzte Kontakte, bis zu 10 Mitarbeiterzugänge, monatlich 10 € Nutzungsguthaben, 1:1 Onboarding-Call
+- Enthalten: zwei vollwertige Accounts, alle Funktionen, unbegrenzte Kontakte, bis zu 10 Mitarbeiterzugänge pro Account, monatlich 10 € Nutzungsguthaben, 1:1 Onboarding-Call
 - Testphase: 10 Tage kostenlos
-- Weitere eigene Accounts (eigene Firmen, Marken, Projekte): je 33 € pro Monat zzgl. USt.; nicht für den Weiterverkauf – dafür gibt es Reseller und Whitelabel
+- Zwei vollwertige Accounts inklusive (je alle Funktionen und bis zu 10 Mitarbeiterzugänge); den zweiten Account für ein weiteres eigenes Business oder einen Kunden
+- Weitere eigene Accounts (eigene Firmen, Marken, Projekte): auf Anfrage mit 50 % Rabatt; mehrere Kunden über Reseller oder Whitelabel
 - Nutzungsabhängige Kosten: z. B. E-Mail-Versand 1,20 $ pro 1.000 E-Mails, Speicher 0,05 $ pro GB und Monat (netto, Abrechnung in US-Dollar, Abzug vom Euro-Guthaben zum Tageskurs); SMS, WhatsApp, Telefonie und KI nach Verbrauch
 - Datenhaltung: CRM-Kerndaten in Frankfurt am Main, eigene Datenbank je Account, TLS 1.2+; Double-Opt-in möglich; AVV verfügbar; KI-Verarbeitung kann außerhalb der EU stattfinden
 - EU-Funktionen: Rechnungen mit europäischen Steuerregeln und Reverse Charge, USt-IdNr.-Prüfung
@@ -41,7 +42,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 ## Seiten
 
 - [Startseite](https://condoo.io/): Überblick über condooOS
-- [Preise](https://condoo.io/preise/): Plan Complete, weitere Accounts, Nutzungsguthaben
+- [Preise](https://condoo.io/preise/): Plan Complete, zwei Accounts inklusive, Nutzungsguthaben
 - [Funktionen](https://condoo.io/features/): alle 30 Funktionsbereiche im Detail
 - [KI-Agenten](https://condoo.io/ki-agenten/): Digitale Mitarbeiter für Chat und Telefon, Beispiele und Test-Agent
 - [Integrationen](https://condoo.io/integrationen/): Alle Dienste, die sich mit condooOS verbinden lassen (Zahlung, Kommunikation, E-Mail, Kalender, Marketing, Bewertungen), dazu API, Webhooks und MCP

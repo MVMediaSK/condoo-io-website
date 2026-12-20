@@ -9,10 +9,10 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/space-grotesk-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css?v=556a7a80">
-<link rel="stylesheet" href="/assets/site/basis.css?v=949a5a1c">
+<link rel="stylesheet" href="/assets/site/basis.css?v=8a6c6f6b">
 <script src="/assets/site/site.js?v=d70676bd" defer></script><script src="/assets/site/motion.js?v=f7531816" defer></script>
 <link rel="stylesheet" href="/assets/site/motion.css?v=0a2bcaab">
-<!--#seo h=d9af637ee4 d=2026-12-20-->
+<!--#seo h=3d0b4ab3f9 d=2026-12-20-->
 <link rel="canonical" href="https://condoo.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="condooOS">
@@ -36,13 +36,14 @@
 <script src="/assets/site/weihnachten.js?v=a3faa776" defer></script>
 <link rel="stylesheet" href="/assets/site/weg.css?v=f17c1307">
 <script src="/assets/site/weg.js?v=e2a3d90d" defer></script>
-<link rel="stylesheet" href="/assets/site/footer.css?v=1c7ffce9">
+<link rel="stylesheet" href="/assets/site/footer.css?v=7691bc4b">
+<link rel="stylesheet" href="/assets/site/start.css?v=9bdca921">
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt</a>
 
 <!--#kopf-->
-<link rel="stylesheet" href="/assets/site/megamenu.css?v=a6220e53">
+<link rel="stylesheet" href="/assets/site/megamenu.css?v=23ad21f6">
 <script src="/assets/site/megamenu.js?v=0b21a9ab" defer></script>
 <header class="nav" id="top">
   <div class="nav-in">
@@ -91,7 +92,9 @@
 <main id="main">
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero sh">
+  <div class="sh-stage">
+    <picture class="sh-bild"><source media="(max-width:860px)" srcset="/assets/start/hero-m.webp" width="900" height="820"><img src="/assets/start/hero.webp" alt="Unternehmerin hat Feierabend und lacht auf dem Sofa über eine Nachricht auf ihrem Handy" width="2400" height="1260" fetchpriority="high"></picture>
   <div class="wrap hero-head">
     <div class="hero-title">
       <p class="kicker"><span class="eu-dot" aria-hidden="true"></span>Built for Europe · Daten in Frankfurt</p>
@@ -115,6 +118,12 @@
         <a class="btn-ghost" href="/assets/video/condooos-film-v2.mp4" id="film-open"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span>Film ansehen <span class="mono dim">1:54</span></a>
       </div>
       <p class="fine">Danach 97 € / Monat zzgl. USt. · monatlich kündbar · nur für Unternehmen</p>
+    </div>
+  </div>
+    <div class="sh-pings" aria-hidden="true">
+      <div class="sh-p p1"><i class="ic-b">✓</i><span><b>Neuer Lead: Lena Hofmann</b><small>Willkommensmail ist raus</small></span><em>21:14</em></div>
+      <div class="sh-p p2"><i class="ic-t">▤</i><span><b>Termin gebucht</b><small>Do, 10:00 · ganz von allein</small></span><em>21:15</em></div>
+      <div class="sh-p p3"><i class="ic-r">€</i><span><b>Zahlung erhalten: 1.200 €</b><small>Rechnung automatisch verschickt</small></span><em>21:16</em></div>
     </div>
   </div>
 
@@ -354,12 +363,16 @@
 </section>
 
 <!-- MENSCHEN / SUPPORT -->
-<section class="sec people">
-  <div class="wrap">
-    <div class="sec-head">
+<section class="sec people st-welt" style="--k:#5A30BF">
+  <div class="st-banner">
+    <img src="/assets/warum/community.webp" alt="Unternehmerinnen und Unternehmer im gemeinsamen Community Call" width="1920" height="760" loading="lazy">
+    <div class="wrap">
       <p class="eyebrow">Mehr als Software</p>
       <h2 class="h2">Tools hat jeder. <span class="dim">Echte Community nicht.</span></h2>
     </div>
+  </div>
+  <div class="wrap">
+    
     <div class="people-grid">
       <div class="pp"><strong class="pp-n">2×</strong><span>Community Calls pro Woche – Dienstag &amp; Donnerstag</span></div>
       <div class="pp"><strong class="pp-n">1.000+</strong><span>Hilfeartikel auf Deutsch, vom ersten Login bis zur Automation</span></div>
@@ -377,27 +390,36 @@
       <p class="eyebrow">Für wen?</p>
       <h2 class="h2">Dein Business ist einzigartig. <span class="dim">Dein System passt sich an.</span></h2>
     </div>
-    <div class="who-list">
-      <a class="who-row" href="/fuer-wen/#coaches"><h3>Coaches &amp; Berater</h3><p>Vom Kennenlerngespräch bis zum Onlinekurs.</p><span class="mono tags">Funnels · Kalender · Kurse</span><span class="arr" aria-hidden="true">→</span></a>
-      <a class="who-row" href="/fuer-wen/#agenturen"><h3>Agenturen &amp; Selbstständige</h3><p>Anfragen, Angebote und Follow-ups im Blick.</p><span class="mono tags">CRM · Pipelines · Automationen</span><span class="arr" aria-hidden="true">→</span></a>
-      <a class="who-row" href="/fuer-wen/#dienstleister"><h3>Lokale Unternehmen</h3><p>Gefunden werden, Termine buchen lassen, in Kontakt bleiben.</p><span class="mono tags">Websites · Kalender · Nachrichten</span><span class="arr" aria-hidden="true">→</span></a>
-      <a class="who-row" href="/fuer-wen/#online"><h3>Creator &amp; Community-Builder</h3><p>Aus Reichweite echte Beziehungen machen.</p><span class="mono tags">Kurse · Community · Social</span><span class="arr" aria-hidden="true">→</span></a>
+    <div class="st-tafeln">
+      <a class="st-t" href="/fuer-wen/#coaches" style="--k:#B52A58"><img src="/assets/fuer-wen/portrait-coaches.webp" alt="" width="900" height="900" loading="lazy"><span class="st-t-x"><h3>Coaches &amp; Berater</h3><p>Vom Kennenlerngespräch bis zum Onlinekurs.</p><span class="mono tags">Funnels · Kalender · Kurse</span><i aria-hidden="true">→</i></span></a>
+      <a class="st-t" href="/fuer-wen/#agenturen" style="--k:#1F3FB8"><img src="/assets/fuer-wen/portrait-agenturen.webp" alt="" width="900" height="900" loading="lazy"><span class="st-t-x"><h3>Agenturen &amp; Selbstständige</h3><p>Anfragen, Angebote und Follow-ups im Blick.</p><span class="mono tags">CRM · Pipelines · Automationen</span><i aria-hidden="true">→</i></span></a>
+      <a class="st-t" href="/fuer-wen/#dienstleister" style="--k:#0B6A62"><img src="/assets/fuer-wen/portrait-dienstleister.webp" alt="" width="900" height="900" loading="lazy"><span class="st-t-x"><h3>Lokale Unternehmen</h3><p>Gefunden werden, Termine buchen lassen, in Kontakt bleiben.</p><span class="mono tags">Websites · Kalender · Nachrichten</span><i aria-hidden="true">→</i></span></a>
+      <a class="st-t" href="/fuer-wen/#online" style="--k:#5A30BF"><img src="/assets/fuer-wen/portrait-online.webp" alt="" width="900" height="900" loading="lazy"><span class="st-t-x"><h3>Creator &amp; Community-Builder</h3><p>Aus Reichweite echte Beziehungen machen.</p><span class="mono tags">Kurse · Community · Social</span><i aria-hidden="true">→</i></span></a>
     </div>
   </div>
 </section>
 
 <!-- GRÜNDER + PAWS -->
 <section class="sec founder">
-  <div class="wrap founder-grid">
+  <div class="wrap founder-grid st-solo">
     <figure class="quote">
       <blockquote>„Gute Software sollte Dir Arbeit abnehmen. <span class="dim">Nicht neue machen.</span>“</blockquote>
       <figcaption><img src="/assets/marco-avatar-hell.png" alt="" width="56" height="56" loading="lazy"><span><b>Marco Vantroba</b>Gründer von condooOS</span></figcaption>
       <p class="body">Aus Vertrieb, Agenturalltag und der Arbeit mit Marketing-Software entstand condooOS: ein Ort für alles, was im Business ohnehin zusammengehört.</p>
     </figure>
-    <a class="paws" href="/condoo-paws/">
-      <img src="/assets/paws/paws-hero.jpg" alt="" loading="lazy">
-      <span class="paws-copy"><span class="mono">condoo.Paws</span><b>3 € von jedem Abo – jeden Monat für Tiere in Not.</b><span>Ohne Aufpreis für Dich. Mehr erfahren →</span></span>
-    </a>
+
+  </div>
+</section>
+
+<!-- CONDOO.PAWS -->
+<section class="st-paws">
+  <img src="/assets/paws/paws-hero.jpg" alt="Tierschützerin umarmt einen geretteten Hund" width="1920" height="1280" loading="lazy">
+  <div class="wrap">
+    <p class="st-paws-k"><span aria-hidden="true">♡</span> condoo.Paws</p>
+    <p class="st-paws-zahl">3 €</p>
+    <h2>von jedem Abo – jeden Monat für Tiere in Not.</h2>
+    <p class="st-paws-t">Ohne Aufpreis für Dich. Die 3 € kommen von condoo und helfen Tieren in Varna und Bulgarien.</p>
+    <a class="st-paws-btn" href="/condoo-paws/">Mehr erfahren <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
@@ -407,13 +429,14 @@
     <div>
       <p class="eyebrow">Ein Plan. Alles drin.</p>
       <h2 class="h2">Complete.<br><span class="dim">Ohne Tarif-Puzzle.</span></h2>
-      <p class="body">Alle Funktionen, bis zu 10 Mitarbeiterzugänge und 10 € Startguthaben für Verbrauch. Verbrauchsabhängige Leistungen wie SMS oder KI werden nach Nutzung berechnet.</p>
+      <p class="body">Zwei vollwertige Accounts, alle Funktionen, bis zu 10 Mitarbeiterzugänge pro Account und 10 € Startguthaben für Verbrauch. Verbrauchsabhängige Leistungen wie SMS oder KI werden nach Nutzung berechnet.</p>
       <a class="link" href="/gebuehren/">So funktionieren Verbrauchskosten →</a>
     </div>
     <div class="price-card">
       <div class="pc-top"><span class="mono">condooOS Complete</span><span class="pc-badge">Jährlich: 2 Monate gratis</span></div>
       <p class="pc-price"><strong>97 €</strong><span>/ Monat<br>zzgl. USt.</span></p>
       <ul class="pc-list">
+        <li>2 vollwertige Accounts inklusive</li>
         <li>Alle Plattformfunktionen</li>
         <li>Bis zu 10 Mitarbeiterzugänge</li>
         <li>10 € Guthaben für Verbrauch</li>
@@ -447,6 +470,7 @@
     <a class="btn btn-light" href="/checkout-complete">Jetzt starten <span aria-hidden="true">→</span></a>
   </div>
 </section>
+<div class="wrap"><p class="st-fuss">Beispielszenen mit erfundenen Personen, Bilder mit KI erstellt.</p></div>
 
 </main>
 
