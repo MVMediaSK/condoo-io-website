@@ -10,7 +10,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - Enthalten: alle Funktionen, unbegrenzte Kontakte, bis zu 10 Mitarbeiterzugänge, monatlich 10 € Nutzungsguthaben, 1:1 Onboarding-Call
 - Testphase: 10 Tage kostenlos
 - Weitere eigene Accounts (eigene Firmen, Marken, Projekte): je 33 € pro Monat zzgl. USt.; nicht für den Weiterverkauf – dafür gibt es Reseller und Whitelabel
-- Nutzungsabhängige Kosten: z. B. E-Mail-Versand 1,20 € pro 1.000 E-Mails, Speicher 0,05 € pro GB und Monat (netto); SMS, WhatsApp, Telefonie und KI nach Verbrauch
+- Nutzungsabhängige Kosten: z. B. E-Mail-Versand 1,20 $ pro 1.000 E-Mails, Speicher 0,05 $ pro GB und Monat (netto, Abrechnung in US-Dollar, Abzug vom Euro-Guthaben zum Tageskurs); SMS, WhatsApp, Telefonie und KI nach Verbrauch
 - Datenhaltung: CRM-Kerndaten in Frankfurt am Main, eigene Datenbank je Account, TLS 1.2+; Double-Opt-in möglich; AVV verfügbar; KI-Verarbeitung kann außerhalb der EU stattfinden
 - EU-Funktionen: Rechnungen mit europäischen Steuerregeln und Reverse Charge, USt-IdNr.-Prüfung
 - Zahlungsanbieter im Checkout: Stripe und PayPal
@@ -32,7 +32,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - Eigene Affiliate-Programme: Programme, Provisionen, Partner-Portal, Werbemittel, Auszahlungen
 - Screen Recorder (Bildschirm & Mikrofon) für Support, Anleitungen und Kurse
 - Whitelabel: eigener KI-Assistent mit eigenem Namen für die Nutzer der Unterkonten
-- Posteingang mit 14 Kanälen: E-Mail, SMS, WhatsApp privat & Business, Messenger, Instagram, Android-SMS, iMessage, Telegram, Slack, Telefon, Live-Chat, Team-Chat, API
+- Posteingang mit 13 Kanälen: E-Mail, SMS, WhatsApp privat & Business, Messenger, Instagram, Android-SMS, Telegram, Slack, Telefon, Live-Chat, Team-Chat, API; iMessage folgt
 - Telefonsystem (eigene Nummern kaufen, Anrufverlauf), Domains & E-Mail-Postfächer über condoo Hosting
 - Blueprints & Schnellstart, Konto-Importer, condooOS-App fürs Handy, Whiteboard, Tracking-Links, gespeicherte Antworten, Google Sheets, API & eigene Apps
 - Rollen & Berechtigungen: pro Funktion Lesen/Erstellen/Ändern/Löschen in 25 Bereichen, Abteilungen, Audit-Protokolle
