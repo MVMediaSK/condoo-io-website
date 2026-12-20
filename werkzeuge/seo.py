@@ -54,16 +54,20 @@ def build(page, t, mod):
     title = text(re.search(r'<title>(.*?)</title>', t, re.S).group(1))
     desc = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', t).group(1))
     e = lambda s: html.escape(s, quote=True)
+    art = re.search(r'<!--#artikel datum=([\d-]+) geaendert=([\d-]+)(?: foto=([a-z0-9-]+))?-->', t)  # Ratgeber-Artikel
     tags = [f'<link rel="canonical" href="{url}">',
-            '<meta property="og:type" content="website">', '<meta property="og:site_name" content="condooOS">',
+            f'<meta property="og:type" content="{"article" if art else "website"}">', '<meta property="og:site_name" content="condooOS">',
             '<meta property="og:locale" content="de_DE">', f'<meta property="og:url" content="{url}">',
             f'<meta property="og:title" content="{e(title)}">', f'<meta property="og:description" content="{e(desc)}">',
             '<meta name="twitter:card" content="summary_large_image">', f'<meta name="twitter:title" content="{e(title)}">',
             f'<meta name="twitter:description" content="{e(desc)}">']
     if OG_IMG.exists():
         img = BASE + '/assets/og/condooos-share.jpg'
+        img_alt = 'condooOS – Die All-in-One für Europa'
+        if art and art.group(3) and (ROOT / f'assets/ratgeber/{art.group(3)}-og.jpg').exists():
+            img, img_alt = f'{BASE}/assets/ratgeber/{art.group(3)}-og.jpg', title
         tags += [f'<meta property="og:image" content="{img}">', '<meta property="og:image:width" content="1200">',
-                 '<meta property="og:image:height" content="630">', '<meta property="og:image:alt" content="condooOS – Die All-in-One für Europa">',
+                 '<meta property="og:image:height" content="630">', f'<meta property="og:image:alt" content="{e(img_alt)}">',
                  f'<meta name="twitter:image" content="{img}">']
     graph = [ORG]
     k = re.search(r'<p class="kurz-a">(.*?)</p>', t, re.S)
@@ -79,6 +83,14 @@ def build(page, t, mod):
                           {'@type': 'ListItem', 'position': 2, 'name': title.split(' – ')[0].split(' · ')[0], 'item': url}]}})
         if rel in ('preise', 'features'):
             graph.append(APP)
+    if art:
+        kopfzeile = text(re.search(r'<h1>(.*?)</h1>', t, re.S).group(1))
+        graph[-1]['breadcrumb']['itemListElement'][1:] = [
+            {'@type': 'ListItem', 'position': 2, 'name': 'Ratgeber', 'item': BASE + '/ratgeber/'},
+            {'@type': 'ListItem', 'position': 3, 'name': kopfzeile, 'item': url}]
+        graph.append({'@type': 'BlogPosting', '@id': url + '#artikel', 'headline': kopfzeile, 'description': desc, 'inLanguage': 'de',
+                      'datePublished': art.group(1), 'dateModified': art.group(2), 'mainEntityOfPage': {'@id': url},
+                      'author': {'@id': BASE + '/#org'}, 'publisher': {'@id': BASE + '/#org'}, 'image': img if OG_IMG.exists() else BASE + '/assets/icons/icon-512.png'})
     q = faq(t)
     if q:
         graph.append({'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': q})
@@ -94,6 +106,9 @@ for page in sorted(ROOT.glob('**/index.html')):
         continue
     old = re.search(r'<!--#seo h=(\w+) d=([\d-]+)-->', t)
     mod = old.group(2) if old and old.group(1) == hash_of(t) else TODAY
+    am = re.search(r'<!--#artikel datum=[\d-]+ geaendert=([\d-]+)[^>]*-->', t)
+    if am:
+        mod = am.group(1)  # Ratgeber: Datum kommt aus dem Artikel selbst
     rel = page.parent.relative_to(ROOT).as_posix()
     lastmod[BASE + '/' + ('' if rel == '.' else rel + '/')] = mod
     block = build(page, t, mod)

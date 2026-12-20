@@ -52,6 +52,14 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - [Kontakt](https://condoo.io/kontakt/): Kontaktformular für Fragen, Umzugs-Calls, Reseller und Whitelabel
 - [Changelog](https://condoo.io/changelog/): neue Funktionen und Updates, täglich aktualisiert
 
+<!--#ratgeber-->
+## Ratgeber
+
+- [Facebook-Link-Limit: Nur noch 8 Beiträge mit Link pro Monat](https://condoo.io/ratgeber/facebook-link-limit/): Facebook begrenzt Beiträge mit Links auf vielen Seiten. Was zählt, was nicht zählt und wie Du Deine Posts im Planer jetzt richtig vorbereitest.
+- [E-Rechnung 2027: Wen es ab Januar trifft und wer noch Zeit hat](https://condoo.io/ratgeber/e-rechnung-2027/): Ab 1. Januar 2027 müssen größere Betriebe in Deutschland E-Rechnungen schreiben. Prüfe in einer Minute, ob Du dazugehörst und was zu tun ist.
+- [Muss Deine KI am Telefon sagen, dass sie eine KI ist?](https://condoo.io/ratgeber/ki-am-telefon-hinweispflicht/): Seit August 2026 verlangt die KI-Verordnung einen klaren Hinweis bei Chatbots und Telefon-KI. Mit fertigen Begrüßungen zum Kopieren.
+- [Angebot verschickt, Kunde meldet sich nicht: 5 Nachrichten zum Kopieren](https://condoo.io/ratgeber/angebot-keine-antwort/): Du hast ein Angebot geschickt und hörst nichts mehr? Fünf freundliche Nachrichten zum Kopieren, vom ersten Nachfassen bis zum sauberen Abschluss.
+<!--/ratgeber-->
 ## Kostenlose Tools
 - [DNS Check](https://condoo.io/tools/dns-check/): DNS-Einträge einer Domain prüfen (A, AAAA, CNAME, MX, TXT, NS, SOA, CAA), DNS-Änderungen kontrollieren, E-Mail-Domain mit SPF, DMARC und DKIM prüfen – ohne Anmeldung
 - [Social Share Debugger](https://condoo.io/tools/share-debugger/): zeigt, wie ein Link auf Facebook, LinkedIn und WhatsApp aussieht, prüft Open-Graph-Daten und Vorschaubild und erklärt, wie man alte Vorschauen aktualisiert
