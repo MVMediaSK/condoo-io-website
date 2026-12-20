@@ -54,7 +54,7 @@
     start.hidden = false;
     start.addEventListener('click', () => {
       const f = document.createElement('iframe');
-      f.src = adresse; f.title = slot.dataset.agentTitel; f.allow = 'microphone; autoplay';
+      f.src = adresse; f.title = slot.dataset.agentTitel; f.allow = 'microphone; clipboard-write';
       slot.replaceChildren(f);
       f.focus();
     });
