@@ -14,7 +14,7 @@ sys.path.insert(0, str(Q))
 sys.dont_write_bytecode = True
 from motive import MOTIVE, bild
 MONATE = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
-KATEGORIEN = ("Kunden gewinnen", "KI im Alltag", "Recht & Steuern", "Ordnung im Business", "Vergleiche")
+KATEGORIEN = ("Kunden gewinnen", "KI im Alltag", "Recht & Steuern", "Ordnung im Business", "Website & Domains", "Vergleiche")
 PFLICHT = ("titel", "seitentitel", "beschreibung", "kurz", "datum", "kategorie", "motiv", "faktenblatt")
 VERBOTEN = ("revolutionär", "gamechanger", "game-changer", "nahtlos", "in der heutigen", "digitale landschaft", "garantiert", "rechtssicher", "100 % dsgvo", "dsgvo-konform garantiert")
 

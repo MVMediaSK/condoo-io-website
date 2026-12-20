@@ -112,7 +112,15 @@ def vergleich():
             o += c(x + 36, 142 + i * 46, 11, ('#3A4D6D' if i in (1, 3) else T) if f != W else T) + linien(x + 58, 137 + i * 46, [130 - i * 12], '#3A4D6D' if f != W else '#DCE3EC')
     return o
 
+def domain():
+    o = r(60, 56, 520, 190, W, 18) + ''.join(c(86 + i * 18, 82, 5, '#D5DCE6') for i in range(3)) + r(150, 68, 350, 30, '#EEF2F8', 15) + t(172, 89, 'www.deine-firma.de', 17, I, 600)
+    o += r(84, 122, 170, 18, I, 9) + r(84, 150, 130, 18, B, 9) + linien(84, 184, [190, 150]) + r(330, 120, 226, 104, '#DCE8FB', 12) + p('M350 206l48-46 36 32 28-22 72 36', S, 5) + c(514, 148, 12, M)
+    o += p('M320 246v44', W, 4, 'none', 'stroke-dasharray="2 10"')
+    o += r(60, 290, 520, 62, '#0E1A2B', 16) + t(86, 328, 'CNAME', 17, M, 600) + t(176, 328, 'www', 17, W) + t(236, 328, '→', 18, '#9DB0F0') + t(270, 328, 'condooOS', 17, W, 600)
+    return o + r(452, 304, 106, 34, '#1F5F56', 17) + haken(476, 322, M, .8) + t(494, 327, 'Aktiv', 15, W, 600)
+
 MOTIVE = {
+    'domain': ('linear-gradient(135deg,#2A4DD1,#4BA2E3)', domain),
     'links': ('linear-gradient(135deg,#2A4DD1,#4BA2E3)', links), 'erechnung': ('linear-gradient(135deg,#0E1A2B,#15233A)', erechnung),
     'telefon': ('linear-gradient(135deg,#E9EEFF,#DDF3F7)', telefon), 'angebot': ('linear-gradient(135deg,#EEF3FF,#DCE8FB)', angebot),
     'nacht': ('linear-gradient(160deg,#0E1A2B,#26406E)', nacht), 'ueberleg': ('linear-gradient(135deg,#1F6F86,#55B5A6)', ueberleg),

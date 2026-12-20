@@ -9,6 +9,7 @@ Nach der Veröffentlichung: `- [x]` und Datum ans Zeilenende.
 - [x] E-Rechnung 2027 | Recht & Steuern | erechnung | e-rechnung-2027 | e-rechnung-2027
 - [x] Muss Deine KI am Telefon sagen, dass sie eine KI ist? | KI im Alltag | telefon | ki-hinweispflicht | ki-am-telefon-hinweispflicht
 - [x] Angebot verschickt, Kunde meldet sich nicht | Kunden gewinnen | angebot | angebot-keine-antwort | angebot-keine-antwort
+- [x] Seite fertig: So kommt sie unter Deine eigene Domain | Website & Domains | domain | domain-verbinden | domain-verbinden
 
 ## Als Nächstes
 - [ ] Was passiert mit einer Anfrage um 21 Uhr? Der Test, den Du heute machen kannst | Kunden gewinnen | nacht | anfrage-21-uhr | anfrage-nach-feierabend-test
