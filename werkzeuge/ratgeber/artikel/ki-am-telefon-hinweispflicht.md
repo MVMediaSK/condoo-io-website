@@ -9,6 +9,7 @@ kategorie: KI im Alltag
 rechtshinweis: ja
 foto: ki-am-telefon
 fototext: Friseurin schneidet einer Kundin die Haare, vorne am Empfang klingelt das Telefon
+fotofokus: 52
 motiv: telefon
 faktenblatt: ki-hinweispflicht
 cta_titel: Lern unsere KI-Agenten kennen.

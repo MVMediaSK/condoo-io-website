@@ -30,7 +30,8 @@ Jeder Artikel hat höchstens zwei Fotos und genau ein Mockup (das gezeichnete Mo
 - Motiv: echte Alltagsszene aus dem Thema. Foto 1 zeigt das Problem oder den Moment, Foto 2 die Lösung oder ein Detail. Menschen europäisch, verschiedene Altersgruppen und Berufe, nicht in die Kamera schauend. Keine lächelnden Büro-Gruppen, keine Kinder, keine bekannten Personen. Andere Berufe und Orte als in den letzten vier Artikeln.
 - Stil an jeden Prompt anhängen: „Documentary editorial photograph, 35mm lens, available light, honest skin texture, candid framing, deep blue and petrol tones. No text, no letters, no logos, no readable screens, no watermark.“
 - Einbauen: `python3 werkzeuge/ratgeber_bild.py <asset_url> <name>` (einmal je Foto; vorher `pip install pillow`). Das Ergebnis ansehen: Hände, Gesichter, Schrift. Kleine Logos auf Geräten sind egal (Marco). Fehlerhafte Bilder nicht verwenden.
-- Im Kopf: `foto: <name>` und `fototext: <deutsche Bildbeschreibung>`.
+- Im Kopf: `foto: <name>` und `fototext: <deutsche Bildbeschreibung>`. Dazu `fotofokus: <0–100>`: wo im Foto die Hauptperson steht (0 = ganz links, 50 = Mitte, 100 = ganz rechts).
+- Das Bild fürs Teilen (Überschrift, Logo, Foto) macht `werkzeuge/ratgeber_teilen.py` von selbst. Nach dem Bauen `assets/ratgeber/teilen/<slug>.jpg` ansehen: Ist die Person im Ausschnitt gut zu sehen? Sonst `fotofokus` ändern und neu bauen.
 - Im Text je eine eigene Zeile mit Leerzeilen davor und danach: `[[mockup]]` an der Stelle, die das Motiv erklärt (erste Hälfte), und `[[foto: <name2> | <deutsche Bildbeschreibung>]]` im letzten Drittel.
 - Klappen die Fotos nicht: `foto`, `fototext`, `[[mockup]]` und die Foto-Zeile weglassen. Dann wird das Motiv zum Titelbild und der Artikel erscheint trotzdem. Im Bericht erwähnen.
 
@@ -41,7 +42,7 @@ python3 werkzeuge/ratgeber_bauen.py --pruefen
 Fehler im Artikel beheben. Nie die Prüfregeln, das Faktenblatt oder `freigabe:` ändern. Geht es nach drei Versuchen nicht: nichts veröffentlichen, Grund melden.
 Dann im Themenplan die Zeile auf `[x]` setzen und das Datum anhängen, danach:
 ```
-python3 werkzeuge/ratgeber_bauen.py && python3 werkzeuge/teile_sync.py && python3 werkzeuge/version.py && python3 werkzeuge/seo.py
+python3 werkzeuge/ratgeber_bauen.py && python3 werkzeuge/ratgeber_teilen.py && python3 werkzeuge/teile_sync.py && python3 werkzeuge/version.py && python3 werkzeuge/seo.py
 ```
 `git status` ansehen: Erwartet sind der Artikel, der Themenplan, `assets/ratgeber/`, `ratgeber/`, `sitemap.xml`, `llms.txt`. Ist etwas anderes inhaltlich geändert: nicht pushen, melden.
 

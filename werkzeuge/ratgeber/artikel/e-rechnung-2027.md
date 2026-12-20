@@ -9,6 +9,7 @@ kategorie: Recht & Steuern
 freigabe: marco
 foto: e-rechnung-2027
 fototext: Schreiner steht in seiner Werkstatt am Schreibtisch und schaut skeptisch auf den Laptop neben einem Papierstapel
+fotofokus: 57
 motiv: erechnung
 faktenblatt: e-rechnung-2027
 cta_titel: Angebote, Rechnungen und Kunden an einem Ort.

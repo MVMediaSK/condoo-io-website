@@ -8,6 +8,7 @@ rang: 1
 kategorie: Kunden gewinnen
 foto: angebot-keine-antwort
 fototext: Selbstständiger lehnt abends an der Küchenzeile und schaut wartend auf sein Handy
+fotofokus: 42
 motiv: angebot
 faktenblatt: angebot-keine-antwort
 cta_titel: Nie wieder ein Angebot vergessen.

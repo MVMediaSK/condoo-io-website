@@ -8,6 +8,7 @@ rang: 4
 kategorie: Kunden gewinnen
 foto: facebook-link-limit
 fototext: Café-Besitzerin plant nach Feierabend am Tresen mit Laptop und Notizbuch ihre Beiträge
+fotofokus: 62
 motiv: links
 faktenblatt: facebook-link-limit
 cta_titel: Plane Deine Posts mit Überblick.

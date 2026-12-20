@@ -8,6 +8,7 @@ rang: 5
 kategorie: Website & Domains
 foto: domain-ladenschild
 fototext: Keramikerin schraubt auf einer Trittleiter das neue Schild über ihren Laden
+fotofokus: 38
 motiv: domain
 faktenblatt: domain-verbinden
 cta_titel: Deine Seite. Deine Adresse.

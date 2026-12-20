@@ -64,8 +64,8 @@ def build(page, t, mod):
     if OG_IMG.exists():
         img = BASE + '/assets/og/condooos-share.jpg'
         img_alt = 'condooOS – Die All-in-One für Europa'
-        if art and art.group(3) and (ROOT / f'assets/ratgeber/{art.group(3)}-og.jpg').exists():
-            img, img_alt = f'{BASE}/assets/ratgeber/{art.group(3)}-og.jpg', title
+        if art and (ROOT / f'assets/ratgeber/teilen/{page.parent.name}.jpg').exists():  # aus ratgeber_teilen.py
+            img, img_alt = f'{BASE}/assets/ratgeber/teilen/{page.parent.name}.jpg', title
         tags += [f'<meta property="og:image" content="{img}">', '<meta property="og:image:width" content="1200">',
                  '<meta property="og:image:height" content="630">', f'<meta property="og:image:alt" content="{e(img_alt)}">',
                  f'<meta name="twitter:image" content="{img}">']
@@ -90,7 +90,7 @@ def build(page, t, mod):
             {'@type': 'ListItem', 'position': 3, 'name': kopfzeile, 'item': url}]
         graph.append({'@type': 'BlogPosting', '@id': url + '#artikel', 'headline': kopfzeile, 'description': desc, 'inLanguage': 'de',
                       'datePublished': art.group(1), 'dateModified': art.group(2), 'mainEntityOfPage': {'@id': url},
-                      'author': {'@id': BASE + '/#org'}, 'publisher': {'@id': BASE + '/#org'}, 'image': img if OG_IMG.exists() else BASE + '/assets/icons/icon-512.png'})
+                      'author': {'@id': BASE + '/#org'}, 'publisher': {'@id': BASE + '/#org'}, 'image': f'{BASE}/assets/ratgeber/{art.group(3)}.webp' if art.group(3) else img if OG_IMG.exists() else BASE + '/assets/icons/icon-512.png'})
     q = faq(t)
     if q:
         graph.append({'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': q})
