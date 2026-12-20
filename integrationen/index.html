@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0E1A2B">
+<title>Integrationen: Stripe, WhatsApp, Google &amp; mehr · condooOS</title>
+<meta name="description" content="Verbinde condooOS mit Stripe, PayPal, WhatsApp, Slack, Google Kalender, Microsoft 365, Gmail und mehr. Alle Integrationen im Überblick, dazu API und Webhooks.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/space-grotesk-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/fonts.css?v=556a7a80">
+<link rel="stylesheet" href="/assets/site/basis.css?v=949a5a1c">
+<link rel="stylesheet" href="/assets/site/seiten.css?v=1c7f2980">
+<script src="/assets/site/site.js?v=d70676bd" defer></script><script src="/assets/site/motion.js?v=f7531816" defer></script>
+<link rel="stylesheet" href="/assets/site/motion.css?v=0a2bcaab">
+<link rel="stylesheet" href="/integrationen/integrationen.css?v=9e7388b9">
+<link rel="stylesheet" href="/assets/site/footer.css?v=1c7ffce9">
+<!--#seo h=b75ea961ed d=2026-12-20-->
+<link rel="canonical" href="https://condoo.io/integrationen/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="condooOS">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://condoo.io/integrationen/">
+<meta property="og:title" content="Integrationen: Stripe, WhatsApp, Google &amp; mehr · condooOS">
+<meta property="og:description" content="Verbinde condooOS mit Stripe, PayPal, WhatsApp, Slack, Google Kalender, Microsoft 365, Gmail und mehr. Alle Integrationen im Überblick, dazu API und Webhooks.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Integrationen: Stripe, WhatsApp, Google &amp; mehr · condooOS">
+<meta name="twitter:description" content="Verbinde condooOS mit Stripe, PayPal, WhatsApp, Slack, Google Kalender, Microsoft 365, Gmail und mehr. Alle Integrationen im Überblick, dazu API und Webhooks.">
+<meta property="og:image" content="https://condoo.io/assets/og/condooos-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="condooOS – Die All-in-One für Europa">
+<meta name="twitter:image" content="https://condoo.io/assets/og/condooos-share.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://condoo.io/#org","name":"condoo Systems OOD","brand":{"@type":"Brand","name":"condooOS"},"url":"https://condoo.io/","logo":"https://condoo.io/assets/icons/icon-512.png","email":"kontakt@condoo.systems","vatID":"BG207078733","sameAs":["https://www.youtube.com/@condooOS","https://www.facebook.com/condoo.os"],"address":{"@type":"PostalAddress","streetAddress":"Rilski Manastir 68","postalCode":"9022","addressLocality":"Varna","addressCountry":"BG"}},{"@type":"WebPage","@id":"https://condoo.io/integrationen/","url":"https://condoo.io/integrationen/","name":"Integrationen: Stripe, WhatsApp, Google & mehr · condooOS","description":"Verbinde condooOS mit Stripe, PayPal, WhatsApp, Slack, Google Kalender, Microsoft 365, Gmail und mehr. Alle Integrationen im Überblick, dazu API und Webhooks.","inLanguage":"de","isPartOf":{"@id":"https://condoo.io/#web"},"dateModified":"2026-12-20","abstract":"condooOS lässt sich mit Zahlungsanbietern wie Stripe, PayPal und GoCardless verbinden, mit WhatsApp, Telegram und Slack, mit Google Kalender und Microsoft 365, mit Gmail, SendGrid und Mailgun sowie mit Google Analytics und Google Sheets. Für alles andere gibt es Webhooks, eine API und eine MCP-Schnittstelle für KI-Clients.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"condooOS","item":"https://condoo.io/"},{"@type":"ListItem","position":2,"name":"Integrationen: Stripe, WhatsApp, Google & mehr","item":"https://condoo.io/integrationen/"}]}},{"@type":"FAQPage","@id":"https://condoo.io/integrationen/#faq","mainEntity":[{"@type":"Question","name":"Kosten die Integrationen extra?","acceptedAnswer":{"@type":"Answer","text":"Beim angebundenen Dienst gelten dessen eigene Preise, zum Beispiel die Gebühren von Stripe oder PayPal. Für WhatsApp und Android-SMS gibt es bei condooOS eine monatliche Grundgebühr. Alle Preise stehen auf der Seite Gebühren ."}},{"@type":"Question","name":"Was bedeutet „soon“?","acceptedAnswer":{"@type":"Answer","text":"Diese Verbindungen sind in condooOS schon vorgesehen, aber noch nicht freigeschaltet. Neuigkeiten findest Du im Changelog ."}},{"@type":"Question","name":"Wie sieht es mit dem Datenschutz aus?","acceptedAnswer":{"@type":"Answer","text":"Sobald Du einen Dienst verbindest, gehen die nötigen Daten auch an diesen Anbieter, je nach Dienst auch außerhalb der EU. Verbinde deshalb nur, was Du brauchst, und nenne den Dienst in Deiner Datenschutzerklärung. Mehr dazu auf unserer DSGVO-Seite ."}},{"@type":"Question","name":"Kann ich eine Verbindung wieder trennen?","acceptedAnswer":{"@type":"Answer","text":"Ja, jederzeit in den Einstellungen unter „Integrationen“."}}]}]}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<!--#kopf-->
+<header class="nav" id="top">
+  <div class="nav-in">
+    <a href="/" class="nav-brand" aria-label="condooOS Startseite"><img src="/assets/condooos-logo.svg" alt="condooOS" width="150" height="44"></a>
+    <nav class="nav-links" id="nav" aria-label="Hauptnavigation">
+      <a href="/features/">Funktionen</a>
+      <a href="/warum/">Warum condooOS?</a>
+      <a href="/fuer-wen/">Für wen?</a>
+      <a href="/dsgvo/">DSGVO</a>
+      <a href="/preise/">Preise</a>
+      <a href="https://app.condoo.io" class="nav-login-m">Login</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="https://app.condoo.io" class="nav-login">Login</a>
+      <a href="/checkout-complete" class="btn btn-sm">10 Tage testen</a>
+      <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!--/kopf-->
+<main id="main">
+
+<section class="ig-hero">
+  <div class="wrap ig-hero-in">
+    <div>
+      <h1>Verbinde, was Du <span class="grad">schon nutzt.</span></h1>
+      <p class="lead">Dein Zahlungsanbieter, Dein Kalender, Dein WhatsApp: condooOS arbeitet mit den Diensten zusammen, die Du heute schon hast.</p>
+      <nav class="ig-nav" aria-label="Kategorien"><a href="#zahlung">Zahlungsanbieter</a><a href="#kommunikation">Kommunikation</a><a href="#email">E-Mail</a><a href="#kalender">Kalender</a><a href="#marketing">Marketing &amp; Auswertung</a><a href="#bewertungen">Bewertungen</a><a href="#daten">Daten &amp; Umzug</a><a href="#offen">API &amp; KI</a></nav>
+    </div>
+    <div class="ig-netz" role="img" aria-label="condooOS in der Mitte, verbunden mit Stripe, Google Kalender, WhatsApp, PayPal, Gmail, Slack, Google Analytics und Telegram"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40" stroke-width=".3"/><path class="ig-l" d="M50.0 10.0L50 50" style="stroke-width:.45;stroke-dasharray:1.2 2"/><path class="ig-l" d="M78.3 21.7L50 50" style="stroke-width:.45;stroke-dasharray:1.2 2"/><path class="ig-l" d="M90.0 50.0L50 50" style="stroke-width:.45;stroke-dasharray:1.2 2"/><path class="ig-l" d="M78.3 78.3L50 50" style="stroke-width:.45;stroke-dasharray:1.2 2"/><path class="ig-l" d="M50.0 90.0L50 50" style="stroke-width:.45;stroke-dasharray:1.2 2"/><path class="ig-l" d="M21.7 78.3L50 50" style="stroke-width:.45;stroke-dasharray:1.2 2"/><path class="ig-l" d="M10.0 50.0L50 50" style="stroke-width:.45;stroke-dasharray:1.2 2"/><path class="ig-l" d="M21.7 21.7L50 50" style="stroke-width:.45;stroke-dasharray:1.2 2"/></svg><span class="ig-k" style="--x:50.0%;--y:10.0%"><img src="/assets/logos/stripe.svg" alt=""></span><span class="ig-k" style="--x:78.3%;--y:21.7%"><img src="/assets/logos/google-kalender.svg" alt=""></span><span class="ig-k" style="--x:90.0%;--y:50.0%"><img src="/assets/logos/whatsapp.svg" alt=""></span><span class="ig-k" style="--x:78.3%;--y:78.3%"><img src="/assets/logos/paypal.svg" alt=""></span><span class="ig-k" style="--x:50.0%;--y:90.0%"><img src="/assets/logos/gmail.svg" alt=""></span><span class="ig-k" style="--x:21.7%;--y:78.3%"><img src="/assets/logos/slack.svg" alt=""></span><span class="ig-k" style="--x:10.0%;--y:50.0%"><img src="/assets/logos/google-analytics.svg" alt=""></span><span class="ig-k" style="--x:21.7%;--y:21.7%"><img src="/assets/logos/telegram.svg" alt=""></span><span class="ig-k mitte" style="--x:50%;--y:50%"><img src="/favicon.svg" alt=""></span></div>
+  </div>
+</section>
+
+<!--#kurz-->
+<section class="kurz" aria-labelledby="kurz-t">
+  <div class="wrap"><div class="kurz-box">
+    <p class="kurz-k" id="kurz-t">Kurz erklärt</p>
+    <p class="kurz-a">condooOS lässt sich mit Zahlungsanbietern wie Stripe, PayPal und GoCardless verbinden, mit WhatsApp, Telegram und Slack, mit Google Kalender und Microsoft 365, mit Gmail, SendGrid und Mailgun sowie mit Google Analytics und Google Sheets. Für alles andere gibt es Webhooks, eine API und eine MCP-Schnittstelle für KI-Clients.</p>
+  </div></div>
+</section>
+<!--/kurz-->
+
+<div class="ig-liste">
+  <div class="wrap">
+    <section class="ig-kat" id="zahlung" aria-labelledby="zahlung-t">
+      <div class="ig-kat-t"><h2 id="zahlung-t">Zahlungs&shy;anbieter</h2><p>Das Geld Deiner Kunden kommt direkt auf Dein Konto beim Anbieter.</p></div>
+      <div class="ig-karten">
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/stripe.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>Stripe</h3><p>Karten, Bankeinzug, Klarna und weitere Zahlarten, die Du in Stripe aktivierst.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/paypal.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>PayPal</h3><p>Einmalige Zahlungen und Abos über Dein PayPal-Konto.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/gocardless.png" alt="" width="30" height="30" loading="lazy"></span><div><h3>GoCardless</h3><p>Lastschriften, einmalig oder wiederkehrend, in über 30 Ländern.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/authorize-net.png" alt="" width="30" height="30" loading="lazy"></span><div><h3>Authorize.net</h3><p>Kreditkarten und elektronische Schecks.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/nmi.png" alt="" width="30" height="30" loading="lazy"></span><div><h3>NMI</h3><p>Kartenzahlungen über Dein Händlerkonto bei NMI.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/razorpay.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>Razorpay</h3><p>Zahlungen und Abos für Kunden in Indien.</p></div></article>
+      </div>
+    </section>
+    <section class="ig-kat" id="kommunikation" aria-labelledby="kommunikation-t">
+      <div class="ig-kat-t"><h2 id="kommunikation-t">Kommunikation</h2><p>Nachrichten landen in einem Posteingang, direkt beim passenden Kontakt. Live-Chat ist schon eingebaut.</p></div>
+      <div class="ig-karten">
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/whatsapp.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>WhatsApp <span class="ig-gratis">Kostenlos senden</span></h3><p>Schreib mit Deiner eigenen Nummer über WhatsApp Web. 0&nbsp;$ pro Nachricht, nur <a href="/gebuehren/#nutzungskosten">19&nbsp;$ Grundgebühr</a> im Monat.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2.500"/><path d="M11 18.500h2"/></svg></span><div><h3>Android-SMS <span class="ig-gratis">Kostenlos senden</span></h3><p>Sende SMS über Dein eigenes Android-Handy. 0&nbsp;$ pro SMS bei condooOS, nur <a href="/gebuehren/#nutzungskosten">17&nbsp;$ Grundgebühr</a> im Monat. Es gilt Dein Handytarif.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M8 10.500h.01M12 10.500h.01M16 10.500h.01"/></svg></span><div><h3>SMS</h3><p>SMS senden und empfangen, direkt aus condooOS.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16.500v2.800a1.900 1.900 0 0 1-2.100 1.900A18.500 18.500 0 0 1 2.900 5.100 1.900 1.900 0 0 1 4.800 3h2.800a1.900 1.900 0 0 1 1.900 1.600c.1.900.3 1.800.6 2.600a1.900 1.900 0 0 1-.4 2L8.500 10.400a15 15 0 0 0 5.100 5.100l1.200-1.200a1.900 1.900 0 0 1 2-.4c.8.3 1.700.5 2.600.6a1.900 1.900 0 0 1 1.600 2z"/></svg></span><div><h3>Telefon</h3><p>Mit eigener Rufnummer anrufen und angerufen werden.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/telegram.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>Telegram</h3><p>Beantworte Telegram-Nachrichten aus dem Posteingang.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/slack.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>Slack</h3><p>Nachrichten aus Deinem Slack-Workspace senden und empfangen.</p></div></article>
+        <article class="ig-karte ig-neu"><span class="ig-logo"><img src="/assets/logos/whatsapp.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>WhatsApp Business <span class="fee-soon">soon</span></h3><p>Die offizielle Anbindung über die WhatsApp-Business-Schnittstelle (API) kommt bald.</p></div></article>
+        <div class="ig-bald"><b>Folgt bald:</b><span class="ig-b"><img src="/assets/logos/messenger.svg" alt="" width="18" height="18" loading="lazy">Messenger<span class="fee-soon">soon</span></span><span class="ig-b"><img src="/assets/logos/instagram.svg" alt="" width="18" height="18" loading="lazy">Instagram<span class="fee-soon">soon</span></span><span class="ig-b"><img src="/assets/logos/imessage.svg" alt="" width="18" height="18" loading="lazy">iMessage<span class="fee-soon">soon</span></span></div>
+      </div>
+    </section>
+    <section class="ig-kat" id="email" aria-labelledby="email-t">
+      <div class="ig-kat-t"><h2 id="email-t">E-Mail</h2><p>Sende über Deine eigene Domain oder über den Dienst, den Du schon hast.</p></div>
+      <div class="ig-karten">
+        <article class="ig-karte"><span class="ig-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.600 3.800 5.600 3.800 9s-1.300 6.400-3.800 9c-2.500-2.600-3.800-5.600-3.800-9S9.500 5.600 12 3z"/></svg></span><div><h3>Eigene Domain</h3><p>E-Mails über Deine Domain senden und empfangen, ganz ohne Zusatzdienst.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/gmail.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>Gmail &amp; Google Workspace</h3><p>Direkt aus dem CRM über Dein Google-Konto senden.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.500 8 6 8-6"/></svg></span><div><h3>SMTP &amp; IMAP</h3><p>Jedes andere Postfach anbinden, zum Senden und Empfangen.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/sendgrid.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>SendGrid</h3><p>Versand mit Rückmeldung zu Zustellung, Öffnungen und Klicks.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/mailgun.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>Mailgun</h3><p>Für den Versand größerer Mengen.</p></div></article>
+      </div>
+    </section>
+    <section class="ig-kat" id="kalender" aria-labelledby="kalender-t">
+      <div class="ig-kat-t"><h2 id="kalender-t">Kalender</h2><p>Belegte Zeiten werden erkannt, neue Buchungen eingetragen. Doppelte Termine fallen weg.</p></div>
+      <div class="ig-karten">
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/google-kalender.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>Google Kalender</h3><p>Termine abgleichen, auch über mehrere Google-Konten.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/microsoft.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>Microsoft 365 &amp; Outlook</h3><p>Buchungen erscheinen in Outlook, Änderungen kommen zurück.</p></div></article>
+        <div class="ig-bald"><b>Folgt bald:</b><span class="ig-b"><img src="/assets/logos/icloud.svg" alt="" width="18" height="18" loading="lazy">Apple iCloud<span class="fee-soon">soon</span></span></div>
+      </div>
+    </section>
+    <section class="ig-kat" id="marketing" aria-labelledby="marketing-t">
+      <div class="ig-kat-t"><h2 id="marketing-t">Marketing &amp; Auswertung</h2><p>Sieh, was Deine Seiten und Kampagnen bringen.</p></div>
+      <div class="ig-karten">
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/google-analytics.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>Google Analytics 4</h3><p>Besuche auf Deinen Websites und Funnels messen, bei aktivem Cookie-Banner erst nach Zustimmung.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/meta.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>Facebook Conversions API</h3><p>Käufe, Leads und Anmeldungen aus Automationen an Meta melden.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/youtube.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>YouTube</h3><p>Videos aus dem Social Planner hochladen und veröffentlichen.</p></div></article>
+        <div class="ig-bald"><b>Folgt bald:</b><span class="ig-b"><img src="/assets/logos/facebook.svg" alt="" width="18" height="18" loading="lazy">Facebook Lead Ads<span class="fee-soon">soon</span></span><span class="ig-b"><img src="/assets/logos/facebook.svg" alt="" width="18" height="18" loading="lazy">Facebook-Beiträge<span class="fee-soon">soon</span></span><span class="ig-b"><img src="/assets/logos/instagram.svg" alt="" width="18" height="18" loading="lazy">Instagram-Beiträge<span class="fee-soon">soon</span></span></div>
+      </div>
+    </section>
+    <section class="ig-kat" id="bewertungen" aria-labelledby="bewertungen-t">
+      <div class="ig-kat-t"><h2 id="bewertungen-t">Bewer&shy;tungen</h2><p>Sieh, was Kunden über Dich schreiben, und antworte gleich.</p></div>
+      <div class="ig-karten">
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/google-unternehmen.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>Google Unternehmens&shy;profil</h3><p>Google-Bewertungen abrufen und direkt beantworten.</p></div></article>
+        <div class="ig-bald"><b>Folgt bald:</b><span class="ig-b"><img src="/assets/logos/facebook.svg" alt="" width="18" height="18" loading="lazy">Facebook<span class="fee-soon">soon</span></span><span class="ig-b"><img src="/assets/logos/trustpilot.svg" alt="" width="18" height="18" loading="lazy">Trustpilot<span class="fee-soon">soon</span></span><span class="ig-b"><img src="/assets/logos/yelp.svg" alt="" width="18" height="18" loading="lazy">Yelp<span class="fee-soon">soon</span></span></div>
+      </div>
+    </section>
+    <section class="ig-kat" id="daten" aria-labelledby="daten-t">
+      <div class="ig-kat-t"><h2 id="daten-t">Daten &amp; Umzug</h2><p>Nimm mit, was Du schon hast.</p></div>
+      <div class="ig-karten">
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/google-sheets.svg" alt="" width="30" height="30" loading="lazy"></span><div><h3>Google Sheets</h3><p>Kontaktdaten aus Automationen automatisch in Tabellen schreiben.</p></div></article>
+        <article class="ig-karte"><span class="ig-logo"><img src="/assets/logos/highlevel.png" alt="" width="30" height="30" loading="lazy"></span><div><h3>HighLevel</h3><p>Kontakte, Pipelines und Unterhaltungen importieren. <a href="/highlevel-alternative/#umzug">Zur Umzugshilfe</a></p></div></article>
+      </div>
+    </section>
+  </div>
+</div>
+
+<section class="sec" id="offen" style="padding-top:24px">
+  <div class="wrap">
+    <div class="ig-offen">
+      <div><h2>Dein Tool ist nicht dabei?</h2><p>Dann verbindest Du es selbst oder lässt es jemanden machen, der sich damit auskennt. Die Zugänge legst Du in den Einstellungen an und entscheidest bei jedem Schlüssel, was er darf.</p></div>
+      <ul>
+        <li><span class="ig-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 .400l3-3a4 4 0 0 0-5.700-5.700L12 7M14 10a4 4 0 0 0-6-.400l-3 3a4 4 0 0 0 5.700 5.700L12 17"/></svg></span><div><b>Webhooks</b><span>Andere Programme starten Deine Automationen, zum Beispiel bei einer neuen Anfrage.</span></div></li>
+        <li><span class="ig-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><div><b>API</b><span>Daten lesen und schreiben, mit eigenen Rollen und auf Wunsch nur von bestimmten IP-Adressen.</span></div></li>
+        <li><span class="ig-logo"><img src="/assets/logos/mcp.svg" alt="" width="30" height="30" loading="lazy"></span><div><b>MCP für KI-Clients</b><span>Verbinde KI-Programme, die MCP unterstützen, zum Beispiel Claude, mit Deinem Konto.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq" style="padding-top:24px">
+  <div class="wrap faq-grid">
+    <div><h2 class="h2">Was Du vielleicht noch wissen willst</h2></div>
+    <div class="faq-list">
+      <details><summary>Kosten die Integrationen extra?</summary><p>Beim angebundenen Dienst gelten dessen eigene Preise, zum Beispiel die Gebühren von Stripe oder PayPal. Für WhatsApp und Android-SMS gibt es bei condooOS eine monatliche Grundgebühr. Alle Preise stehen auf der Seite <a href="/gebuehren/">Gebühren</a>.</p></details>
+      <details><summary>Was bedeutet „soon“?</summary><p>Diese Verbindungen sind in condooOS schon vorgesehen, aber noch nicht freigeschaltet. Neuigkeiten findest Du im <a href="/changelog/">Changelog</a>.</p></details>
+      <details><summary>Wie sieht es mit dem Datenschutz aus?</summary><p>Sobald Du einen Dienst verbindest, gehen die nötigen Daten auch an diesen Anbieter, je nach Dienst auch außerhalb der EU. Verbinde deshalb nur, was Du brauchst, und nenne den Dienst in Deiner Datenschutzerklärung. Mehr dazu auf unserer <a href="/dsgvo/">DSGVO-Seite</a>.</p></details>
+      <details><summary>Kann ich eine Verbindung wieder trennen?</summary><p>Ja, jederzeit in den Einstellungen unter „Integrationen“.</p></details>
+    </div>
+  </div>
+  <div class="wrap"><p class="ig-marken">Alle genannten Marken und Logos gehören den jeweiligen Inhabern. Sie zeigen nur, womit sich condooOS verbinden lässt, und bedeuten keine Partnerschaft.</p></div>
+</section>
+
+<section class="final" style="padding-top:96px">
+  <div class="wrap final-in">
+    <h2>Probier es mit Deinen Tools aus.</h2>
+    <p>Teste condooOS 10 Tage kostenlos und verbinde, was Du schon hast.</p>
+    <a class="btn btn-light" href="/checkout-complete">10 Tage kostenlos testen <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+</main>
+<!--#fuss-->
+<footer class="foot ft">
+  <div class="ft-in">
+    <div class="ft-top">
+      <p class="ft-claim">Dein Business. Ein System.<br><span>Ohne Tool-Chaos.</span></p>
+      <div class="ft-cta"><a class="ft-btn" href="/checkout-complete">10 Tage kostenlos testen <span aria-hidden="true">→</span></a><a class="ft-ghost" href="https://app.condoo.io">Login</a></div>
+    </div>
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a href="/" aria-label="condooOS Startseite"><img src="/assets/condooos-logo-light.svg" alt="condooOS – Built for Europe" width="168" height="49" loading="lazy"></a>
+        <p>Die All-in-One für Europa. Websites, CRM, Kommunikation, Automationen und Kurse in einem System – mit Servern in Frankfurt.</p>
+        <div class="ft-kontakt">
+          <a class="ft-status" href="https://status.condoo.io" target="_blank" rel="noopener"><i aria-hidden="true"></i>Systemstatus ansehen <span aria-hidden="true">↗</span></a>
+          <div class="ft-social">
+            <a href="https://www.facebook.com/condoo.os" target="_blank" rel="noopener" aria-label="condooOS auf Facebook" title="condooOS auf Facebook"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><defs><linearGradient id="ftFb" gradientUnits="userSpaceOnUse" x1="5" y1="29" x2="27" y2="3"><stop offset="0" stop-color="#1668FF"/><stop offset="1" stop-color="#5CB8FF"/></linearGradient></defs><g fill="none" stroke="url(#ftFb)" stroke-width="2.7"><rect x="3.35" y="3.35" width="25.3" height="25.3" rx="7.6"/><path stroke-width="3" d="M17.3 28.4V13.4c0-2.6 1.4-4 3.9-4h1.9M12.6 17.3h9.7"/></g></svg></a>
+            <a href="https://www.instagram.com/condoo.os/" target="_blank" rel="noopener" aria-label="condooOS auf Instagram" title="condooOS auf Instagram"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><defs><linearGradient id="ftIg" gradientUnits="userSpaceOnUse" x1="5" y1="29" x2="27" y2="3"><stop offset="0" stop-color="#FFC94D"/><stop offset=".3" stop-color="#FF7A3D"/><stop offset=".58" stop-color="#F0387A"/><stop offset=".82" stop-color="#C13BD0"/><stop offset="1" stop-color="#7B5CFF"/></linearGradient></defs><g fill="none" stroke="url(#ftIg)" stroke-width="2.7"><rect x="3.35" y="3.35" width="25.3" height="25.3" rx="7.6"/><circle cx="16" cy="16" r="5.9"/></g><circle cx="23.3" cy="8.7" r="1.75" fill="url(#ftIg)"/></svg></a>
+            <a href="https://www.youtube.com/@condooOS" target="_blank" rel="noopener" aria-label="condooOS auf YouTube" title="condooOS auf YouTube"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><defs><linearGradient id="ftYt" gradientUnits="userSpaceOnUse" x1="5" y1="29" x2="27" y2="3"><stop offset="0" stop-color="#FF1F3D"/><stop offset="1" stop-color="#FF7A6B"/></linearGradient></defs><rect x="3.35" y="3.35" width="25.3" height="25.3" rx="7.6" fill="none" stroke="url(#ftYt)" stroke-width="2.7"/><path d="M13.2 11.1v9.8l8.1-4.9Z" fill="url(#ftYt)" stroke="url(#ftYt)" stroke-width="1.8" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <nav aria-label="Produkt"><b>Produkt</b><a href="/features/">Funktionen</a><a href="/ki-agenten/">KI-Agenten</a><a href="/ki-website-builder/">KI-Website-Builder</a><a href="/integrationen/">Integrationen</a><a href="/preise/">Preise</a><a href="/fuer-wen/">Für wen?</a><a href="/warum/">Warum condooOS?</a></nav>
+      <nav aria-label="Vergleiche und Umstieg"><b>Vergleiche &amp; Umstieg</b><a href="/highlevel-alternative/">condooOS vs. HighLevel</a><a href="/builderall-alternative/">condooOS vs. Builderall</a><a href="/simvoly-alternative/">condooOS vs. Simvoly</a><a href="/highlevel-alternative/#umzug">Kostenlose Umzugshilfe</a><a href="/dsgvo/">DSGVO &amp; Datenschutz</a></nav>
+      <nav aria-label="Hilfe und Ressourcen"><b>Hilfe &amp; Ressourcen</b><a href="/ratgeber/">Ratgeber</a><a href="https://app.condoo.io/help-centre.html?lang=de" target="_blank" rel="noopener">Hilfe-Center <span aria-hidden="true">↗</span></a><a href="https://status.condoo.io" target="_blank" rel="noopener">Systemstatus <span aria-hidden="true">↗</span></a><a href="/changelog/">Changelog</a><a href="/gebuehren/">Gebühren</a><a href="/tools/">Kostenlose Tools</a><a href="/warum/#persoenlich">Persönlicher Support</a><a href="/kontakt/">Kontakt</a></nav>
+      <nav aria-label="Partner"><b>Partner</b><a href="/reseller/">Reseller</a><a href="/whitelabel/">Whitelabel</a><a href="/affiliate-programm/">Affiliate-Programm</a><a href="/condoo-paws/">condoo.Paws</a></nav>
+      <nav aria-label="Rechtliches"><b>Rechtliches</b><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a><a href="/avv/">AVV</a><a href="/nutzungsbedingungen/">Nutzungsbedingungen</a><a href="/affiliate-agb/">Affiliate-AGB</a><a href="/agb-reseller/">Reseller &amp; Whitelabel</a></nav>
+    </div>
+    <div class="ft-family">
+      <b>Mehr von condoo</b>
+      <div class="ft-fam-list">
+        <a class="ft-fam" href="https://condoo.page/alt-rein-neu-raus/" target="_blank" rel="noopener"><span class="ft-fam-ic" style="--c1:#2A4DD1;--c2:#4BA2E3" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 13h8M8 16h5"/></svg></span><span class="ft-fam-tx"><strong>condooPage <span aria-hidden="true">↗</span></strong><small>Landingpages per Klick oder per KI</small></span></a>
+        <a class="ft-fam" href="https://condoo.studio" target="_blank" rel="noopener"><span class="ft-fam-ic" style="--c1:#7B5CFF;--c2:#C13BD0" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/><path d="M18.5 15.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8z"/></svg></span><span class="ft-fam-tx"><strong>condoo.Studio <span aria-hidden="true">↗</span></strong><small>Bilder, Videos, Voice &amp; Musik mit KI</small></span></a>
+        <a class="ft-fam" href="https://prompts.condoo.studio" target="_blank" rel="noopener"><span class="ft-fam-ic" style="--c1:#E8275F;--c2:#FF7A3D" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8h10M7 12h10M7 16h6"/></svg></span><span class="ft-fam-tx"><strong>condoo.Prompts <span aria-hidden="true">↗</span></strong><small>Fertige Prompts für Bilder, Videos &amp; Webseiten</small></span></a>
+        <a class="ft-fam" href="https://condoo-host.com" target="_blank" rel="noopener"><span class="ft-fam-ic" style="--c1:#2E9C8C;--c2:#68D2BF" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><span class="ft-fam-tx"><strong>condoo.Host <span aria-hidden="true">↗</span></strong><small>Domains und sichere E-Mail-Postfächer</small></span></a>
+      </div>
+    </div>
+    <div class="ft-bottom"><span>© 2026 condoo Systems OOD · Varna, Bulgarien</span><span class="ft-badges"><span>Server in Frankfurt</span><span>DSGVO-ready</span><span class="mono">Built for Europe ✦</span></span></div>
+  </div>
+</footer>
+<script src="/assets/site/partner-zuordnung.js?v=a2d5a93e" defer></script>
+<script src="/assets/site/sprachassistent.js?v=f949424a" defer></script>
+<!--/fuss-->
+</body>
+</html>
