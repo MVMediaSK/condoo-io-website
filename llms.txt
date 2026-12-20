@@ -55,6 +55,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 <!--#ratgeber-->
 ## Ratgeber
 
+- [Falsches Vorschaubild auf Facebook? So zeigt Dein Link das richtige](https://condoo.io/ratgeber/vorschaubild-beim-teilen/): Deine Seite ist neu, aber Facebook zeigt das alte Bild oder gar keins? So legst Du ein Vorschaubild fest und aktualisierst es im Sharing Debugger.
 - [Seite fertig: So kommt sie unter Deine eigene Domain](https://condoo.io/ratgeber/domain-verbinden/): Deine neue Seite ist fertig, jetzt fehlt die Adresse. So kaufst Du Deine Domain oder ziehst sie um, verbindest sie und hast alles aus einer Hand.
 - [Facebook-Link-Limit: Nur noch 8 Beiträge mit Link pro Monat](https://condoo.io/ratgeber/facebook-link-limit/): Facebook begrenzt Beiträge mit Links auf vielen Seiten. Was zählt, was nicht zählt und wie Du Deine Posts im Planer jetzt richtig vorbereitest.
 - [E-Rechnung 2027: Wen es ab Januar trifft und wer noch Zeit hat](https://condoo.io/ratgeber/e-rechnung-2027/): Ab 1. Januar 2027 müssen größere Betriebe in Deutschland E-Rechnungen schreiben. Prüfe in einer Minute, ob Du dazugehörst und was zu tun ist.

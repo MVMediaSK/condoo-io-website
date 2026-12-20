@@ -119,7 +119,17 @@ def domain():
     o += r(60, 290, 520, 62, '#0E1A2B', 16) + t(86, 328, 'CNAME', 17, M, 600) + t(176, 328, 'www', 17, W) + t(236, 328, '→', 18, '#9DB0F0') + t(270, 328, 'condooOS', 17, W, 600)
     return o + r(452, 304, 106, 34, '#1F5F56', 17) + haken(476, 322, M, .8) + t(494, 327, 'Aktiv', 15, W, 600)
 
+def teilen():
+    def karte(x, bild):
+        return r(x, 50, 236, 218, W, 16) + bild + linien(x + 20, 218, [150, 110])
+    o = karte(52, r(52, 50, 236, 144, '#D5DCE6', 16) + r(52, 170, 236, 24, '#D5DCE6', 0) + p('M148 100l44 44M192 100l-44 44', '#9AA7B8', 6))
+    o += karte(352, r(352, 50, 236, 144, '#DCE8FB', 16) + r(352, 170, 236, 24, '#DCE8FB', 0) + p('M372 172l50-50 38 34 32-26 76 42', S, 6) + c(540, 88, 14, M))
+    o += t(304, 158, '→', 30, W, 600)
+    o += r(52, 300, 536, 60, '#0E1A2B', 16) + t(76, 337, 'deine-firma.de', 18, W) + r(404, 312, 168, 36, '#2A4DD1', 18)
+    return o + t(488, 336, 'Erneut scrapen', 16, W, 600, 'middle')
+
 MOTIVE = {
+    'teilen': ('linear-gradient(135deg,#1F6F86,#55B5A6)', teilen),
     'domain': ('linear-gradient(135deg,#2A4DD1,#4BA2E3)', domain),
     'links': ('linear-gradient(135deg,#2A4DD1,#4BA2E3)', links), 'erechnung': ('linear-gradient(135deg,#0E1A2B,#15233A)', erechnung),
     'telefon': ('linear-gradient(135deg,#E9EEFF,#DDF3F7)', telefon), 'angebot': ('linear-gradient(135deg,#EEF3FF,#DCE8FB)', angebot),
