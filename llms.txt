@@ -21,18 +21,18 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 
 - KI Page- & Funnel-Builder: Websites, Funnels und Landingpages per Prompt oder aus hunderten Design-Blöcken und Seitenvorlagen; jede KI-Seite zu 100 % per Drag & Drop oder im Code bearbeitbar
 - Formularbuilder & Umfragen; Onlineshop, Checkouts, Upsells & Gutscheine; Angebote & Rechnungen; Abonnementverwaltung
-- CRM mit unbegrenzten Kontakten, Pipelines, Omnichannel-Posteingang (E-Mail, SMS, WhatsApp, Livechat, Social), Ticket-Support, Kundenportal
+- CRM mit unbegrenzten Kontakten, Pipelines, Omnichannel-Posteingang (E-Mail, SMS, WhatsApp, Telegram, Livechat), Ticket-Support, Kundenportal
 - Kalender & Terminbuchung, Meetings bis 10 Personen
 - E-Mail-Marketing & Broadcasts, Reporting & Analytics, eigenes Affiliate-Programm
 - Automationen & Workflows, KI-Agenten, Livechat & KI-Chatbots
 - Onlinekurse & Videohosting, Memberbereiche & Communities, Webinarplattform, Quizze & Zertifikate, Mediathek
 - Social Media Planner, Reputationsmanagement (Bewertungen), E-Signatur
-- KI-Agenten per Chat und Voice (über 70 Sprachen) auf allen verbundenen Kanälen (WhatsApp, Facebook, Instagram, Webchat, SMS, E-Mail, Telefon)
+- KI-Agenten per Chat und Voice (über 70 Sprachen) auf allen verbundenen Kanälen (WhatsApp, Webchat, SMS, E-Mail, Telefon); Facebook und Instagram folgen
 - Double-Opt-in als eigener Workflow-Schritt mit Weg für bestätigt / nicht bestätigt; Opt-in-Listen, Opt-out-Wörter, Einwilligungs-Export
 - Eigene Affiliate-Programme: Programme, Provisionen, Partner-Portal, Werbemittel, Auszahlungen
 - Screen Recorder (Bildschirm & Mikrofon) für Support, Anleitungen und Kurse
 - Whitelabel: eigener KI-Assistent mit eigenem Namen für die Nutzer der Unterkonten
-- Posteingang mit 13 Kanälen: E-Mail, SMS, WhatsApp privat & Business, Messenger, Instagram, Android-SMS, Telegram, Slack, Telefon, Live-Chat, Team-Chat, API; iMessage folgt
+- Posteingang mit 10 Kanälen: E-Mail, SMS, WhatsApp, Android-SMS, Telegram, Slack, Telefon, Live-Chat, Team-Chat, API; Messenger, Instagram, WhatsApp Business und iMessage folgen
 - Telefonsystem (eigene Nummern kaufen, Anrufverlauf), Domains & E-Mail-Postfächer über condoo Hosting
 - Blueprints & Schnellstart, Konto-Importer, condooOS-App fürs Handy, Whiteboard, Tracking-Links, gespeicherte Antworten, Google Sheets, API & eigene Apps
 - Rollen & Berechtigungen: pro Funktion Lesen/Erstellen/Ändern/Löschen in 25 Bereichen, Abteilungen, Audit-Protokolle
