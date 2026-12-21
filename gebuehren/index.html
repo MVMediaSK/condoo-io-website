@@ -12,9 +12,10 @@
 <link rel="stylesheet" href="/assets/site/basis.css?v=990bf733">
 <link rel="stylesheet" href="/assets/site/seiten.css?v=1c7f2980">
 <script src="/assets/site/site.js?v=d70676bd" defer></script><script src="/assets/site/motion.js?v=f7531816" defer></script>
+<link rel="stylesheet" href="/gebuehren/gebuehren.css?v=67ac2457">
 <script src="/gebuehren/gebuehren.js?v=6429531f" defer></script>
 <link rel="stylesheet" href="/assets/site/motion.css?v=0a2bcaab">
-<!--#seo h=217b079055 d=2026-12-21-->
+<!--#seo h=e860bce4b3 d=2026-12-21-->
 <link rel="canonical" href="https://condoo.io/gebuehren/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="condooOS">
@@ -85,7 +86,7 @@
 
 <main id="main">
 
-<section class="page-hero">
+<section class="page-hero gb-hero">
   <div class="wrap">
     <p class="kicker"><span class="eu-dot" aria-hidden="true"></span>Klare Kosten · klares Prinzip</p>
     <h1>Dein Plan steht.<br><span class="grad">Dein Verbrauch zählt.</span></h1>
@@ -110,7 +111,7 @@
 </section>
 <!--/kurz-->
 
-<section class="sec" id="rechner">
+<section class="sec gb-rech" id="rechner">
   <div class="wrap">
     <div class="sec-head gc-head">
       <p class="eyebrow">Pay per Use · Dein Nutzungsguthaben</p>
@@ -140,17 +141,20 @@
   </div>
 </section>
 
-<section class="sec" id="nutzungskosten" style="background:var(--paper)">
+<section class="sec gb-kosten" id="nutzungskosten">
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">Die Nutzungskosten im Überblick</p>
       <h2 class="h2">Was wird <span class="dim">wie abgerechnet?</span></h2>
       <p class="body">Hier findest Du die aktuellen Nutzungspreise. Noch offene Preise werden ergänzt – <b>„Preis folgt“ bedeutet nicht kostenlos.</b></p>
     </div>
+    <nav class="gb-nav" aria-label="Kategorien">
+      <a href="#kommunikation" style="--k:#1F3FB8">Kommunikation</a><a href="#ki" style="--k:#5A30BF">KI-Nutzung</a><a href="#speicher" style="--k:#0B6A62">Hosting &amp; Speicher</a><a href="#telefonie" style="--k:#A24E0C">Telefonie</a>
+    </nav>
     <div class="fee-usd"><b>Preise in US-Dollar, Guthaben in Euro</b><p>Alle Nutzungskosten werden in US-Dollar abgerechnet. Dein Nutzungsguthaben (Wallet) läuft in Euro: Jeder Verbrauch wird zum tagesaktuellen Kurs umgerechnet und in Euro abgezogen.</p></div>
     <div class="fee-tables">
       <div class="fee-col">
-      <div class="fee-table" id="kommunikation"><h3>Kommunikation</h3><p>Vom ersten Kontakt bis zum persönlichen Austausch.</p>
+      <div class="fee-table gb-t" id="kommunikation" style="--k:#1F3FB8"><div class="gb-kopf"><span class="gb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4z"/></svg></span><div><h3>Kommunikation</h3><p>Vom ersten Kontakt bis zum persönlichen Austausch.</p></div></div>
         <table><thead><tr><th>Leistung</th><th>Einheit</th><th>Preis</th></tr></thead><tbody>
         <tr class="fee-g"><th colspan="3" scope="colgroup">E-Mail</th></tr>
         <tr data-p="mail"><td>E-Mail-Versand</td><td>pro E-Mail</td><td class="price">0,0012 $</td></tr>
@@ -172,7 +176,7 @@
         <tr data-p="imsg"><td>iMessage <span class="fee-soon">soon</span></td><td>pro Nachricht</td><td><span class="tbd">Preis folgt</span></td></tr>
         </tbody></table>
         <p class="fee-fn" id="fn-whatsapp">* Gemeint ist die Anbindung über WhatsApp Web, nicht die offizielle WhatsApp-Business-Schnittstelle (API). Nicht für Massenversand geeignet. Die offizielle Schnittstelle kommt bald als eigene Anbindung.</p></div>
-      <div class="fee-table" id="speicher"><h3>Hosting &amp; Speicher</h3><p>Storage vereint WebSpace und Medienspeicher. Bandwidth nach übertragener Datenmenge.</p>
+      <div class="fee-table gb-t" id="speicher" style="--k:#0B6A62"><div class="gb-kopf"><span class="gb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span><div><h3>Hosting &amp; Speicher</h3><p>Storage vereint WebSpace und Medienspeicher. Bandwidth nach übertragener Datenmenge.</p></div></div>
         <table><thead><tr><th>Leistung</th><th>Einheit</th><th>Preis</th></tr></thead><tbody>
         <tr data-p="storage"><td>Storage</td><td>pro GB / Monat</td><td class="price">0,05 $</td></tr>
         <tr data-p="band"><td>Bandwidth</td><td>pro GB</td><td class="price">0,15 $</td></tr>
@@ -180,7 +184,7 @@
         </tbody></table></div>
       </div>
       <div class="fee-col">
-      <div class="fee-table" id="ki"><h3>KI-Nutzung</h3><p>Websites, Texte, Bilder und Sprache nach Verbrauch.</p>
+      <div class="fee-table gb-t" id="ki" style="--k:#5A30BF"><div class="gb-kopf"><span class="gb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4z"/><path d="M18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9z"/></svg></span><div><h3>KI-Nutzung</h3><p>Websites, Texte, Bilder und Sprache nach Verbrauch.</p></div></div>
         <table><thead><tr><th>Leistung</th><th>Einheit</th><th>Preis</th></tr></thead><tbody>
         <tr class="fee-g"><th colspan="3" scope="colgroup">Websites &amp; Funnels bauen</th></tr>
         <tr data-p="site1"><td>KI-Website-Builder</td><td>erste Anfrage</td><td class="price">0,10 $</td></tr>
@@ -197,7 +201,7 @@
         <tr data-p="voice"><td>KI Voice<small>zzgl. Gesprächskosten</small></td><td>pro Minute</td><td class="price">0,099 $</td></tr>
         <tr class="fee-tipp" data-p="trans"><td>KI Transkription<small>(wird lokal transkribiert, ohne externen Dienst)</small></td><td>pro Minute</td><td class="price">0,00 $</td></tr>
         </tbody></table></div>
-      <div class="fee-table" id="telefonie"><h3>Telefonie</h3><p>Rufnummern und Gesprächsminuten im Überblick.</p>
+      <div class="fee-table gb-t" id="telefonie" style="--k:#A24E0C"><div class="gb-kopf"><span class="gb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div><h3>Telefonie</h3><p>Rufnummern und Gesprächsminuten im Überblick.</p></div></div>
         <table><thead><tr><th>Leistung</th><th>Einheit</th><th>Preis</th></tr></thead><tbody>
         <tr class="fee-g"><th colspan="3" scope="colgroup">Rufnummern<span class="fee-land">Deutschland</span></th></tr>
         <tr data-p="nr"><td>Ortsrufnummer</td><td>pro Monat</td><td class="price">2,90 $</td></tr>
@@ -212,7 +216,7 @@
   </div>
 </section>
 
-<section class="final" style="padding-top:96px">
+<section class="final gb-final">
   <div class="wrap final-in">
     <h2>Du bestimmst, wie viel Du nutzt.<br>Wir machen die Kosten sichtbar.</h2>
     <p>Complete verbindet alle Plattformfunktionen in einem Plan. Die nutzungsabhängige Abrechnung bleibt klar getrennt.</p>

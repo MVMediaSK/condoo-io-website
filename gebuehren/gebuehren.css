@@ -1,0 +1,58 @@
+/* Gebühren – neuer Look (Texte & Preise unverändert) */
+main .h2{hyphens:manual;-webkit-hyphens:manual}
+
+/* Hero mit Glow, Formel als leuchtende Karten */
+.gb-hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,#101A3A 0%,#16205A 50%,#1E1650 100%);padding-bottom:96px}
+.gb-hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(50% 70% at 85% 10%,#3D5BE0a6,transparent 70%),radial-gradient(45% 65% at 100% 100%,#7A4FE08c,transparent 70%),radial-gradient(40% 60% at 0% 100%,#0B6A6273,transparent 70%)}
+.gb-hero .wrap{position:relative}
+.gb-hero h1{color:#fff}
+.gb-hero .kicker{color:#9DD9FF}
+.gb-hero .eu-dot{background:#7FD3FF;box-shadow:0 0 0 4px #7FD3FF33}
+.gb-hero .grad{background:linear-gradient(100deg,#7FB6FF,#B9A8FF 50%,#68D2BF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gb-hero .lead{color:#D5DDE8;max-width:720px}
+.gb-hero .fine{color:#A9B8D6}
+.gb-hero .formula{gap:14px;margin-top:48px}
+.gb-hero .f-term{position:relative;overflow:hidden;border:0;border-radius:22px;padding:26px 24px;color:#fff;box-shadow:0 30px 60px -34px #000}
+.gb-hero .f-term::after{content:"";position:absolute;right:-40px;bottom:-40px;width:130px;height:130px;border-radius:50%;background:#ffffff14}
+.gb-hero .f-term:nth-child(1){background:linear-gradient(135deg,#1F3FB8,#2A4DD1)}
+.gb-hero .f-term:nth-child(3){background:linear-gradient(135deg,#5A30BF,#7A4FE0)}
+.gb-hero .f-term.credit{background:linear-gradient(135deg,#0B6A62,#12897C);box-shadow:0 0 0 1px #68D2BF66,0 0 50px -10px #68D2BF88,0 30px 60px -34px #000}
+.gb-hero .f-term .mono{color:#ffffffb3}
+.gb-hero .f-term b{font-size:26px;color:#fff}
+.gb-hero .f-term span:not(.mono){color:#ffffffd6}
+.gb-hero .f-op{color:#fff;font-size:34px;width:auto}
+.gb-hero .f-op{display:grid;place-items:center;width:44px;height:44px;align-self:center;border-radius:50%;background:#ffffff1a;border:1px solid #ffffff2e;padding:0;font-size:26px}
+
+/* Rechner auf zartem Verlauf */
+.gb-rech{background:linear-gradient(180deg,#F5F2FF,#fff 70%)}
+.gb-rech .win.gc{border:0;border-radius:22px;box-shadow:0 50px 100px -50px #5A30BF80,0 0 0 1px #5A30BF1f}
+
+/* Nutzungskosten */
+.gb-kosten{background:#F6F8FC}
+.gb-nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}
+.gb-nav a{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--text);font:500 14.5px/1 var(--sans);text-decoration:none;transition:border-color .2s,transform .2s}
+.gb-nav a::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--k)}
+.gb-nav a:hover{border-color:var(--k);transform:translateY(-2px)}
+.gb-kosten .fee-usd{border:0;border-radius:20px;background:linear-gradient(120deg,#FFF4E6,#FFF9F1);box-shadow:inset 4px 0 0 #A24E0C}
+.gb-kosten .fee-usd b{color:#7A3A08}
+.gb-t{border:0;border-radius:22px;box-shadow:0 24px 50px -36px #0E1A2B66,0 0 0 1px #0E1A2B0f}
+.gb-kopf{display:flex;gap:14px;align-items:center;padding:22px 22px 20px;background:var(--k);color:#fff}
+.gb-kopf h3{padding:0;margin:0;color:#fff}
+.gb-kopf p{margin:4px 0 0;padding:0;color:#ffffffd1;font-size:14px}
+.gb-ic{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#fff;color:var(--k)}
+.gb-t thead th{color:color-mix(in srgb,var(--k) 75%,#475467)}
+.gb-t .fee-g th{color:var(--k);background:color-mix(in srgb,var(--k) 7%,#fff)}
+.gb-t .price{color:var(--ink)}
+
+/* Abschluss mit Glow */
+.gb-final{padding-top:96px}
+.gb-final .final-in{background:linear-gradient(135deg,#16205A,#1E1650)}
+.gb-final .final-in::before{background:radial-gradient(closest-side,#7A4FE066,transparent)}
+
+@media (max-width:700px){
+  .gb-hero .formula{flex-direction:column;gap:10px}
+  .gb-hero .f-op{margin:0 auto}
+  .gb-kopf{padding:18px}
+}
+.gb-t .fee-g th{background:none}
+.gb-t tr.fee-g{background:color-mix(in srgb,var(--k) 7%,#fff)}
