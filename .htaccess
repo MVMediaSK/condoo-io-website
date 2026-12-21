@@ -9,6 +9,9 @@
   # Alte Launch-Angebote: endgültig entfernt (410 = „für immer weg“, Google löscht sie aus dem Index)
   RewriteRule ^launch-angebot(/.*)?$ - [G,L]
 
+  # HighLevel-Vergleich hat eine neue Adresse (Suchbegriff „GoHighLevel Alternative“)
+  RewriteRule ^highlevel-alternative/?(.*)$ /gohighlevel-alternative/$1 [R=301,L]
+
   # Alter Film-Dateiname (Fassung mit 17 Bereichen) → aktuelle Fassung
   RewriteRule ^assets/video/condooos-film\.mp4$ /assets/video/condooos-film-v2.mp4 [R=301,L]
 </IfModule>

@@ -73,7 +73,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 
 ## Vergleiche und Umstieg
 
-- [HighLevel-Alternative](https://condoo.io/highlevel-alternative/)
+- [GoHighLevel-Alternative](https://condoo.io/gohighlevel-alternative/)
 - [Builderall-Alternative](https://condoo.io/builderall-alternative/)
 - [Simvoly-Alternative](https://condoo.io/simvoly-alternative/)
 

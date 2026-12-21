@@ -1,0 +1,116 @@
+/* Vergleichsseiten (GoHighLevel, Builderall, Simvoly) – neuer Look, baut auf vergleich.css auf */
+
+/* Hero mit Foto + Glow */
+.gx-hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,#101A3A,#16205A 50%,#1E1650);min-height:660px}
+.gx-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 30%}
+.gx-hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#101A3Af5 0%,#101A3Ae0 32%,#16205A66 50%,#1E165014 66%,#1E165000 100%),linear-gradient(0deg,#101A3Aaa 0%,#101A3A00 40%),radial-gradient(40% 60% at 0% 100%,#5A30BF66,transparent 70%)}
+.gx-hero .wrap{position:relative;z-index:2}
+.gx-hero .ph-grid{align-items:end}
+.gx-hero h1{color:#fff;font-size:clamp(32px,3.7vw,50px);line-height:1.06;text-wrap:balance}
+.gx-hero .grad{background:linear-gradient(100deg,#7FB6FF,#B9A8FF 50%,#FF8FA9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gx-hero .kicker{color:#9DD9FF}
+.gx-hero .eu-dot{background:#7FD3FF;box-shadow:0 0 0 4px #7FD3FF33}
+.gx-hero .lead{color:#D5DDE8}
+.gx-hero .lead strong{color:#fff}
+.gx-hero .btn-ghost{color:#fff}
+.gx-hero .fine{color:#A9B8D6}
+.gx-hero .fine a{color:#B9D3FF}
+.gx-hero .hl-check{margin-top:170px;border:0;background:#fffffff2;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 50px 100px -40px #000,0 0 0 1px #ffffff40;color:var(--ink)}
+
+/* Inhaltsübersicht */
+.gx-toc{position:sticky;top:68px;z-index:20;background:#ffffffe6;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.gx-toc .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:12px;padding-bottom:12px;scrollbar-width:none}
+.gx-toc .wrap::-webkit-scrollbar{display:none}
+.gx-toc a{flex:none;padding:8px 14px;border-radius:999px;background:#F0ECFF;color:#3B22A0;font-size:14px;font-weight:600;white-space:nowrap;transition:background .2s,color .2s}
+.gx-toc a:hover{background:#5A30BF;color:#fff}
+html{scroll-padding-top:140px}
+
+/* Fünf Unterschiede: farbige Karten */
+#kurz .hl-card{border:0;position:relative;overflow:hidden;box-shadow:0 24px 50px -34px #0E1A2B66,0 0 0 1px #0E1A2B12}
+#kurz .hl-card::after{content:"";position:absolute;inset:0 0 auto;height:5px;background:var(--k)}
+#kurz .hl-card .hl-ic{background:var(--k);box-shadow:0 10px 22px -10px var(--k)}
+#kurz .hl-card:nth-child(1){--k:#1F3FB8}
+#kurz .hl-card:nth-child(2){--k:#0B6A62}
+#kurz .hl-card:nth-child(3){--k:#A24E0C}
+#kurz .hl-card:nth-child(4){--k:#B52A58}
+#kurz .hl-wide{--k:#5A30BF;background:linear-gradient(120deg,#F4F1FF,#EEF2FD)}
+
+/* Vergleichstabelle: farbige Gruppen */
+.hl-table-sec{background:linear-gradient(180deg,#F5F2FF,#fff 60%)}
+.hl-tbl-wrap{border:0!important;border-radius:22px;box-shadow:0 50px 100px -60px #5A30BF88,0 0 0 1px #5A30BF1f;background:#fff}
+.hl-tbl thead th.c-con{background:linear-gradient(135deg,#1F3FB8,#5A30BF);color:#fff}
+.hl-tbl thead th.c-con::after{color:#B9F0E3}
+.hl-tbl tr.grp th{background:linear-gradient(90deg,#EEF2FD,#F4F1FF);color:#3B22A0}
+
+/* Datenweg, Double-Opt-in, Rechnungen: Akzente */
+#doi{background:linear-gradient(180deg,#E9F7F3,#fff 85%)!important}
+#rechnungen .hl-inv{box-shadow:0 50px 100px -50px #A24E0C66,0 0 0 1px #A24E0C22}
+
+/* Kosten */
+.gx-kosten{background:linear-gradient(180deg,#fff,#F5F2FF)}
+.gx-preise{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.gx-p{border-radius:24px;padding:30px;background:#fff;box-shadow:0 24px 50px -34px #0E1A2B55,0 0 0 1px #0E1A2B12;display:flex;flex-direction:column;gap:14px}
+.gx-p-k{margin:0;font:600 12px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#667085}
+.gx-p-n{margin:0;display:flex;align-items:flex-end;gap:10px}
+.gx-p-n strong{font:500 clamp(38px,4.4vw,54px)/1 var(--display);letter-spacing:-.04em;color:var(--ink)}
+.gx-p-n span{font-size:13px;line-height:1.3;color:#667085;padding-bottom:6px}
+.gx-p ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:10px}
+.gx-p li{position:relative;padding-left:28px;font-size:16px;color:#475467}
+.gx-p li::before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:50%;background:#EEF0F4}
+.gx-p .btn{align-self:flex-start;margin-top:auto}
+.gx-p-con{background:linear-gradient(150deg,#1D2B53,#2A1C66 70%,#3B22A0);box-shadow:0 50px 100px -40px #5A30BFaa}
+.gx-p-con .gx-p-k{color:#B9F0E3}
+.gx-p-con .gx-p-n strong{color:#fff}
+.gx-p-con .gx-p-n span{color:#C9D3E1}
+.gx-p-con li{color:#E4E9F2}
+.gx-p-con li::before{background:#68D2BF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23101A3A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/11px no-repeat}
+.gx-p-con .btn{background:#fff;color:#3B22A0}
+.gx-kosten .note{margin-top:18px}
+
+/* Für wen */
+.gx-wer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.gx-w{border-radius:22px;padding:26px;color:#fff;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--k),var(--k2))}
+.gx-w::after{content:"";position:absolute;right:-45px;bottom:-45px;width:140px;height:140px;border-radius:50%;background:#ffffff14}
+.gx-w:nth-child(1){--k:#1F3FB8;--k2:#2A4DD1}
+.gx-w:nth-child(2){--k:#0B6A62;--k2:#118276}
+.gx-w:nth-child(3){--k:#A24E0C;--k2:#C2661C}
+.gx-w:nth-child(4){--k:#5A30BF;--k2:#7A4FE0}
+.gx-w-ic{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#ffffff26;font:600 18px/1 var(--display);margin-bottom:14px}
+.gx-w h3{color:#fff;font:500 20px/1.2 var(--display);margin:0 0 8px}
+.gx-w p{color:#ffffffde;font-size:15px;line-height:1.5;margin:0}
+
+/* Ehrlich gesagt + Umzug */
+#fair .hl-card{border:0;box-shadow:0 18px 40px -30px #0E1A2B55,0 0 0 1px #0E1A2B10}
+#umzug .step3{border:0;color:#fff;border-radius:22px;position:relative;overflow:hidden}
+#umzug .step3:nth-child(1){background:linear-gradient(135deg,#0E5A8A,#1570A8)}
+#umzug .step3:nth-child(2){background:linear-gradient(135deg,#5A30BF,#7A4FE0)}
+#umzug .step3:nth-child(3){background:linear-gradient(135deg,#B52A58,#D0466F)}
+#umzug .step3 .mono{color:#ffffffb8}
+#umzug .step3 b{color:#fff}
+#umzug .step3 span:not(.mono){color:#ffffffde}
+#umzug .contact-band{background:linear-gradient(120deg,#5A30BF,#3B22A0 60%,#1D2B53);position:relative;overflow:hidden}
+#umzug .contact-band p{color:#E4DDFB}
+
+/* Abschluss mit Glow */
+.final-in{background:linear-gradient(135deg,#101A3A,#16205A 50%,#1E1650)}
+.final-in::before{background:radial-gradient(closest-side,#7A4FE066,transparent)}
+
+@media (max-width:1000px){.gx-wer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){
+  .gx-hero{min-height:0;padding-top:0}
+  .gx-bg{position:relative;height:280px;object-position:72% 30%}
+  .gx-hero::before{background:linear-gradient(180deg,#101A3A00 0,#101A3A00 160px,#101A3A 280px)}
+  .gx-hero .ph-grid{margin-top:-20px}
+  .gx-hero .hl-check{margin-top:28px}
+  .gx-preise{grid-template-columns:1fr}
+  .gx-toc{top:68px}
+}
+@media (max-width:560px){.gx-wer-grid{grid-template-columns:1fr}}
+/* Überschrift ohne unnötigen Umbruch, Karte tiefer (Gesichter frei) */
+@media (min-width:901px){
+  .gx-hero .ph-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+  .gx-hero h1{font-size:clamp(30px,3.3vw,46px)}
+  .gx-hero h1 .nw{white-space:nowrap}
+  .gx-hero .hl-check{margin-top:250px}
+}
+@media (max-width:900px){.gx-hero h1 .nw{white-space:normal}}
