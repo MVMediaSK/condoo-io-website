@@ -15,3 +15,18 @@
   }
   n.addEventListener('input',calc);p.addEventListener('input',calc);calc();
 })();
+
+/* Plus/Minus-Knöpfe + Ergebnis-Puls */
+(function(){
+  var box=document.getElementById("rechner"); if(!box)return;
+  var sum=box.querySelector(".rs-sum dd");
+  function puls(){if(!sum)return;sum.classList.remove("ax-puls");void sum.offsetWidth;sum.classList.add("ax-puls");}
+  [].slice.call(box.querySelectorAll("input")).forEach(function(el){
+    el.addEventListener("input",puls);
+    if(el.type!=="number")return;
+    var st=(+el.max>=500)?5:1;
+    function mk(t,d,l){var b=document.createElement("button");b.type="button";b.className="ax-st";b.textContent=t;b.setAttribute("aria-label",l);
+      b.addEventListener("click",function(e){e.preventDefault();var v=Math.max(+el.min||0,Math.min(+el.max||9999,(Math.round(+el.value)||0)+d*st));el.value=v;el.dispatchEvent(new Event("input",{bubbles:true}));});return b;}
+    el.parentNode.insertBefore(mk("−",-1,"Weniger"),el); el.parentNode.insertBefore(mk("+",1,"Mehr"),el.nextSibling);
+  });
+})();

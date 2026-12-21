@@ -123,3 +123,51 @@
 .ax-hero .rx-bg{object-position:100% 30%}
 .ax-hero::before{background:linear-gradient(90deg,#101A3Af5 0%,#101A3Ae0 30%,#16205A59 46%,#1E165014 60%,#1E165000 100%),linear-gradient(0deg,#101A3A99 0%,#101A3A00 35%),radial-gradient(40% 60% at 0% 100%,#5A30BF66,transparent 70%)}
 @media (max-width:900px){.ax-hero .rx-bg{object-position:72% 30%}.ax-hero::before{background:linear-gradient(180deg,#101A3A00 0,#101A3A00 180px,#101A3A 300px)}}
+
+/* ===== Provisionsrechner: auffällig ===== */
+.ax-verdienst .af-calc{margin-top:64px;max-width:none;border:0;border-radius:26px;background:#fff;box-shadow:0 60px 120px -60px #5A30BFaa,0 0 0 2px #7A4FE040;position:relative}
+.ax-rk{grid-column:1/-1;display:flex;align-items:center;gap:18px;padding:24px 28px;background:linear-gradient(120deg,#5A30BF,#3B22A0 55%,#1F3FB8);color:#fff}
+.ax-rk-ic{flex:none;width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:#ffffff1f;box-shadow:inset 0 0 0 1px #ffffff33}
+.ax-rk-ic svg{width:28px;height:28px}
+.ax-rk b{display:block;font:500 clamp(21px,2.2vw,27px)/1.15 var(--display);letter-spacing:-.02em}
+.ax-rk div span{display:block;margin-top:4px;color:#E4DDFB;font-size:15px}
+.ax-rk-live{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#ffffff1f;font:600 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.ax-rk-live i{width:8px;height:8px;border-radius:50%;background:#68D2BF;box-shadow:0 0 0 0 #68D2BF;animation:axLive 1.8s infinite}
+@keyframes axLive{70%{box-shadow:0 0 0 8px #68D2BF00}100%{box-shadow:0 0 0 0 #68D2BF00}}
+.ax-verdienst .af-calc .rs-calc-k{display:none}
+.ax-verdienst .af-calc .rs-calc-in{padding:28px;gap:14px;background:linear-gradient(180deg,#F7F5FF,#fff)}
+.ax-verdienst .af-calc .rs-field{padding:12px 14px 12px 18px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px #0E1A2B14,0 12px 26px -20px #0E1A2B55;position:relative;font-size:16px}
+.ax-verdienst .af-calc .rs-field::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:4px;border-radius:0 4px 4px 0;background:var(--k)}
+.ax-verdienst .af-calc .rs-field:nth-of-type(1){--k:#1F3FB8}
+.ax-verdienst .af-calc .rs-field:nth-of-type(2){--k:#0B6A62}
+.ax-verdienst .af-calc .rs-field:nth-of-type(3){--k:#B52A58}
+.ax-verdienst .af-calc .rs-field:nth-of-type(4){--k:#7A4FE0}
+.ax-verdienst .af-calc .rs-field:focus-within{box-shadow:0 0 0 2px var(--k),0 16px 30px -20px var(--k)}
+.ax-verdienst .af-calc .rs-eur{gap:6px}
+.ax-verdienst .af-calc .rs-eur input{width:64px;text-align:center;font-size:20px;padding:9px 4px;border:2px solid #E4E0F5;border-radius:12px;-moz-appearance:textfield}
+.ax-verdienst .af-calc .rs-eur input::-webkit-inner-spin-button,.ax-verdienst .af-calc .rs-eur input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.ax-verdienst .af-calc .rs-eur input:focus{border-color:var(--k);outline:0}
+.ax-st{width:38px;height:38px;border-radius:12px;border:0;background:#F0ECFF;color:#3B22A0;font:500 22px/1 var(--display);cursor:pointer;transition:background .2s,transform .15s}
+.ax-st:hover{background:var(--k);color:#fff}
+.ax-st:active{transform:scale(.92)}
+.ax-st:focus-visible{outline:2px solid var(--k);outline-offset:2px}
+.ax-verdienst .af-calc .rs-calc-out{background:linear-gradient(150deg,#101A3A,#16205A 55%,#1E1650);position:relative;overflow:hidden;padding:30px}
+.ax-verdienst .af-calc .rs-calc-out::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 50% at 100% 100%,#7A4FE066,transparent 70%),radial-gradient(50% 40% at 0% 0%,#3D5BE04d,transparent 70%)}
+.ax-verdienst .af-calc .rs-calc-out>div{position:relative}
+.ax-verdienst .af-calc .rs-sum{margin-top:6px;padding:20px 22px;border-radius:18px;background:#ffffff12;box-shadow:inset 0 0 0 1px #ffffff26;flex-direction:column;align-items:flex-start;gap:6px}
+.ax-verdienst .af-calc .rs-sum dd{font-size:clamp(44px,5vw,60px);line-height:1;text-align:left;background:linear-gradient(100deg,#FFC774,#FF8FA9 55%,#B9A8FF)}
+.ax-verdienst .af-calc .rs-sum dd{-webkit-background-clip:text;background-clip:text;color:transparent}
+.ax-puls{animation:axPuls .45s ease}
+@keyframes axPuls{40%{transform:scale(1.06)}}
+.ax-verdienst .af-calc .rs-calc-fine{background:#F7F5FF;border-top:0}
+@media (max-width:700px){
+  .ax-rk{flex-wrap:wrap;padding:20px}
+  .ax-rk-live{margin-left:0}
+  .ax-verdienst .af-calc .rs-calc-in,.ax-verdienst .af-calc .rs-calc-out{padding:20px}
+  .ax-verdienst .af-calc .rs-field{grid-template-columns:1fr;gap:10px}
+  .ax-verdienst .af-calc .rs-eur{justify-content:flex-start}
+}
+@media (prefers-reduced-motion:reduce){.ax-rk-live i,.ax-puls{animation:none}}
+.ax-rk-ic svg{fill:none;stroke:#fff}
+.ax-verdienst .af-calc .rs-calc-out .rs-sum dd{font-size:clamp(44px,5vw,60px)}
+body:not(#_) main #rechner .rs-sum dd{font-size:clamp(44px,5vw,60px)}
