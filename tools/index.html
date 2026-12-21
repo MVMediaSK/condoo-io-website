@@ -12,10 +12,10 @@
 <link rel="stylesheet" href="/assets/site/basis.css?v=990bf733">
 <link rel="stylesheet" href="/assets/site/seiten.css?v=1c7f2980">
 <script src="/assets/site/site.js?v=d70676bd" defer></script><script src="/assets/site/motion.js?v=f7531816" defer></script>
-<link rel="stylesheet" href="/tools/tools.css?v=1faddf50">
+<link rel="stylesheet" href="/tools/tools.css?v=aeb3210d">
 <link rel="stylesheet" href="/assets/site/motion.css?v=0a2bcaab">
 <link rel="stylesheet" href="/assets/site/footer.css?v=7691bc4b">
-<!--#seo h=db1dc469c7 d=2026-12-21-->
+<!--#seo h=af87bf6c01 d=2026-12-21-->
 <link rel="canonical" href="https://condoo.io/tools/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="condooOS">
@@ -85,39 +85,88 @@
 
 <main id="main">
 
-<section class="page-hero">
-  <div class="wrap">
-    <p class="kicker"><span class="eu-dot" aria-hidden="true"></span>Tools</p>
-    <h1>Kostenlose Tools.<br><span class="grad">Direkt im Browser.</span></h1>
-    <p class="lead">Kleine Helfer für Domain, E-Mail, Website und Datenschutz – ohne Anmeldung, ohne Installation.</p>
+<section class="page-hero tlx-hero">
+  <div class="wrap tlx-grid">
+    <div>
+      <p class="kicker"><span class="eu-dot" aria-hidden="true"></span>Tools</p>
+      <h1>Kostenlose Tools.<br><span class="grad">Direkt im Browser.</span></h1>
+      <p class="lead">Kleine Helfer für Domain, E-Mail, Website und Datenschutz – ohne Anmeldung, ohne Installation.</p>
+      <div class="cta-row"><a class="btn" href="#tools">Tools ansehen <span aria-hidden="true">↓</span></a></div>
+    </div>
+    <div class="tlx-scan" aria-hidden="true">
+      <div class="tlx-bar"><span class="dots"><i></i><i></i><i></i></span><span class="mono">condoo.io/tools</span><span class="tlx-run">Prüfe …</span></div>
+      <div class="tlx-url"><span class="mono">https://</span><b>dein-business.de</b></div>
+      <ul class="tlx-res">
+        <li class="ok" style="--d:.3s"><span class="tlx-t" style="--k:#0E5A8A">DNS</span>A-Record zeigt auf Deinen Server<i>✓</i></li>
+        <li class="ok" style="--d:.9s"><span class="tlx-t" style="--k:#0E5A8A">DNS</span>SPF &amp; DKIM für E-Mail eingerichtet<i>✓</i></li>
+        <li class="ok" style="--d:1.5s"><span class="tlx-t" style="--k:#B52A58">Share</span>Vorschaubild für Facebook gefunden<i>✓</i></li>
+        <li class="warn" style="--d:2.1s"><span class="tlx-t" style="--k:#0B6A62">Cookies</span>Google Fonts von externem Server<i>!</i></li>
+        <li class="ok" style="--d:2.7s"><span class="tlx-t" style="--k:#5A30BF">MJML</span>E-Mail sauber umgewandelt<i>✓</i></li>
+      </ul>
+    </div>
   </div>
 </section>
-<section class="sec tl-list">
-  <div class="wrap tl-grid">
-    <a class="tl-card" href="/tools/dns-check/">
+
+<section class="sec tl-list tlx-list" id="tools">
+  <div class="wrap tlx-cards">
+    <a class="tl-card tlx-c" href="/tools/dns-check/" style="--k:#0E5A8A">
+      <div class="tlx-ui" aria-hidden="true">
+        <div class="tlx-dns"><span><b>A</b>@<em>203.0.113.10</em><i>✓</i></span><span><b>MX</b>@<em>mail.dein-business.de</em><i>✓</i></span><span><b>TXT</b>SPF<em>v=spf1 include:…</em><i>✓</i></span><span><b>TXT</b>DKIM<em>k=rsa; p=MIIB…</em><i>✓</i></span></div>
+      </div>
       <span class="tl-tag">Domain &amp; E-Mail</span>
       <h2>DNS Check</h2>
       <p>Prüfe die DNS-Einträge Deiner Domain: wohin sie zeigt, ob eine Änderung schon sichtbar ist und wie Deine E-Mail-Domain eingerichtet ist.</p>
       <span class="tl-go">Tool öffnen <span aria-hidden="true">→</span></span>
     </a>
-    <a class="tl-card" href="/tools/share-debugger/">
+    <a class="tl-card tlx-c" href="/tools/share-debugger/" style="--k:#B52A58">
+      <div class="tlx-ui" aria-hidden="true">
+        <div class="tlx-share"><div class="tlx-og"><span class="tlx-img"></span><span class="tlx-og-t"><small>DEIN-BUSINESS.DE</small><b>Dein Angebot – jetzt ansehen</b></span></div><div class="tlx-plat"><span>Facebook</span><span>LinkedIn</span><span>WhatsApp</span></div></div>
+      </div>
       <span class="tl-tag">Social Media</span>
       <h2>Social Share Debugger</h2>
       <p>Sieh, wie Dein Link auf Facebook, LinkedIn und WhatsApp aussieht – und was hilft, wenn noch das alte Vorschaubild erscheint.</p>
       <span class="tl-go">Tool öffnen <span aria-hidden="true">→</span></span>
     </a>
-    <a class="tl-card" href="/tools/cookie-check/">
+    <a class="tl-card tlx-c" href="/tools/cookie-check/" style="--k:#0B6A62">
+      <div class="tlx-ui" aria-hidden="true">
+        <div class="tlx-cookie"><span>Cookies vor Einwilligung<b class="g">0</b></span><span>Google Analytics<b class="g">nicht gefunden</b></span><span>Meta Pixel<b class="g">nicht gefunden</b></span><span>Google Fonts<b class="w">extern</b></span></div>
+      </div>
       <span class="tl-tag">Datenschutz</span>
       <h2>Cookie Check</h2>
       <p>Prüfe, ob Deine Website beim ersten Aufruf Cookies setzt und ob Google Analytics, Meta Pixel, YouTube, Google Fonts oder andere Drittanbieter eingebunden sind.</p>
       <span class="tl-go">Tool öffnen <span aria-hidden="true">→</span></span>
     </a>
-    <a class="tl-card" href="/tools/mjml-converter/">
+    <a class="tl-card tlx-c" href="/tools/mjml-converter/" style="--k:#5A30BF">
+      <div class="tlx-ui" aria-hidden="true">
+        <div class="tlx-mjml"><pre><span class="c-t">&lt;mj-section&gt;</span>
+  <span class="c-t">&lt;mj-column&gt;</span>
+    <span class="c-t">&lt;mj-text&gt;</span>Hallo!<span class="c-t">&lt;/mj-text&gt;</span>
+    <span class="c-t">&lt;mj-button&gt;</span>Los<span class="c-t">&lt;/mj-button&gt;</span>
+  <span class="c-t">&lt;/mj-column&gt;</span>
+<span class="c-t">&lt;/mj-section&gt;</span></pre><div class="tlx-mail"><span class="m1"></span><span class="m2"></span><span class="m3"></span><span class="m4">Los</span></div></div>
+      </div>
       <span class="tl-tag">E-Mail-Marketing</span>
       <h2>MJML Converter</h2>
       <p>Wandle E-Mail-HTML aus Stripo, Mailchimp und Co. in sauberes, geprüftes MJML um – passend für MJML-Builder, mit Vorschau für Desktop und Handy.</p>
       <span class="tl-go">Tool öffnen <span aria-hidden="true">→</span></span>
     </a>
+  </div>
+</section>
+
+<section class="tlx-fakten" aria-label="Die Tools auf einen Blick">
+  <div class="wrap tlx-fakten-in">
+    <div><b>0 €</b><span>alle Tools kostenlos</span></div>
+    <div><b>Ohne Anmeldung</b><span>einfach öffnen und loslegen</span></div>
+    <div><b>Im Browser</b><span>keine Installation nötig</span></div>
+    <div><b>Auf Deutsch</b><span>mit verständlichen Erklärungen</span></div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap final-in">
+    <h2>Alles geprüft?<br>Dann bau weiter mit condooOS.</h2>
+    <p>Website, Funnels, E-Mail und CRM in einem System · 10 Tage kostenlos testen</p>
+    <a class="btn btn-light" href="/checkout-complete">10 Tage kostenlos testen <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
