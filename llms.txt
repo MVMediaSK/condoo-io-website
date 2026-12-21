@@ -15,7 +15,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - Datenhaltung: CRM-Kerndaten in Frankfurt am Main, eigene Datenbank je Account, TLS 1.2+; Double-Opt-in möglich; AVV verfügbar; KI-Verarbeitung kann außerhalb der EU stattfinden
 - EU-Funktionen: Rechnungen mit europäischen Steuerregeln und Reverse Charge, USt-IdNr.-Prüfung
 - Zahlungsanbieter im Checkout: Stripe und PayPal
-- Begleitung: deutschsprachiger Support per Ticketsystem, über 1.000 Hilfeartikel auf Deutsch, Community mit zwei Live-Calls pro Woche (dienstags und donnerstags), kostenlose Live-Workshops
+- Begleitung: deutschsprachiger Support per Ticketsystem, über 190 Hilfeartikel auf Deutsch, Community mit einem Live-Call pro Woche (freitagvormittags), kostenlose Live-Workshops
 - Zielgruppen: Agenturen, Coaches und Berater, Dienstleister und KMU, Online-Unternehmer
 
 ## Funktionen (30 Bereiche, alle in Complete)
