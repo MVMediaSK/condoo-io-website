@@ -126,3 +126,4 @@
   .sh-bild img{object-position:60% 30%}
   .sh-stage::after{background:linear-gradient(0deg,#0B1222 0%,#0B1222cc 12%,#0B122266 26%,#0B122200 45%);height:min(92vw,520px)}
 }
+.cm-links{display:flex;flex-wrap:wrap;gap:10px 28px}

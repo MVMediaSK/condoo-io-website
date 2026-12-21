@@ -15,7 +15,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - Datenhaltung: CRM-Kerndaten in Frankfurt am Main, eigene Datenbank je Account, TLS 1.2+; Double-Opt-in möglich; AVV verfügbar; KI-Verarbeitung kann außerhalb der EU stattfinden
 - EU-Funktionen: Rechnungen mit europäischen Steuerregeln und Reverse Charge, USt-IdNr.-Prüfung
 - Zahlungsanbieter im Checkout: Stripe und PayPal
-- Begleitung: deutschsprachiger Support per Ticketsystem, über 190 Hilfeartikel auf Deutsch, Community mit einem Live-Call pro Woche (freitagvormittags), kostenlose Live-Workshops
+- Begleitung: deutschsprachiger Support per Ticketsystem, über 190 Hilfeartikel auf Deutsch, Community mit zwei Live-Calls pro Woche (dienstagvormittags zu den Tools, freitagvormittags zu Business und Umsetzung), kostenlose Live-Workshops
 - Zielgruppen: Agenturen, Coaches und Berater, Dienstleister und KMU, Online-Unternehmer
 
 ## Funktionen (30 Bereiche, alle in Complete)
@@ -49,6 +49,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - [KI-Website-Builder](https://condoo.io/ki-website-builder/): Seiten per Prompt bauen, klonen und per Drag & Drop bearbeiten
 - [Für wen](https://condoo.io/fuer-wen/): Agenturen, Coaches, Dienstleister, Online-Unternehmer
 - [Warum condooOS](https://condoo.io/warum/): Community, Support, Onboarding
+- [Community Calls](https://condoo.io/community/): 2× pro Woche live um 10 Uhr, dienstags Tool-Call (Fragen zu condooOS, Live-Lösungen, Mini-Trainings), freitags Business-Call (Umsetzung, Praxis, Mindset), ca. 1 Stunde, über MeetingRooms in der Community, mit Aufzeichnung, für alle Kunden ohne Aufpreis
 - [DSGVO & Datenschutz](https://condoo.io/dsgvo/): Serverstandort, Sicherheit, Datenwege
 - [Gebühren](https://condoo.io/gebuehren/): nutzungsabhängige Kosten
 - [Kontakt](https://condoo.io/kontakt/): Kontaktformular für Fragen, Umzugs-Calls, Reseller und Whitelabel
