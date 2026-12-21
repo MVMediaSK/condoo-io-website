@@ -65,3 +65,61 @@
 }
 .af-bonus .h2,.af-hero h1{hyphens:manual;-webkit-hyphens:manual}
 .af-nohy{hyphens:manual;-webkit-hyphens:manual}
+
+/* ===== Neuer Look (Texte & Zahlen unverändert) ===== */
+.ax-hero .checks li{color:#E4E9F2}
+.ax-hero .checks li::before{background-color:#ffffff1f}
+.ax-hero .af-slip{margin-top:170px;border:0;box-shadow:0 50px 100px -40px #000,0 0 0 1px #ffffff26}
+.ax-hero .rx-bg{object-position:78% 30%}
+
+/* Provision je Plan: farbige Köpfe */
+.ax-verdienst .af-plan{border:0;position:relative;overflow:hidden;padding-top:26px;box-shadow:0 24px 50px -34px #0E1A2B66,0 0 0 1px #0E1A2B12}
+.ax-verdienst .af-plan::after{content:"";position:absolute;inset:0 0 auto;height:5px;background:var(--k)}
+.ax-verdienst .af-plan:nth-child(1){--k:#1F3FB8}
+.ax-verdienst .af-plan:nth-child(2){--k:#0B6A62}
+.ax-verdienst .af-plan:nth-child(3){--k:#B52A58}
+.ax-verdienst .af-plan-row b{color:var(--k)}
+.ax-verdienst .af-plan-top{--k:#7A4FE0;background:linear-gradient(150deg,#1D2B53,#2A1C66 70%,#3B22A0);color:#fff;box-shadow:0 40px 80px -36px #5A30BFaa}
+.ax-verdienst .af-plan-top::before{display:none}
+.ax-verdienst .af-plan-top::after{background:linear-gradient(90deg,#7FB6FF,#B9A8FF,#FF8FA9)}
+.ax-verdienst .af-plan-top .af-plan-n{color:#fff}
+.ax-verdienst .af-plan-top .af-plan-p,.ax-verdienst .af-plan-top .af-plan-row span{color:#C9D3E1}
+.ax-verdienst .af-plan-top .af-plan-row{border-color:#ffffff1f}
+.ax-verdienst .af-plan-top .af-plan-row b{color:#fff}
+
+/* Warum: getönte Karten */
+.ax-why{background:linear-gradient(180deg,#F5F2FF,#fff 85%)}
+.ax-why .af-why-i{border:0;background:#fff;position:relative;overflow:hidden;box-shadow:0 22px 46px -32px #0E1A2B55,0 0 0 1px #0E1A2B10}
+.ax-why .af-why-i::before{content:"";width:38px;height:38px;border-radius:12px;background:var(--k);box-shadow:0 10px 22px -10px var(--k);margin-bottom:6px}
+.ax-why .af-why-i:nth-child(1){--k:#1F3FB8}
+.ax-why .af-why-i:nth-child(2){--k:#5A30BF}
+.ax-why .af-why-i:nth-child(3){--k:#A24E0C}
+.ax-why .af-why-i:nth-child(4){--k:#0B6A62}
+
+/* Schritte: Petrol, Amber, Himbeere */
+.ax-schritte .step3:nth-child(1){background:linear-gradient(135deg,#0E5A8A,#1570A8)}
+.ax-schritte .step3:nth-child(2){background:linear-gradient(135deg,#A24E0C,#C2661C)}
+.ax-schritte .step3:nth-child(3){background:linear-gradient(135deg,#B52A58,#D0466F)}
+
+/* Lifestyle-Bonus mit Glow */
+.af-bonus-sec .af-bonus{background:linear-gradient(135deg,#101A3A,#16205A 50%,#1E1650)}
+.af-bonus-sec .af-bonus::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(50% 80% at 90% 10%,#3D5BE08c,transparent 70%),radial-gradient(45% 70% at 0% 100%,#7A4FE073,transparent 70%)}
+.af-bonus-sec .af-bonus>*{position:relative;z-index:1}
+.af-bonus-sec .af-tier{background:#ffffff0f;border-color:#ffffff24;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.af-bonus-sec .af-tier b{color:#FFC774}
+.af-bonus-sec .af-tier-2 b{background:linear-gradient(100deg,#FFC774,#FF8FA9);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* Fakten: farbige Zahlen */
+.ax-facts .af-facts div{border:0;border-radius:20px;padding:24px;background:var(--t)}
+.ax-facts .af-facts dt{color:var(--k)}
+.ax-facts .af-facts div:nth-child(1){--k:#1F3FB8;--t:#EEF2FD}
+.ax-facts .af-facts div:nth-child(2){--k:#0B6A62;--t:#E9F7F3}
+.ax-facts .af-facts div:nth-child(3){--k:#A24E0C;--t:#FDF3E8}
+.ax-facts .af-facts div:nth-child(4){--k:#5A30BF;--t:#F4F1FF}
+
+@media (max-width:900px){.ax-hero .af-slip{margin-top:28px}}
+.ax-hero .af-slip{color:var(--ink)}
+.ax-hero .af-slip-sum{color:#fff}
+.ax-hero .rx-bg{object-position:100% 30%}
+.ax-hero::before{background:linear-gradient(90deg,#101A3Af5 0%,#101A3Ae0 30%,#16205A59 46%,#1E165014 60%,#1E165000 100%),linear-gradient(0deg,#101A3A99 0%,#101A3A00 35%),radial-gradient(40% 60% at 0% 100%,#5A30BF66,transparent 70%)}
+@media (max-width:900px){.ax-hero .rx-bg{object-position:72% 30%}.ax-hero::before{background:linear-gradient(180deg,#101A3A00 0,#101A3A00 180px,#101A3A 300px)}}

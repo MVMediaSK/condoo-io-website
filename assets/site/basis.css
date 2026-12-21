@@ -565,3 +565,5 @@ svg{width:18px;height:18px;fill:currentColor}
 .duo-fuer{font-weight:600;color:#B52A58}
 @media (max-width:420px){.duo-k{padding:42px 11px 12px}.duo-k b{font-size:15px}}
 @media (prefers-reduced-motion:reduce){.duo-st{animation:none}}
+/* Handy-Kopfzeile: Test-Knopf + Burger ganz rechts */
+@media (max-width:860px){.nav-actions{margin-left:auto;gap:10px}.nav-toggle{margin-right:-8px}}

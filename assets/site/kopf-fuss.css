@@ -53,3 +53,5 @@
   .foot-brand{grid-column:span 2}
   .foot-bottom{flex-direction:column;gap:6px}
 }
+/* Handy-Kopfzeile: Test-Knopf + Burger ganz rechts */
+@media (max-width:860px){.nav-actions{margin-left:auto;gap:10px}.nav-toggle{margin-right:-8px}}
