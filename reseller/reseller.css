@@ -251,3 +251,10 @@ body:not(#_) main #rechner.cx-calc .rs-sum dd{font-size:clamp(44px,5vw,60px);lin
 /* Volle Breite statt linksbündiger 980-px-Blöcke */
 .rs-grid,.rs-plans .note,.rs-flow,.rs-vs,.wl-split{max-width:none}
 .cx-calc .rs-calc-out dd{white-space:nowrap}
+
+/* Hero: Inhalt senkrecht mittig, Höhe = eine Bildschirmhöhe (gilt auch für Whitelabel + Affiliate) */
+@media (min-width:901px){
+  .rx-hero{min-height:clamp(700px,calc(100svh - 70px),900px);padding:56px 0;display:grid}
+  .rx-hero .ph-grid{align-items:center}
+  .rx-hero .ph-grid>:last-child{align-self:end}
+}
