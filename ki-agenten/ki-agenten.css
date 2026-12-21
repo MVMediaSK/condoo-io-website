@@ -140,3 +140,22 @@
   .ka-ende{padding:88px 0 110px}.ka-ende p{font-size:18px}.ka-cta{padding:20px 24px;font-size:18px}
 }
 @media (prefers-reduced-motion:reduce){.ka-orb i,.ka-welle i{animation:none}.ka-welle i{transform:scaleY(.6)}.ka-ges.spielt>*{transition:none}}
+
+/* Hero v2: Foto im Hintergrund, Glow, kompakte Überschrift */
+.ka-hero{position:relative;isolation:isolate;background:#101A3A;padding:88px 0 80px}
+.ka-bg{position:absolute;z-index:-2;left:-15%;top:-8%;width:115%;height:116%;max-width:none;object-fit:cover;object-position:50% 30%}
+.ka-hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#101A3Af5 0%,#101A3Ae6 30%,#16205A8c 46%,#1E165000 60%),linear-gradient(0deg,#101A3Acc 0%,#101A3A00 36%),radial-gradient(42% 70% at 0% 100%,#5A30BF80,transparent 70%),radial-gradient(30% 50% at 100% 0%,#2A4DD166,transparent 70%)}
+.ka-hero h1{font-size:clamp(34px,3.7vw,54px);line-height:1.06;max-width:15em}
+.ka-hero .ka-lead{max-width:36rem}
+@media (min-width:981px){
+  .ka-hero-in{grid-template-columns:minmax(0,1fr) 380px;gap:56px;align-items:end}
+  .ka-anruf{padding:18px}
+  .ka-hero h1 .ka-z{display:block}
+}
+@media (max-width:980px){
+  .ka-hero{padding:0 0 56px}
+  .ka-bg{position:relative;display:block;left:auto;top:auto;width:100%;height:clamp(240px,52vw,380px);object-position:64% 28%}
+  .ka-hero::before{top:clamp(240px,52vw,380px);background:radial-gradient(70% 50% at 0% 100%,#5A30BF66,transparent 70%)}
+  .ka-hero::after{content:"";position:absolute;left:0;right:0;top:calc(clamp(240px,52vw,380px) - 90px);height:90px;background:linear-gradient(0deg,#101A3A,#101A3A00);z-index:-1}
+  .ka-hero-in{padding-top:28px}
+}
