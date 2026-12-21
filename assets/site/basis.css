@@ -549,3 +549,19 @@ svg{width:18px;height:18px;fill:currentColor}
   body:not(#_) main :is(.pc-badge,.rs-badge,.ig-gratis,.ig-b,.st,.ne,.mid,.tags span,.flow-chips span,.rg-kat,.hl-dest span,.doi-status){font-size:13px}
   body:not(#_) main td,body:not(#_) main th{font-size:15px}
 }
+
+/* 2 Accounts zum Preis von 1 */
+.duo{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 12px}
+.duo-k{position:relative;display:flex;flex-direction:column;gap:5px;min-height:104px;padding:44px 14px 14px;border-radius:14px;color:#fff;overflow:hidden;box-shadow:0 14px 28px -18px var(--k)}
+.duo-1{--k:#1F3FB8;background:linear-gradient(150deg,#3457D6,#1F3FB8 60%,#162F8C)}
+.duo-2{--k:#B52A58;background:linear-gradient(150deg,#D2477A,#B52A58 60%,#8E1F45)}
+.duo-k::after{content:"";position:absolute;right:-26px;bottom:-26px;width:90px;height:90px;border-radius:50%;background:#ffffff14}
+.duo-k small{font:600 11px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#ffffffc4}
+.duo-k b{font:600 16px/1.2 var(--display);letter-spacing:-.01em}
+.duo-st{position:absolute;left:50%;top:-16px;display:grid;place-items:center;width:62px;height:62px;margin-left:-31px;border-radius:50%;background:#FFC774;color:#0B1222;font:700 15px/1 var(--display);letter-spacing:-.02em;text-align:center;transform:rotate(-8deg);box-shadow:0 10px 24px -10px #A24E0C;border:3px solid #fff;z-index:2;animation:duo-pop .6s cubic-bezier(.2,1.6,.4,1) .3s both}
+@keyframes duo-pop{from{transform:rotate(-30deg) scale(.4);opacity:0}to{transform:rotate(-8deg) scale(1);opacity:1}}
+.duo-cap{font-size:14px;line-height:1.45;color:var(--muted);margin:0 0 20px}
+.duo-cap a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.duo-fuer{font-weight:600;color:#B52A58}
+@media (max-width:420px){.duo-k{padding:42px 11px 12px}.duo-k b{font-size:15px}}
+@media (prefers-reduced-motion:reduce){.duo-st{animation:none}}
