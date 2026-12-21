@@ -13,20 +13,23 @@
   <link rel="stylesheet" href="/assets/checkout/basis.css?v=f95ddff8">
   <link rel="stylesheet" href="/launch-checkout-erfolg/page.css?v=feae86cf">
   <link rel="stylesheet" href="/checkout-erfolg/page.css?v=f5577c07">
+  <link rel="stylesheet" href="/checkout-erfolg/pimp.css?v=05feada7">
 </head>
 <body class="success-page complete-success">
-<main class="success-shell">
+<main>
+<div class="welcome-zone"><div class="success-shell">
   <div class="brand">
     <img src="/assets/condooos-logo.svg" alt="condooOS" width="176" height="52">
     
   </div>
   <section class="welcome" aria-labelledby="welcome-title">
-    <span class="welcome-mark" aria-hidden="true">✓</span>
+    <span class="welcome-mark" aria-hidden="true"><svg viewBox="0 0 76 76"><circle cx="38" cy="38" r="34"/><path d="M25 39l9 9 18-19"/></svg><i style="--r:0deg;background:#7fdcc4"></i><i style="--r:30deg;background:#8ea2ff"></i><i style="--r:60deg;background:#ffd27a"></i><i style="--r:90deg;background:#5fc3e6"></i><i style="--r:120deg;background:#ff9fb6"></i><i style="--r:150deg;background:#b9a6ff"></i><i style="--r:180deg;background:#7fdcc4"></i><i style="--r:210deg;background:#8ea2ff"></i><i style="--r:240deg;background:#ffd27a"></i><i style="--r:270deg;background:#5fc3e6"></i><i style="--r:300deg;background:#ff9fb6"></i><i style="--r:330deg;background:#b9a6ff"></i></span>
     <p class="kicker">DEIN NÄCHSTES KAPITEL BEGINNT</p>
     <h1 id="welcome-title">Gute Entscheidung.<br><span class="gradient">Schön, dass Du dabei bist!</span></h1>
     <p class="welcome-copy">Willkommen bei condooOS! Dein Business bekommt ein neues Zuhause.<br class="desktop-break"> Und Du eine Community, mit der Du gemeinsam weiterkommst.</p>
   </section>
-
+</div></div>
+<div class="success-shell shell-rest">
   <section class="activation" aria-labelledby="activation-title">
     <div class="activation-main">
       <span class="kicker">WIR KÜMMERN UNS UM DEINEN START</span>
@@ -37,9 +40,21 @@
     <div class="activation-time">
       <span class="time-label">DEINE ZUGANGSDATEN PER E-MAIL</span>
       <p class="hours">5<span>Minuten · spätestens</span></p>
+      <div class="ck-uhr" aria-live="polite"><div class="ck-uhr-bar"><span></span></div><p>&nbsp;</p></div>
       <div class="time-rule"></div>
       <p>Ein kurzer Moment.<br>Dann kann’s losgehen.</p>
     </div>
+  </section>
+
+  <section class="ck-call" aria-labelledby="ck-call-t">
+    <div class="ck-call-foto"><img src="/assets/marco-avatar-hell.png" alt="Marco, Founder condooOS" width="96" height="96"><span aria-hidden="true"></span></div>
+    <div>
+      <span class="kicker">DEIN PERSÖNLICHER START</span>
+      <h2 id="ck-call-t">Buch Dir Deinen Onboarding-Call.</h2>
+      <p>Ich zeige Dir die wichtigsten Schritte in Deinem Account, und wir gehen Deine Fragen durch. Tipp: Schreib Dir Deine Fragen vorher auf.</p>
+      <ul class="ck-call-chips"><li>Kostenlos</li><li>30 Minuten</li><li>1:1 mit Marco, Founder condooOS</li></ul>
+    </div>
+    <a class="ck-call-btn" href="/onboarding-call/">Termin aussuchen <span aria-hidden="true">→</span></a>
   </section>
 
   <section class="next-steps" aria-labelledby="next-title">
@@ -72,14 +87,22 @@
         <div class="facebook-text"><h3>Wir sehen uns in Deinem Feed.</h3><p>Lass uns ein Like auf Facebook da und bleib auch dort mit condooOS verbunden.</p></div>
         <a class="facebook-link" href="https://www.facebook.com/condoo.os" target="_blank" rel="noopener noreferrer">Zur Facebook-Seite <span aria-hidden="true">↗</span></a>
       </article>
+      <article class="ck-hilfe">
+        <span class="connection-symbol" aria-hidden="true">?</span>
+        <div class="facebook-text"><h3>Für jede Funktion eine Anleitung.</h3><p>Im Hilfe-Center findest Du Schritt-für-Schritt-Artikel mit Video zu den Funktionen von condooOS.</p></div>
+        <a class="facebook-link" href="https://hilfe.condoo.io/" target="_blank" rel="noopener">Zum Hilfe-Center <span aria-hidden="true">↗</span></a>
+      </article>
     </div>
   </section>
 
   <section class="contact" aria-labelledby="contact-title">
+    <img class="ck-marco" src="/assets/marco-avatar-hell.png" alt="" width="72" height="72" loading="lazy">
     <div><p class="kicker">DIREKT ZU MARCO</p><h2 id="contact-title">Noch keine E-Mail? Eine Frage?</h2><p>Falls Deine Zugangsdaten nach 5 Minuten noch nicht da sind oder Du Hilfe brauchst, schreib mir einfach auf WhatsApp.</p></div>
     <div class="contact-action"><a class="whatsapp-button" href="https://wa.me/4915206685747" target="_blank" rel="noopener noreferrer">Marco auf WhatsApp schreiben <span aria-hidden="true">↗</span></a><p>+49 1520 6685747</p></div>
   </section>
   <p class="closing">Ich freue mich, Dich in der Community zu sehen.<span>Marco</span></p>
+</div>
 </main>
+<script src="/checkout-erfolg/uhr.js?v=5c411e33"></script>
 </body>
 </html>

@@ -1,0 +1,77 @@
+/* Danke-Seite v2: dunkler Kopf, Häkchen-Animation, Live-Countdown, Onboarding-Call, Hilfe-Center */
+.complete-success{background:#f7faff}
+.complete-success .welcome-zone{position:relative;isolation:isolate;background:#101A3A;color:#fff;padding-bottom:110px;overflow:hidden}
+.complete-success .welcome-zone::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(55% 70% at 10% 0%,#4B3BD870,transparent 70%),radial-gradient(45% 60% at 95% 30%,#2A6BE860,transparent 70%),radial-gradient(40% 50% at 55% 100%,#50b9a933,transparent 70%)}
+.complete-success .welcome-zone::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.35;background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(70% 80% at 50% 10%,#000,transparent);mask-image:radial-gradient(70% 80% at 50% 10%,#000,transparent)}
+.complete-success .welcome-zone .brand img{filter:brightness(0) invert(1)}
+.complete-success .welcome h1{color:#fff;hyphens:none;text-wrap:balance}
+.complete-success .welcome .kicker{color:#a9b8ff}
+.complete-success .welcome-copy{color:#c9d3ea}
+.complete-success .welcome .gradient{background:linear-gradient(110deg,#8ea2ff 4%,#5fc3e6 56%,#7fdcc4 98%);-webkit-background-clip:text;background-clip:text}
+.complete-success .welcome-mark{width:76px;height:76px;margin-bottom:26px;background:radial-gradient(circle,#50b9a933,transparent 70%);border:0;box-shadow:none;position:relative}
+.complete-success .welcome-mark svg{width:76px;height:76px}
+.complete-success .welcome-mark circle{fill:none;stroke:#7fdcc4;stroke-width:3;stroke-dasharray:214;stroke-dashoffset:214;animation:ck-draw .8s .15s cubic-bezier(.6,0,.2,1) forwards}
+.complete-success .welcome-mark path{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:50;stroke-dashoffset:50;animation:ck-draw .45s .8s ease-out forwards}
+.complete-success .welcome-mark i{position:absolute;left:50%;top:50%;width:6px;height:6px;border-radius:2px;opacity:0;animation:ck-burst 1.1s 1s ease-out forwards}
+@keyframes ck-draw{to{stroke-dashoffset:0}}
+@keyframes ck-burst{0%{opacity:1;transform:translate(-50%,-50%) rotate(0) translate(0)}100%{opacity:0;transform:translate(-50%,-50%) rotate(var(--r)) translate(70px) rotate(180deg)}}
+.complete-success .shell-rest{margin-top:-80px;position:relative}
+.complete-success .activation{background:radial-gradient(ellipse at 100% 0,#3b2f9a66,transparent 60%),linear-gradient(135deg,#17254f,#121c3f);border-color:#ffffff1f;box-shadow:0 40px 80px -40px #0b1430aa}
+.complete-success .hours{color:#b9f0e2;font-variant-numeric:tabular-nums}
+.ck-uhr{margin:14px 0 4px}
+.ck-uhr-bar{height:6px;border-radius:9px;background:#ffffff1a;overflow:hidden}
+.ck-uhr-bar span{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,#7b6bff,#4fa8ff,#7fdcc4);transition:width 1s linear}
+.ck-uhr p{font-size:13px;color:#a9b8d6;margin-top:8px;font-variant-numeric:tabular-nums}
+.ck-uhr a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.ck-call{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;margin-top:24px;padding:30px 34px;border-radius:22px;background:#fff;box-shadow:0 0 0 1px #dfe6f2,0 24px 50px -30px #2f3d9a55;position:relative;overflow:hidden}
+.ck-call::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,#5b4be0,#3154d8,#50b9a9)}
+.ck-call-foto{position:relative;width:96px;height:96px}
+.ck-call-foto img{width:96px;height:96px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px #eef0ff}
+.ck-call-foto span{position:absolute;right:4px;bottom:6px;width:16px;height:16px;border-radius:50%;background:#34c38f;box-shadow:0 0 0 3px #fff}
+.ck-call .kicker{font-size:12px;color:#5b4be0}
+.ck-call h2{font-size:clamp(24px,2.8vw,32px);line-height:1.2;letter-spacing:-1px;margin-top:8px;hyphens:none;text-wrap:balance}
+.ck-call p{font-size:15.5px;line-height:1.7;color:#5f7287;margin-top:8px;max-width:560px}
+.ck-call-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.ck-call-chips li{list-style:none;padding:5px 11px;border-radius:999px;background:#f0efff;color:#4636c9;font-size:13px}
+.ck-call-chips{padding:0}
+.ck-call-btn{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;padding:17px 22px;border-radius:10px;background:linear-gradient(110deg,#4b3bd8,#3154d8);color:#fff;font-size:15px;font-weight:500;box-shadow:0 12px 26px -12px #4b3bd8aa;transition:transform .2s,box-shadow .2s}
+.ck-call-btn:hover{transform:translateY(-2px);box-shadow:0 16px 30px -12px #4b3bd8cc}
+.ck-call-btn span{font-size:20px}
+.ck-hilfe{grid-column:1/-1;flex-direction:row!important;align-items:center;gap:20px;padding:22px 32px!important;background:linear-gradient(145deg,#f1efff,#f7faff)}
+.ck-hilfe .connection-symbol{background:#e6e2ff;color:#4b3bd8;font-size:21px;font-weight:600}
+.ck-hilfe .facebook-text{flex:1}
+.ck-hilfe h3{font-size:clamp(22px,2.4vw,26px)!important}
+.ck-hilfe .facebook-text p{font-size:15px;line-height:1.7;color:#6b7e93;margin-top:6px}
+.ck-hilfe .facebook-link{margin-top:0;flex:none;color:#4636c9;border-color:#d2ccf5}
+.complete-success .contact{grid-template-columns:auto 1.2fr 1fr}
+.ck-marco{width:72px;height:72px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px #fff,0 10px 24px -10px #0e1a2b55}
+@media(max-width:900px){
+  .ck-call{grid-template-columns:auto 1fr;padding:26px}
+  .ck-call-btn{grid-column:1/-1;justify-content:space-between}
+}
+@media(max-width:760px){
+  .complete-success .welcome-zone{padding-bottom:90px}
+  .ck-hilfe{flex-direction:column!important;align-items:stretch;padding:27px!important;gap:16px}
+  .ck-hilfe .connection-symbol{width:39px}
+  .complete-success .contact{grid-template-columns:1fr}
+}
+@media(max-width:540px){
+  .ck-call{grid-template-columns:1fr;gap:18px;padding:24px 22px}
+  .ck-call-foto,.ck-call-foto img{width:76px;height:76px}
+}
+@media(prefers-reduced-motion:reduce){.complete-success .welcome-mark circle,.complete-success .welcome-mark path{animation:none;stroke-dashoffset:0}.complete-success .welcome-mark i{display:none}}
+/* Kontrast: Account-Karte hell auf dem dunklen Kopf */
+.complete-success .activation{background:radial-gradient(ellipse at 100% 0,#ece8ff,transparent 60%),#fff;border:0;color:var(--ink);box-shadow:0 0 0 1px #e3e8f3,0 40px 80px -40px #0b143099}
+.complete-success .activation .kicker{color:#5b4be0}
+.complete-success .activation-main>p{color:#5f7287}
+.complete-success .activation-main strong{color:var(--ink)}
+.complete-success .activation-main .inbox-note{color:#8193a8}
+.complete-success .activation-time{border-color:#e3e8f3}
+.complete-success .time-label{color:#7c8da3}
+.complete-success .hours{background:linear-gradient(120deg,#5b4be0,#3154d8 55%,#2fa58f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.complete-success .hours>span{color:#3d5068;-webkit-text-fill-color:#3d5068}
+.complete-success .activation-time .time-rule{background:linear-gradient(90deg,#5b4be0,#2fa58f)}
+.complete-success .activation-time>p:last-child{color:#7c8da3}
+.ck-uhr-bar{background:#eef1f7}
+.ck-uhr p{color:#6b7e93}
+.ck-uhr a{color:var(--blue)}
