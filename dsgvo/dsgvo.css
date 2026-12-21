@@ -1,0 +1,85 @@
+/* DSGVO – neuer Look (nur Gestaltung, Texte unverändert) */
+main .h2{hyphens:manual;-webkit-hyphens:manual}
+
+/* Hero: Frankfurt bei Nacht + blau-lila Glow */
+.dg-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0F1838,#141E52 50%,#1C1550)}
+.dg-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%;opacity:.55}
+.dg-hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#0F1838f2 0%,#0F1838c7 38%,#0F183833 75%,#0F183800 100%),radial-gradient(45% 70% at 80% 20%,#3D5BE07a,transparent 70%),radial-gradient(40% 60% at 100% 100%,#7A4FE080,transparent 70%),radial-gradient(40% 60% at 0% 100%,#5A30BF66,transparent 70%)}
+.dg-hero .wrap{position:relative;z-index:2}
+.dg-hero .grad{background:linear-gradient(100deg,#7FB6FF,#B9A8FF 55%,#FF8FA9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dg-hero .eu-path{background:#0F18388c;border:1px solid #ffffff1f;border-radius:22px;padding:22px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 40px 80px -40px #000}
+.dg-hero .ep-node{background:#ffffff0f;border-color:#ffffff24}
+.dg-hero .ep-node.main{background:linear-gradient(120deg,#2A4DD1,#5A30BF);border-color:transparent;box-shadow:0 0 0 6px #5A30BF33,0 20px 40px -18px #5A30BF}
+.dg-hero .ep-line{position:relative}
+.dg-hero .ep-line::after{content:"";position:absolute;left:23px;top:0;width:6px;height:6px;margin-left:-2px;border-radius:50%;background:#7FD3FF;box-shadow:0 0 10px #7FD3FF;animation:dgFluss 2.2s linear infinite}
+@keyframes dgFluss{from{top:0;opacity:0}20%{opacity:1}80%{opacity:1}to{top:100%;opacity:0}}
+
+/* Kurz-Box farbig */
+.dg-hero+.kurz .kurz-box{border-left-color:#5A30BF;background:linear-gradient(120deg,#F4F1FF,#EEF3FF)}
+
+/* Datenhaltung: Text + Bild + zwei Farbkarten */
+.dg-halt .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:start}
+.dg-halt .sec-head{grid-column:1;margin-bottom:0}
+.dg-halt .dg-foto{grid-column:2;grid-row:1 / span 2}
+.dg-halt .cards2{grid-column:1;grid-template-columns:1fr;gap:16px}
+.dg-foto{position:relative;margin:0;border-radius:24px;overflow:hidden;height:100%;min-height:420px;box-shadow:0 40px 80px -44px #0B1222}
+.dg-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.dg-foto figcaption{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:9px;padding:9px 14px;border-radius:999px;background:#0B1222cc;backdrop-filter:blur(8px);color:#fff;font:500 13.5px/1 var(--sans)}
+.dg-pin{width:9px;height:9px;border-radius:50%;background:#7FD3FF;box-shadow:0 0 0 4px #7FD3FF40}
+.dg-halt .icard{border:0;color:#fff;border-radius:20px;padding:24px 26px}
+.dg-halt .icard:nth-child(1){background:linear-gradient(130deg,#1F3FB8,#2A4DD1)}
+.dg-halt .icard:nth-child(2){background:linear-gradient(130deg,#0B6A62,#0E7F73)}
+.dg-halt .icard .mono{color:#ffffffb8}
+.dg-halt .icard h3{color:#fff}
+.dg-halt .icard p{color:#ffffffde}
+
+/* Sicherheit: dunkles Band, Karten mit farbigen Symbolen */
+.dg-sich{background:linear-gradient(160deg,#101A3A,#1D2B53 60%,#22195A);color:#fff;position:relative;overflow:hidden}
+.dg-sich::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(40% 50% at 90% 0%,#3D5BE055,transparent 70%),radial-gradient(35% 50% at 0% 100%,#7A4FE04d,transparent 70%)}
+.dg-sich .wrap{position:relative}
+.dg-sich .eyebrow{color:#9DD9FF}
+.dg-sich .h2{color:#fff}
+.dg-sich .h2 .dim{color:#A9B8D6}
+.dg-sich .body{color:#D5DDE8}
+.dg-sich .icard{background:#ffffff0d;border:1px solid #ffffff1f;color:#fff;border-radius:20px;transition:transform .3s,background .3s,border-color .3s}
+.dg-sich .icard:hover{transform:translateY(-4px);background:#ffffff16;border-color:color-mix(in srgb,var(--k) 70%,#fff)}
+.dg-sich .icard .mono{color:#A9B8D6}
+.dg-sich .icard h3{color:#fff}
+.dg-sich .icard p{color:#C9D3E1}
+.dg-ic{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--k);color:#fff;margin-bottom:16px;box-shadow:0 12px 26px -10px var(--k)}
+.dg-sich .callout{background:#ffffff0d;border-color:#ffffff24;color:#D5DDE8}
+.dg-sich .callout .link{color:#9DD9FF}
+
+/* Einwilligung: zarter Violett-Verlauf */
+.dg-ein{background:linear-gradient(180deg,#F5F2FF,#fff)}
+.dg-ein .doi{border:0;box-shadow:0 40px 80px -40px #5A30BF66,0 0 0 1px #5A30BF1f}
+
+/* Datenwege: Bernstein-Hinweis + Petrol */
+.dg-wege .icard.warn{background:linear-gradient(130deg,#A24E0C,#C0661A);border:0;color:#fff}
+.dg-wege .icard.warn .mono{color:#FFE2C4}
+.dg-wege .icard.warn h3{color:#fff}
+.dg-wege .icard.warn p{color:#FFF1E2}
+.dg-wege .cards2 .icard:not(.warn){background:linear-gradient(130deg,#0E5A8A,#1570A8);border:0;color:#fff}
+.dg-wege .cards2 .icard:not(.warn) .mono{color:#CFE8FF}
+.dg-wege .cards2 .icard:not(.warn) h3{color:#fff}
+.dg-wege .cards2 .icard:not(.warn) p{color:#E6F2FF}
+.dg-wege .more-paths{border-radius:16px}
+
+/* AVV: Rollen in Farbe + Band */
+.dg-avv .role.you{background:linear-gradient(135deg,#EEF2FD,#F4F1FF);border:0}
+.dg-avv .role.us{background:linear-gradient(135deg,#1D2B53,#2A1C66)}
+.dg-avv .avv-band{background:linear-gradient(120deg,#5A30BF,#3B22A0 60%,#1D2B53);border:0;color:#fff;border-radius:22px}
+.dg-avv .avv-band b{color:#fff}
+.dg-avv .avv-band span span{color:#E4DDFB}
+.dg-avv .avv-band .btn{background:#fff;color:#3B22A0}
+
+@media (max-width:900px){
+  .dg-bg{opacity:.35;object-position:80% 50%}
+  .dg-halt .wrap{grid-template-columns:1fr}
+  .dg-halt .sec-head,.dg-halt .dg-foto,.dg-halt .cards2{grid-column:1;grid-row:auto}
+  .dg-foto{min-height:0;height:260px}
+}
+@media (prefers-reduced-motion:reduce){.dg-hero .ep-line::after{animation:none;display:none}.dg-sich .icard{transition:none}}
+.dg-hero .ep-line::after{left:-4px;margin-left:0;width:7px;height:7px}
+.dg-avv .avv-band .btn{white-space:nowrap;flex:none}
+.dg-ic svg{width:24px;height:24px}
