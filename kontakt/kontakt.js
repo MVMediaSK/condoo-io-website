@@ -43,3 +43,18 @@
     }
   });
 })();
+
+/* Themen-Knöpfe wählen das Thema im Formular */
+(function(){
+  var sel=document.querySelector('#kt-form select[name="thema"]');if(!sel)return;
+  var chips=document.querySelectorAll('.kt-chips button');
+  function mark(){chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.thema===sel.value?'true':'false')})}
+  document.querySelectorAll('[data-thema]').forEach(function(b){
+    b.addEventListener('click',function(e){
+      sel.value=b.dataset.thema;sel.dispatchEvent(new Event('change',{bubbles:true}));mark();
+      if(b.tagName==='A'){e.preventDefault();document.getElementById('formular').scrollIntoView({behavior:'smooth',block:'start'});}
+      setTimeout(function(){var t=document.querySelector('#kt-form textarea');t&&t.focus({preventScroll:b.tagName!=='A'})},b.tagName==='A'?600:0);
+    });
+  });
+  sel.addEventListener('change',mark);mark();
+})();
