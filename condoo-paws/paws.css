@@ -1,0 +1,15 @@
+/* condoo.Paws: Überschriften ohne Silbentrennung, Hero mit Glow, Handy-Foto als Streifen */
+#main h1,#main h2,#main h3{hyphens:none;-webkit-hyphens:none;overflow-wrap:normal;text-wrap:balance}
+.paws-hero{isolation:isolate}
+.paws-hero img{z-index:-2}
+.paws-hero::after{z-index:-1;background:linear-gradient(90deg,#0E1A2Bf2 0%,#0E1A2Bcc 32%,#0E1A2B33 60%,#0E1A2B00 80%),linear-gradient(0deg,#0E1A2Bd9 0%,#0E1A2B00 45%),radial-gradient(40% 60% at 0% 100%,#5A30BF66,transparent 70%)}
+.paws-hero img{opacity:.9}
+.paws-hero h1{font-size:clamp(38px,4.6vw,64px);line-height:1.04;max-width:12em}
+.paws-hero .lead{max-width:40rem}
+@media (max-width:900px){
+  .paws-hero{display:block;min-height:0;padding:0}
+  .paws-hero img{position:relative;display:block;inset:auto;height:clamp(250px,62vw,420px);object-position:65% 35%;opacity:1}
+  .paws-hero::after{inset:auto 0 auto 0;top:calc(clamp(250px,62vw,420px) - 100px);height:100px;background:linear-gradient(0deg,var(--ink),#0E1A2B00)}
+  .paws-hero .wrap{padding-top:26px;padding-bottom:56px;background:radial-gradient(80% 60% at 0% 100%,#5A30BF55,transparent 70%)}
+  .paws-hero h1{font-size:clamp(34px,9vw,44px)}
+}
