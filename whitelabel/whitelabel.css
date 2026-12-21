@@ -1,0 +1,43 @@
+/* Whitelabel – neuer Look (baut auf den rx-Regeln in reseller.css auf; Texte & Preise unverändert) */
+.wx-hero h1{font-size:clamp(32px,3.7vw,50px);line-height:1.06}
+.wx-hero .brandswap{margin-top:190px;border:0;box-shadow:0 50px 100px -40px #000,0 0 0 1px #ffffff26}
+.wx-hero .rx-bg{object-position:80% 25%}
+
+/* Drei Karten: Violett, Himbeere, Petrol */
+.wx-modell .step3:nth-child(1){background:linear-gradient(135deg,#5A30BF,#7A4FE0)}
+.wx-modell .step3:nth-child(2){background:linear-gradient(135deg,#B52A58,#D0466F)}
+.wx-modell .step3:nth-child(3){background:linear-gradient(135deg,#0E5A8A,#1570A8)}
+
+/* Preis: dunkle Karte mit Glow */
+.wx-preis{background:linear-gradient(180deg,#F5F2FF,#fff 80%)}
+.wx-preis .wl-pts li{background:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 18px 40px -30px #0E1A2B55,0 0 0 1px #0E1A2B10}
+.wx-preis .price-card{border:0;border-radius:24px;background:linear-gradient(150deg,#1D2B53,#2A1C66 70%,#3B22A0);color:#fff;box-shadow:0 50px 100px -40px #5A30BFaa,0 0 0 1px #7A4FE055}
+.wx-preis .price-card::before{display:none}
+.wx-preis .pc-top span:first-child,.wx-preis .pc-price strong{color:#fff}
+.wx-preis .pc-price span,.wx-preis .fine{color:#C9D3E1}
+.wx-preis .pc-list li{color:#E4E9F2}
+.wx-preis .pc-badge{background:#FFC774;color:#5A2E00}
+.wx-preis .rs-count{background:#ffffff14;color:#C9D3E1}
+.wx-preis .rs-count b{color:#fff}
+.wx-preis .price-card .btn{background:#fff;color:#3B22A0}
+
+/* Geldfluss: Marke violett, Technik blau */
+.wx-flow .rs-node-you{background:linear-gradient(135deg,#5A30BF,#7A4FE0)}
+.wx-flow .rs-node-you small{color:#E4DDFB}
+.wx-flow .rs-node-cos{background:linear-gradient(135deg,#1F3FB8,#2A4DD1)}
+.wx-flow .rs-node-cos small{color:#CFE0FF}
+.wx-flow .rs-a1 .rs-tag{background:#1F3FB8}
+.wx-flow .rs-a2 .rs-tag{background:#5A30BF}
+.wx-flow .wl-none{background:#E9F7F3;box-shadow:0 0 0 1px #0B6A6233}
+.wx-flow .wl-none .rs-tag{background:#0B6A62}
+
+/* Bei Dir / Bei condooOS */
+.wx-vs .wl-col{border:0;border-radius:22px;padding:28px}
+.wx-vs .wl-col:not(.wl-col-cos){background:linear-gradient(135deg,#F4F1FF,#EEF2FD)}
+.wx-vs .wl-col:not(.wl-col-cos) .wl-col-h{color:#5A30BF}
+.wx-vs .wl-col-cos{background:linear-gradient(135deg,#1D2B53,#16205A)}
+.wx-vs .wl-col-cos .wl-col-h{color:#9DD9FF}
+.wx-vs .rs-vs-head{background:linear-gradient(90deg,#F6F8FC 0 36.5%,#F4F1FF 36.5% 68.2%,#F6F8FC 68.2%)}
+.wx-vs .rs-vs-head span:nth-child(2) b{color:#5A30BF}
+
+@media (max-width:900px){.wx-hero .brandswap{margin-top:0}}
