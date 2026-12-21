@@ -259,10 +259,17 @@ def minuten(a):
     return max(2, round(a["worte"] / 200))
 
 
+KAT_FARBE = {"Kunden gewinnen": "kunden", "KI im Alltag": "ki", "Recht & Steuern": "recht", "Website & Domains": "web"}
+
+
+def kat_k(kat):
+    return KAT_FARBE.get(kat, "web")
+
+
 def karte(a, gross=False):
     h = "h2" if gross else "h3"
     return (f'<a class="rg-karte{" rg-gross" if gross else ""}" href="/ratgeber/{a["slug"]}/">{titelbild(a, "(max-width:600px) 92vw, 680px" if gross else "(max-width:600px) 92vw, 400px", gross)}'
-            f'<div class="rg-kt"><span class="rg-kat">{esc(a["kategorie"])}</span><{h}>{esc(a["titel"])}</{h}><p>{esc(a["beschreibung"])}</p>'
+            f'<div class="rg-kt"><span class="rg-kat" data-k="{kat_k(a["kategorie"])}">{esc(a["kategorie"])}</span><{h}>{esc(a["titel"])}</{h}><p>{esc(a["beschreibung"])}</p>'
             f'<span class="rg-meta">{datum_de(a["d"])} · {minuten(a)} Min. Lesezeit</span></div></a>')
 
 
@@ -287,7 +294,7 @@ def artikel_html(a, alle):
     return rahmen(a["seitentitel"], a["beschreibung"], f"""<!--#artikel datum={a["d"]} geaendert={a["geaendert"]}{" foto=" + a["foto"] if a.get("foto") else ""}-->
 <article class="rg-artikel">
 <header class="rg-kopf"><div class="wrap"><div>
-  <nav class="rg-pfad" aria-label="Brotkrumen"><a href="/ratgeber/">Ratgeber</a><span aria-hidden="true">/</span><span>{esc(a["kategorie"])}</span></nav>
+  <nav class="rg-pfad" aria-label="Brotkrumen"><a href="/ratgeber/">Ratgeber</a><span aria-hidden="true">/</span><span class="rg-kat" data-k="{kat_k(a["kategorie"])}">{esc(a["kategorie"])}</span></nav>
   <h1>{esc(a["titel"])}</h1>
   <p class="rg-meta">condooOS Team · <time datetime="{a["d"]}">{datum_de(a["d"])}</time>{stand} · {minuten(a)} Min. Lesezeit</p>
   </div>{titelbild(a, "(max-width:900px) 92vw, 560px", True)}

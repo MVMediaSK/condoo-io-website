@@ -91,3 +91,70 @@
   .rg-liste{padding-bottom:72px}
 }
 @media (prefers-reduced-motion:reduce){.rg-karte .rg-bild{transition:none}.rg-karte:hover .rg-bild{transform:none}}
+
+/* Ratgeber Look v2: dunkler Kopf mit Schein, Themenfarben, Lesefortschritt */
+.rg-kat{--k:#2A4DD1;--k2:#EAF0FF}
+.rg-kat[data-k=kunden]{--k:#D9466F;--k2:#FDECF1}
+.rg-kat[data-k=ki]{--k:#7350F0;--k2:#F1ECFF}
+.rg-kat[data-k=recht]{--k:#0E8F80;--k2:#E3F6F3}
+.rg-kat[data-k=web]{--k:#2A6BE8;--k2:#E8F0FF}
+.rg-kt .rg-kat{display:inline-flex;align-items:center;gap:7px;padding:5px 11px 5px 9px;border-radius:999px;background:var(--k2);color:var(--k);font-size:13px}
+.rg-kt .rg-kat::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--k)}
+.rg-karte:hover h2,.rg-karte:hover h3{color:var(--ink)}
+.rg-karte h3{transition:color .2s}
+.rg-karte .rg-bild{position:relative;isolation:isolate}
+.rg-karte .rg-bild img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.rg-karte:hover .rg-bild img{transform:scale(1.04)}
+.rg-start h1,.rg-kopf h1,.rg-karte h2,.rg-karte h3{hyphens:none;overflow-wrap:normal}
+
+.rg-start,.rg-kopf{position:relative;isolation:isolate;overflow:hidden;background:#101A3A;color:#fff}
+.rg-start::before,.rg-kopf::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(60% 70% at 8% 0%,#4B3BD866,transparent 70%),radial-gradient(50% 60% at 95% 100%,#2A6BE855,transparent 70%),radial-gradient(40% 50% at 70% 10%,#8E5CF533,transparent 70%)}
+.rg-start::after,.rg-kopf::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.35;
+  background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:56px 56px;
+  -webkit-mask-image:radial-gradient(70% 80% at 30% 20%,#000,transparent);mask-image:radial-gradient(70% 80% at 30% 20%,#000,transparent)}
+.rg-start{padding:80px 0 88px}
+.rg-start h1{color:#fff}
+.rg-start .lead{color:#C9D3EA}
+.rg-start .rg-karte{color:#fff}
+.rg-start .rg-karte p{color:#C9D3EA}
+.rg-start .rg-meta,.rg-kopf .rg-meta{color:#9DA9C6}
+.rg-start .rg-kt .rg-kat,.rg-kopf .rg-pfad .rg-kat{background:#ffffff14;color:#fff;box-shadow:inset 0 0 0 1px #ffffff26}
+.rg-start .rg-kt .rg-kat::before{box-shadow:0 0 10px var(--k)}
+.rg-start .rg-karte:hover h2{color:#fff}
+.rg-gross{padding:14px;border-radius:calc(var(--r-lg) + 14px);background:#ffffff0a;box-shadow:inset 0 0 0 1px #ffffff1a,0 40px 80px -40px #000a;transition:background .3s}
+.rg-gross:hover{background:#ffffff12}
+.rg-gross .rg-kt{padding:8px 26px 8px 0}
+.rg-start .rg-karte:hover .rg-bild{box-shadow:none;transform:none}
+
+.rg-liste{padding-top:56px}
+.rg-filter button[aria-pressed=true]{background:#101A3A}
+.rg-raster .rg-karte{padding:12px 12px 20px;border-radius:calc(var(--r-lg) + 12px);background:#fff;box-shadow:0 0 0 1px var(--line);transition:box-shadow .35s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.rg-raster .rg-karte .rg-kt{padding:0 8px}
+.rg-raster .rg-karte:hover{transform:translateY(-4px);box-shadow:0 0 0 1px var(--line),0 28px 50px -30px #0E1A2B66}
+.rg-raster .rg-karte:hover .rg-bild{transform:none;box-shadow:none}
+.rg-raster{gap:28px}
+
+.rg-kopf{padding:64px 0 64px}
+.rg-kopf h1{color:#fff}
+.rg-pfad{color:#9DA9C6;align-items:center}
+.rg-pfad a{color:#fff;text-decoration:underline;text-decoration-color:#ffffff55;text-underline-offset:4px}
+.rg-pfad .rg-kat{display:inline-flex;padding:4px 11px;border-radius:999px;font-size:13px}
+.rg-kopf .rg-bild{box-shadow:0 0 0 1px #ffffff1f,0 40px 80px -40px #000c}
+.rg-text .kurz-box{background:linear-gradient(135deg,#F3F5FF,#fff 60%)}
+
+@supports (animation-timeline:scroll()){
+  .rg-artikel::before{content:"";position:fixed;left:0;top:0;height:3px;width:100%;z-index:1000;transform-origin:0 50%;transform:scaleX(0);
+    background:linear-gradient(90deg,#4B3BD8,#2A6BE8,#55B5A6);animation:rg-lesen linear both;animation-timeline:scroll(root)}
+  @keyframes rg-lesen{to{transform:scaleX(1)}}
+}
+@media (max-width:900px){
+  .rg-gross{padding:10px}
+  .rg-gross .rg-kt{padding:4px 10px 12px}
+}
+@media (max-width:600px){
+  .rg-start{padding:44px 0 52px}
+  .rg-kopf{padding:32px 0 36px}
+  .rg-raster{gap:22px}
+}
+@media (prefers-reduced-motion:reduce){.rg-karte .rg-bild img,.rg-raster .rg-karte{transition:none}.rg-karte:hover .rg-bild img{transform:none}.rg-raster .rg-karte:hover{transform:none}.rg-artikel::before{display:none}}
