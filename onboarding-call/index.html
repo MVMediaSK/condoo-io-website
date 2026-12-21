@@ -13,8 +13,9 @@
 <link rel="stylesheet" href="/assets/site/basis.css?v=35c2d6f7">
 <link rel="stylesheet" href="/assets/site/seiten.css?v=1c7f2980">
 <script src="/assets/site/site.js?v=d70676bd" defer></script><script src="/assets/site/motion.js?v=f7531816" defer></script>
-<link rel="stylesheet" href="/onboarding-call/onboarding.css?v=5c95bc2f">
+<link rel="stylesheet" href="/onboarding-call/onboarding.css?v=24ab980b">
 <link rel="stylesheet" href="/kontakt/kontakt.css?v=e4557e19">
+<script src="/onboarding-call/zettel.js?v=78f6f2d5" defer></script>
 <script src="/onboarding-call/termin.js?v=902abed7" defer></script>
 <link rel="stylesheet" href="/assets/site/motion.css?v=0a2bcaab">
 <link rel="stylesheet" href="/assets/site/footer.css?v=7691bc4b">
@@ -71,14 +72,74 @@
 <main id="main">
 
 <section class="page-hero ob-hero">
+  <img class="ob-bg" src="/assets/onboarding/onboarding-hero.webp" alt="Unternehmerin lacht während eines Video-Calls am Laptop in ihrem Büro" width="2200" height="943" fetchpriority="high">
   <div class="wrap">
     <p class="kicker"><span class="eu-dot" aria-hidden="true"></span>Dein Start mit condooOS</p>
     <h1>Dein persönlicher<br><span class="grad">Onboarding-Call.</span></h1>
     <p class="lead">Wir bringen Deinen Start gemeinsam ins Rollen – 1:1 per Video-Call, mit geteiltem Bildschirm, direkt in Deinem Account. Der Call ist für Dich kostenlos.</p>
     <ul class="ob-chips">
-      <li>Kostenlos</li><li>1:1 per Video-Call</li><li>Direkt in Deinem Account</li>
+      <li>Kostenlos</li><li>30 Min. · 1:1 per Video-Call</li><li>Mit Marco, dem Gründer</li><li>Direkt in Deinem Account</li>
     </ul>
     <a class="btn" href="#termin">Termin aussuchen <span aria-hidden="true">↓</span></a>
+  </div>
+</section>
+
+<section class="sec ob-host">
+  <div class="wrap ob-host-in">
+    <figure class="ob-host-foto"><img src="/assets/marco-avatar-hell.png" alt="Marco Vantroba, Gründer von condooOS" width="314" height="314" loading="lazy"><span class="ob-live" aria-hidden="true"><i></i>Dein Gastgeber</span></figure>
+    <div>
+      <p class="eyebrow">Mit wem Du sprichst</p>
+      <h2 class="h2">Dein Call ist immer mit mir. <span class="dim">Marco, Gründer von condooOS.</span></h2>
+      <p class="body">Kein Callcenter und keine Warteschleife: Ich nehme mir die 30 Minuten selbst – nur Du und ich. So können wir uns ganz auf Dich, Dein Vorhaben und Deine Fragen konzentrieren.</p>
+      <ul class="ob-fakten">
+        <li><b>30 Min.</b><span>per Video-Call</span></li>
+        <li><b>1:1</b><span>wirklich nur Du und ich</span></li>
+        <li><b>Aufnahme</b><span>auf Wunsch, kommt per Mail</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec ob-ablauf">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">So läuft Dein Call ab</p>
+      <h2 class="h2">30 Minuten. <span class="dim">Drei Teile. Alles für Dich.</span></h2>
+    </div>
+    <div class="ob-zeit" aria-hidden="true"><i></i><i></i><i></i><span class="ob-zeit-l">0 Min.</span><span class="ob-zeit-r">30 Min.</span></div>
+    <ol class="ob-teile">
+      <li><span class="ob-tn">1</span><h3>Kurz kennenlernen</h3><p>Was hast Du vor, und wo stehst Du gerade? So weiß ich, worauf wir den Fokus legen.</p></li>
+      <li><span class="ob-tn">2</span><h3>Kurzer Walkthrough</h3><p>Ich zeige Dir per geteiltem Bildschirm, wo in condooOS das liegt, was Du für Dein Vorhaben brauchst.</p></li>
+      <li><span class="ob-tn">3</span><h3>Deine Fragen</h3><p>Wir gehen Deine Fragen durch – am besten die, die Du vorher aufgeschrieben hast.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec ob-zettel-sec" id="fragen">
+  <div class="wrap ob-zettel-grid">
+    <div>
+      <p class="eyebrow">Der wichtigste Tipp</p>
+      <h2 class="h2">Schreib Deine Fragen <span class="dim">vorher auf.</span></h2>
+      <p class="body">30 Minuten gehen schnell vorbei. Wenn Deine Fragen schon notiert sind, holen wir das Meiste aus dem Call heraus – und ich kann mich vorher darauf einstellen.</p>
+      <p class="ob-zettel-hint">Dein Zettel wird automatisch in Deine Terminbuchung übernommen.</p>
+    </div>
+    <div class="ob-zettel">
+      <p class="ob-z-k">Mein Zettel für den Call</p>
+      <fieldset class="ob-themen">
+        <legend>Worum soll es gehen? <small>Mehrfachauswahl</small></legend>
+        <label><input type="checkbox" value="Website &amp; Funnels"><span>Website &amp; Funnels</span></label>
+        <label><input type="checkbox" value="E-Mail &amp; Newsletter"><span>E-Mail &amp; Newsletter</span></label>
+        <label><input type="checkbox" value="Kontakte &amp; CRM"><span>Kontakte &amp; CRM</span></label>
+        <label><input type="checkbox" value="Kalender &amp; Termine"><span>Kalender &amp; Termine</span></label>
+        <label><input type="checkbox" value="WhatsApp &amp; Posteingang"><span>WhatsApp &amp; Posteingang</span></label>
+        <label><input type="checkbox" value="Automationen"><span>Automationen</span></label>
+        <label><input type="checkbox" value="KI-Agenten"><span>KI-Agenten</span></label>
+        <label><input type="checkbox" value="Rechnungen"><span>Rechnungen</span></label>
+        <label><input type="checkbox" value="Umzug von einem anderen Tool"><span>Umzug von einem anderen Tool</span></label>
+      </fieldset>
+      <label class="ob-z-f"><span>Meine Fragen</span><textarea id="ob-fragen" rows="5" maxlength="1600" placeholder="1. Wie verbinde ich meine Domain?&#10;2. …"></textarea></label>
+      <div class="ob-z-foot"><span class="ob-z-status" id="ob-z-status" aria-live="polite">Noch leer</span><a class="btn" href="#termin">Weiter zum Termin <span aria-hidden="true">↓</span></a></div>
+    </div>
   </div>
 </section>
 
@@ -167,6 +228,20 @@
       </div>
 
       <noscript><p class="bk-nojs">Für die Terminbuchung brauchst Du JavaScript. Alternativ erreichst Du uns über das <a href="/kontakt/">Kontaktformular</a>.</p></noscript>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq">
+  <div class="wrap faq-grid">
+    <div><p class="eyebrow">Gut zu wissen</p><h2 class="h2">Fragen zum Call</h2></div>
+    <div class="faq-list">
+      <details><summary>Wie lange dauert der Onboarding-Call?</summary><p>30 Minuten, per Video-Call. Der Call ist für Dich kostenlos.</p></details>
+      <details><summary>Mit wem spreche ich?</summary><p>Immer mit mir, Marco, dem Gründer von condooOS.</p></details>
+      <details><summary>Kann mein Team mit dabei sein?</summary><p>Der Call ist bewusst 1:1 – nur Du und ich. So können wir uns ganz auf Dich und Deine Fragen konzentrieren.</p></details>
+      <details><summary>Wird der Call aufgezeichnet?</summary><p>Nur, wenn Du es möchtest. Dann zeichne ich den Call auf und schicke Dir die Aufnahme danach zu.</p></details>
+      <details><summary>Wie bereite ich mich am besten vor?</summary><p>Schreib Deine Fragen vorher auf – am einfachsten im <a href="#fragen">Zettel oben</a>, er wird automatisch in Deine Buchung übernommen. Halte außerdem Deinen Login bereit und sei am Computer, damit wir den Bildschirm teilen können.</p></details>
+      <details><summary>Was, wenn ich den Termin verschieben muss?</summary><p>Kein Problem – <a href="/kontakt/?thema=sonstiges&amp;von=onboarding">schreib mir kurz</a>, und zwar so früh wie möglich. Dann kann ich die Zeit jemand anderem geben.</p></details>
     </div>
   </div>
 </section>
