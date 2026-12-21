@@ -1,0 +1,29 @@
+/* Checkout-Extras: Sprungknopf, Vertrauensleiste, Ablauf, Founder-Kasten, edlerer Look */
+.checkout-page{background:radial-gradient(ellipse 700px 520px at 0% 8%,#e4e6ff,transparent 70%),radial-gradient(ellipse 760px 620px at 100% 0%,#dceaff,transparent 70%),radial-gradient(ellipse 600px 500px at 50% 100%,#e7f5f5,transparent 70%),#f7faff}
+.checkout-details h1,.panel-heading h2{hyphens:none;text-wrap:balance}
+.regular-checkout .checkout-price{position:relative;display:flex;width:fit-content;flex-direction:column;padding:18px 26px 18px 22px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px #dfe6f2,0 22px 44px -28px #3a2f9a55}
+.regular-checkout .checkout-price::before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:4px;border-radius:0 4px 4px 0;background:linear-gradient(180deg,#5b4be0,#3154d8,#50b9a9)}
+.panel-heading{background:radial-gradient(ellipse at 100% 0,#e6e1ff,transparent 65%),linear-gradient(120deg,#eef2ff,#f2faf8)}
+.checkout-panel{box-shadow:0 0 0 1px #dbe3f2,0 30px 70px -36px #2f3d9a59;border-color:transparent}
+.checkout-column,.checkout-column>.checkout-panel{position:static}
+.ck-jump{display:none}
+@media(max-width:900px){
+  .ck-jump{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px;padding:16px 18px;border-radius:10px;background:#2f51ce;color:#fff;font-size:16px;font-weight:500;box-shadow:0 10px 24px -12px #2f51ce99}
+  .ck-jump span{font-size:20px;line-height:1}
+}
+.ck-trust{list-style:none;padding:0;margin:18px 4px 0;display:flex;flex-wrap:wrap;gap:8px}
+.ck-trust li{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;background:#fff;box-shadow:0 0 0 1px #dfe6ef;font-size:13px;color:#4b6077}
+.ck-trust li::before{content:"";width:6px;height:6px;border-radius:50%;background:#4da597}
+.ck-ablauf{margin-top:26px;padding:24px 24px 22px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px #dfe6ef}
+.ck-ablauf h2{font-size:20px;letter-spacing:-.5px}
+.ck-ablauf ol{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:14px;counter-reset:s}
+.ck-ablauf li{display:grid;grid-template-columns:32px 1fr;gap:12px;counter-increment:s}
+.ck-ablauf li::before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#ecebff,#e3f3f1);color:#3e4fc4;font-size:14px;font-weight:500}
+.ck-ablauf strong{display:block;font-size:15px;line-height:1.5}
+.ck-ablauf p{font-size:14px;line-height:1.65;color:#6b7e93;margin-top:2px}
+.ck-ablauf a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.ck-founder{display:flex;gap:16px;align-items:center;margin-top:16px;padding:18px 20px;border-radius:16px;background:radial-gradient(ellipse at 100% 0,#3b2f9a66,transparent 60%),linear-gradient(135deg,#14234a,#101A3A);color:#fff}
+.ck-founder img{width:58px;height:58px;border-radius:50%;object-fit:cover;flex:0 0 58px;box-shadow:0 0 0 3px #ffffff26}
+.ck-founder p{font-size:15px;line-height:1.55}
+.ck-founder small{display:block;margin-top:4px;font-size:13px;color:#a9b6d6}
+@media(max-width:540px){.ck-ablauf{padding:20px 18px}.ck-founder{padding:16px}}
