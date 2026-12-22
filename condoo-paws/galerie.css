@@ -9,16 +9,35 @@
 
 .pg{padding:24px 0 96px}
 .pg .sec-head{margin-bottom:36px}
-.pg-raster{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(170px,19vw,330px);grid-auto-flow:dense;gap:12px;width:min(1680px,100% - 48px);margin-inline:auto}
+.pg-raster{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(150px,16.5vw,285px);grid-auto-flow:dense;gap:12px;width:min(1680px,100% - 48px);margin-inline:auto}
 .pg-t{position:relative;display:block;overflow:hidden;border-radius:18px;background:#e7ebf1;isolation:isolate}
-.pg-t img,.pg-t video{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.pg-t img,.pg-t video{width:100%;height:100%;object-fit:cover;display:block;transition:scale .7s cubic-bezier(.2,.7,.2,1)}
 .g-breit{grid-column:span 2}
 .g-gross{grid-column:span 2;grid-row:span 2}
+.g-hoch{grid-row:span 2}
+.pg-ton{position:absolute;top:12px;right:12px;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#0E1A2B8c;color:#fff;transition:background .2s}
+.pg-t:hover .pg-ton{background:var(--accent,#3347c9)}
 .pg-t span{position:absolute;inset:auto 0 0;padding:46px 16px 14px;color:#fff;font:500 15px/1.3 var(--display);background:linear-gradient(0deg,#0E1A2Bcc,#0E1A2B00);opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s}
-.pg-t:hover span,.pg-t:focus-visible span,.g-gross span,.g-breit span{opacity:1;transform:none}
-.pg-t:hover img,.pg-t:hover video{transform:scale(1.045)}
+.pg-t:hover span,.pg-t:focus-visible span,.g-gross span,.g-breit span,.g-hoch span{opacity:1;transform:none}
+.pg-t:hover img,.pg-t:hover video{scale:1.045}
 .pg-t:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
 .pg-mehr{display:none}
+.pg-ruhe{margin-top:18px;padding:6px 0;background:none;border:0;color:var(--muted);font:500 14px/1.4 var(--display);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.pg-ruhe[hidden]{display:none}
+
+/* Leben: Kacheln blenden gestaffelt ein, Fotos bewegen sich langsam, Videos laufen im Sichtfeld */
+@media (prefers-reduced-motion:no-preference){
+  .pg-lebt .pg-t{opacity:0;translate:0 34px;scale:.96;transition:opacity .8s var(--dl,0s),translate .9s cubic-bezier(.2,.7,.2,1) var(--dl,0s),scale .9s cubic-bezier(.2,.7,.2,1) var(--dl,0s)}
+  .pg-lebt .pg-t.da{opacity:1;translate:none;scale:none}
+  .pg-lebt .pg-t img{animation:pg-zoom 11s ease-in-out infinite alternate paused}
+  .pg-lebt .pg-t:nth-child(3n+1) img{animation-name:pg-links}
+  .pg-lebt .pg-t:nth-child(3n+2) img{animation-name:pg-rechts}
+  .pg-lebt .pg-t.sicht img{animation-play-state:running}
+  .pg-lebt.still .pg-t img{animation-play-state:paused}
+}
+@keyframes pg-zoom{from{transform:scale(1)}to{transform:scale(1.12)}}
+@keyframes pg-links{from{transform:scale(1.1) translateX(2.5%)}to{transform:scale(1.1) translateX(-2.5%)}}
+@keyframes pg-rechts{from{transform:scale(1.12) translate(-2%,2%)}to{transform:scale(1.02)}}
 
 .pg-gross{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0b1322f5;color:#fff;overflow:hidden}
 .pg-gross::backdrop{background:#0b1322}
@@ -26,6 +45,7 @@
 .pg-buehne{flex:1;min-height:0;width:100%;display:grid;place-items:center}
 .pg-buehne>*{max-width:100%;max-height:100%;min-height:0;border-radius:14px;object-fit:contain}
 .pg-buehne{grid-template-rows:minmax(0,1fr)}
+.pg-buehne video{height:100%;background:#000}
 .pg-gross figcaption{display:flex;gap:16px;align-items:baseline;font:500 17px/1.4 var(--display)}
 .pg-gross figcaption b{font-weight:500}
 .pg-gross figcaption i{font-style:normal;font-size:14px;color:#9DA9C6}
@@ -35,9 +55,7 @@
 .pg-zu{top:14px;right:18px}.pg-v{left:18px;top:calc(50% - 24px)}.pg-n{right:18px;top:calc(50% - 24px)}
 
 @media (max-width:1000px){
-  .pg-raster{grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,29vw,280px);width:calc(100% - 40px)}
-  .pg-t:last-child{grid-column:span 3}
-  .pg-t:last-child img{object-position:50% 20%}
+  .pg-raster{grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,25vw,250px);width:calc(100% - 40px)}
 }
 @media (max-width:640px){
   .pf:not(.pf-breit) figcaption{padding:26px 12px 10px}
@@ -45,13 +63,12 @@
   .pf:not(.pf-breit) span{display:none}
   .pg{padding-bottom:64px}
   .pg-raster{grid-template-columns:1fr 1fr;grid-auto-rows:56vw;gap:10px;width:calc(100% - 32px)}
-  .g-gross{grid-row:span 1}
-  .pg-t:last-child{grid-column:auto}
+  .pg-raster .g-gross:not([data-video]){grid-row:span 1}
   .pg-t span{opacity:1;transform:none;padding:34px 12px 11px;font-size:14px}
-  .js-pg:not(.offen) .pg-t:nth-child(n+8){display:none}
+  .js-pg:not(.offen) .pg-t:nth-child(n+9){display:none}
   .js-pg:not(.offen) .pg-mehr{display:flex;justify-content:center;margin-top:24px}
   .pg-gross figure{padding:70px 12px 88px}
   .pg-v,.pg-n{top:auto;bottom:22px}
   .pg-gross figcaption{flex-direction:column;align-items:center;gap:2px;text-align:center}
 }
-@media (prefers-reduced-motion:reduce){.pg-t img,.pg-t video,.pg-t span{transition:none}.pg-t:hover img,.pg-t:hover video{transform:none}}
+@media (prefers-reduced-motion:reduce){.pg-t img,.pg-t video,.pg-t span{transition:none}.pg-t:hover img,.pg-t:hover video{scale:none}}
