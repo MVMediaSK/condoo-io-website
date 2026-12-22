@@ -30,3 +30,7 @@
 }
 .teams+.final,.fu-g+.final{margin-top:96px}
 @media (max-width:860px){.teams+.final,.fu-g+.final{margin-top:56px}}
+
+/* Banner-Überschriften nie trennen */
+.fu-banner .h2{-webkit-hyphens:none;hyphens:none}
+#mehr .fu-banner .h2 .dim{display:block}
