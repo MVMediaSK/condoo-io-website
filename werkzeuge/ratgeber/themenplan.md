@@ -13,7 +13,7 @@ Nach der Veröffentlichung: `- [x]` und Datum ans Zeilenende.
 - [x] Falsches Vorschaubild auf Facebook? | Website & Domains | teilen | vorschaubild-teilen | vorschaubild-beim-teilen
 
 ## Als Nächstes
-- [ ] Was passiert mit einer Anfrage um 21 Uhr? Der Test, den Du heute machen kannst | Kunden gewinnen | nacht | anfrage-21-uhr | anfrage-nach-feierabend-test
+- [x] Was passiert mit einer Anfrage um 21 Uhr? Der Test, den Du heute machen kannst | Kunden gewinnen | nacht | anfrage-21-uhr | anfrage-nach-feierabend-test | 2026-12-22
 - [ ] Was kosten Deine acht Tools wirklich? Rechne es in 5 Minuten aus | Ordnung im Business | tools | tool-kosten | tool-kosten-berechnen
 - [ ] „Ich überleg’s mir“: Was Kunden damit wirklich meinen | Kunden gewinnen | ueberleg | ich-ueberlegs-mir | kunde-sagt-ich-ueberlegs-mir
 - [ ] KI am Telefon: Wo sie glänzt und wo Du besser selbst rangehst | KI im Alltag | telefon | ki-telefon-grenzen | ki-am-telefon-einsatz-und-grenzen
