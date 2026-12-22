@@ -72,3 +72,14 @@
   .pg-gross figcaption{flex-direction:column;align-items:center;gap:2px;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){.pg-t img,.pg-t video,.pg-t span{transition:none}.pg-t:hover img,.pg-t:hover video{scale:none}}
+
+/* Die drei großen Videos: ein Klick irgendwo aufs Bild startet */
+.vid-b{position:relative;cursor:pointer}
+.vid-b video{display:block}
+.vid-play{position:absolute;inset:0;width:100%;height:100%;display:grid;place-items:center;padding:0;border:0;background:linear-gradient(0deg,#0E1A2B59,#0E1A2B14);cursor:pointer;transition:opacity .25s,visibility .25s}
+.vid-play i{margin-top:34%;display:grid;place-items:center;width:88px;height:88px;border-radius:50%;background:#ffffffeb;color:#3347c9;box-shadow:0 14px 40px #0E1A2B66,0 0 0 10px #ffffff33;transition:scale .3s cubic-bezier(.2,.7,.2,1),background .2s,color .2s}
+.vid-play svg{width:36px;height:36px;margin-left:6px}
+.vid-play:hover i,.vid-play:focus-visible i{scale:1.09;background:#3347c9;color:#fff}
+.vid-play:focus-visible{outline:3px solid var(--sky);outline-offset:-6px}
+.vid-b.an .vid-play{opacity:0;visibility:hidden}
+@media (prefers-reduced-motion:reduce){.vid-play,.vid-play i{transition:none}}
