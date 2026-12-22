@@ -33,13 +33,18 @@ def umbruch(d, titel, f, gr, platz):
     return zeilen + [l]
 
 
+def foto_pfad(foto):  # „name“ = Ratgeber-Foto, „ordner/name.webp“ = Foto aus assets/ (seiten_teilen.py)
+    return ROOT / "assets" / foto if "/" in foto else ROOT / f"assets/ratgeber/{foto}.webp"
+
+
 def baue(a, ziel):
     im = Image.new("RGB", (W * 2, H * 2), NAVY)
     d = ImageDraw.Draw(im)
     if a.get("foto"):
-        b = Image.open(ROOT / f"assets/ratgeber/{a['foto']}.webp").convert("RGB")
-        b = b.resize((round(b.width * H * 2 / b.height), H * 2), Image.LANCZOS)
+        b = Image.open(foto_pfad(a["foto"])).convert("RGB")
         pb = (W - P) * 2
+        m = max(H * 2 / b.height, pb / b.width)  # Fläche immer ganz füllen, auch bei schmalen Hochformaten
+        b = b.resize((max(round(b.width * m), pb), round(b.height * m)), Image.LANCZOS)
         links = min(max(round(b.width * float(a.get("fotofokus") or 50) / 100 - pb / 2), 0), b.width - pb)
         im.paste(b.crop((links, 0, links + pb, H * 2)), (P * 2, 0))
         kante, platz = P * 2, (P - 64 - 44) * 2
@@ -66,7 +71,7 @@ def baue(a, ziel):
 
 def kennung(a):
     roh = "|".join(str(a.get(k) or "") for k in ("titel", "kategorie", "foto", "fotofokus")) + STAND
-    if a.get("foto"): roh += hashlib.md5((ROOT / f"assets/ratgeber/{a['foto']}.webp").read_bytes()).hexdigest()
+    if a.get("foto"): roh += hashlib.md5(foto_pfad(a["foto"]).read_bytes()).hexdigest()
     return hashlib.md5(roh.encode()).hexdigest()
 
 

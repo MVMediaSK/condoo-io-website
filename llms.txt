@@ -2,13 +2,13 @@
 
 > condooOS ist eine All-in-One-Software für Unternehmen in Europa: Websites und Funnels, CRM, E-Mail, SMS und WhatsApp, Automationen, Kalender, Rechnungen, Onlinekurse und KI in einem System mit einer gemeinsamen Kundenakte. Die CRM-Kerndaten liegen in Frankfurt am Main. Ein Plan (Complete) für 97 € pro Monat zzgl. USt. mit allen Funktionen.
 
-Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdNr. BG207078733). Kontakt: kontakt@condoo.systems oder Kontaktformular unter https://condoo.io/kontakt/. Social Media: YouTube https://www.youtube.com/@condooOS, Facebook https://www.facebook.com/condoo.os. Sprache von Website, Software-Oberfläche, Hilfeartikeln, Support und Community: Deutsch. Nur für Unternehmen (B2B), nicht für Privatpersonen.
+Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdNr. BG207078733). Kontakt: kontakt@condoo.systems oder Kontaktformular unter https://condoo.io/kontakt/. Social Media: YouTube https://www.youtube.com/@condooOS, Facebook https://www.facebook.com/condoo.os, Instagram https://www.instagram.com/condoo.os. Sprache von Website, Software-Oberfläche, Hilfeartikeln, Support und Community: Deutsch. Nur für Unternehmen (B2B), nicht für Privatpersonen.
 
 ## Fakten auf einen Blick
 
 - Plan: genau einer – Complete, 97 € pro Monat zzgl. USt.; bei jährlicher Zahlung 2 Monate gratis; monatlich kündbar
 - Enthalten: zwei vollwertige Accounts, alle Funktionen, unbegrenzte Kontakte, bis zu 10 Mitarbeiterzugänge pro Account, monatlich 10 € Nutzungsguthaben, 1:1 Onboarding-Call
-- Testphase: 10 Tage kostenlos
+- Testphase: 10 Tage kostenlos (Zahlungsdaten werden beim Start abgefragt; Karte oder SEPA-Lastschrift)
 - Zwei vollwertige Accounts inklusive (je alle Funktionen und bis zu 10 Mitarbeiterzugänge); den zweiten Account für ein weiteres eigenes Business oder einen Kunden
 - Weitere eigene Accounts (eigene Firmen, Marken, Projekte): auf Anfrage mit 50 % Rabatt; mehrere Kunden über Reseller oder Whitelabel
 - Nutzungsabhängige Kosten: z. B. E-Mail-Versand 1,20 $ pro 1.000 E-Mails, Speicher 0,05 $ pro GB und Monat (netto, Abrechnung in US-Dollar, Abzug vom Euro-Guthaben zum Tageskurs); SMS, WhatsApp, Telefonie und KI nach Verbrauch
@@ -16,6 +16,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - EU-Funktionen: Rechnungen mit europäischen Steuerregeln und Reverse Charge, USt-IdNr.-Prüfung
 - Zahlungsanbieter im Checkout: Stripe und PayPal
 - Begleitung: deutschsprachiger Support per Ticketsystem, über 190 Hilfeartikel auf Deutsch, Community mit zwei Live-Calls pro Woche (dienstagvormittags zu den Tools, freitagvormittags zu Business und Umsetzung), kostenlose Live-Workshops
+- Soziales Engagement: Mit condoo.Paws fließen von jedem aktiven condooOS-Abo monatlich 3 € in Hilfe für Straßentiere in Varna (Bulgarien) und Umgebung; condoo trägt den Betrag, der Abopreis bleibt gleich
 - Zielgruppen: Agenturen, Coaches und Berater, Dienstleister und KMU, Online-Unternehmer
 
 ## Funktionen (30 Bereiche, alle in Complete)
@@ -53,6 +54,9 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - [DSGVO & Datenschutz](https://condoo.io/dsgvo/): Serverstandort, Sicherheit, Datenwege
 - [Gebühren](https://condoo.io/gebuehren/): nutzungsabhängige Kosten
 - [Kontakt](https://condoo.io/kontakt/): Kontaktformular für Fragen, Umzugs-Calls, Reseller und Whitelabel
+- [condoo.Paws](https://condoo.io/condoo-paws/): Initiative von Marco und Petra für Straßentiere in Varna und Umgebung (Futter, Wasser, medizinische Hilfe, lokale Helfer) mit Film, Foto- und Videogalerie; Unterstützung auch ohne Abo möglich, einmalig oder monatlich, über das Formular auf der Seite
+- [Ratgeber](https://condoo.io/ratgeber/): praktische Artikel für Selbstständige und kleine Unternehmen
+- [Kostenlose Tools](https://condoo.io/tools/): Übersicht aller Tools ohne Anmeldung
 - [Changelog](https://condoo.io/changelog/): neue Funktionen und Updates, täglich aktualisiert
 
 <!--#ratgeber-->
@@ -67,6 +71,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - [Angebot verschickt, Kunde meldet sich nicht: 5 Nachrichten zum Kopieren](https://condoo.io/ratgeber/angebot-keine-antwort/): Du hast ein Angebot geschickt und hörst nichts mehr? Fünf freundliche Nachrichten zum Kopieren, vom ersten Nachfassen bis zum sauberen Abschluss.
 <!--/ratgeber-->
 ## Kostenlose Tools
+
 - [DNS Check](https://condoo.io/tools/dns-check/): DNS-Einträge einer Domain prüfen (A, AAAA, CNAME, MX, TXT, NS, SOA, CAA), DNS-Änderungen kontrollieren, E-Mail-Domain mit SPF, DMARC und DKIM prüfen – ohne Anmeldung
 - [Social Share Debugger](https://condoo.io/tools/share-debugger/): zeigt, wie ein Link auf Facebook, LinkedIn und WhatsApp aussieht, prüft Open-Graph-Daten und Vorschaubild und erklärt, wie man alte Vorschauen aktualisiert
 - [Cookie Check](https://condoo.io/tools/cookie-check/): prüft, ob eine Website beim ersten Aufruf Cookies setzt und ob Tracking-Dienste (z. B. Google Analytics, Meta Pixel), Einbettungen (YouTube, Google Maps), Google Fonts, Anbieter außerhalb der EU und Consent-Banner eingebunden sind – Prüfung ohne JavaScript, ohne Anmeldung
@@ -74,11 +79,11 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 
 ## Vergleiche und Umstieg
 
-- [GoHighLevel-Alternative](https://condoo.io/gohighlevel-alternative/)
-- [Builderall-Alternative](https://condoo.io/builderall-alternative/)
-- [Simvoly-Alternative](https://condoo.io/simvoly-alternative/)
-- [systeme.io-Alternative](https://condoo.io/systeme-io-alternative/)
-- [ClickFunnels-Alternative](https://condoo.io/clickfunnels-alternative/)
+- [GoHighLevel-Alternative](https://condoo.io/gohighlevel-alternative/): condooOS und GoHighLevel im Vergleich (Preise, Funktionen, Datenschutz) mit Quellenangaben
+- [Builderall-Alternative](https://condoo.io/builderall-alternative/): condooOS und Builderall im Vergleich (Preise, Funktionen, Datenschutz) mit Quellenangaben
+- [Simvoly-Alternative](https://condoo.io/simvoly-alternative/): condooOS und Simvoly im Vergleich (Preise, Funktionen, Datenschutz) mit Quellenangaben
+- [systeme.io-Alternative](https://condoo.io/systeme-io-alternative/): condooOS und systeme.io im Vergleich (Preise, Funktionen, Datenschutz) mit Quellenangaben
+- [ClickFunnels-Alternative](https://condoo.io/clickfunnels-alternative/): condooOS und ClickFunnels im Vergleich (Preise, Funktionen, Datenschutz) mit Quellenangaben
 
 ## Partner
 
