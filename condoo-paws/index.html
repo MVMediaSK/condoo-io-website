@@ -12,9 +12,9 @@
 <link rel="stylesheet" href="/assets/site/basis.css?v=35c2d6f7">
 <link rel="stylesheet" href="/assets/site/seiten.css?v=1c7f2980">
 <script src="/assets/site/site.js?v=d70676bd" defer></script><script src="/assets/site/motion.js?v=f7531816" defer></script>
-<link rel="stylesheet" href="/condoo-paws/paws.css?v=711bb3f6"><link rel="stylesheet" href="/condoo-paws/galerie.css?v=956c7a82">
+<link rel="stylesheet" href="/condoo-paws/paws.css?v=711bb3f6"><link rel="stylesheet" href="/condoo-paws/galerie.css?v=27039159"><link rel="stylesheet" href="/condoo-paws/unterstuetzen.css?v=652db2fd">
 <link rel="stylesheet" href="/assets/site/motion.css?v=0a2bcaab">
-<!--#seo h=9f0784e412 d=2026-12-22-->
+<!--#seo h=a685b11325 d=2026-12-22-->
 <link rel="canonical" href="https://condoo.io/condoo-paws/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="condooOS">
@@ -229,8 +229,46 @@
     <h2>Dein Business wächst.<br>Der Hilfstopf wächst mit.</h2>
     <p>Mit einem aktiven condooOS-Abo bist Du automatisch dabei. Die 3 € tragen wir – Dein Preis bleibt gleich.</p>
     <a class="btn btn-light" href="/checkout-complete">10 Tage kostenlos testen <span aria-hidden="true">→</span></a>
+    <div class="helfen" id="unterstuetzen">
+      <div>
+        <h3>Kein Abo? Du kannst trotzdem helfen.</h3>
+        <p>Unterstütze die Straßentiere in Varna und Umgebung direkt – einmalig oder jeden Monat, ganz wie es für Dich passt.</p>
+      </div>
+      <button type="button" class="btn helfen-btn" id="uf-auf" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 20.500S3.500 15.600 3.500 9.300A4.800 4.800 0 0 1 12 6.300a4.800 4.800 0 0 1 8.500 3c0 6.300-8.500 11.200-8.500 11.200z"/></svg>Jetzt unterstützen</button>
+    </div>
   </div>
 </section>
+
+<dialog class="uf" id="uf" aria-labelledby="uf-titel">
+  <button type="button" class="uf-zu" aria-label="Fenster schließen">×</button>
+  <form class="uf-form" id="uf-form" novalidate>
+    <h2 id="uf-titel" tabindex="-1" autofocus>Schön, dass Du helfen möchtest.</h2>
+    <p class="uf-text">Trag Dich kurz ein. Wir melden uns persönlich bei Dir und besprechen alles Weitere.</p>
+    <fieldset class="uf-wahl"><legend>Wie möchtest Du unterstützen? <i aria-hidden="true">*</i></legend>
+      <label><input type="radio" name="art" value="monatlich" required><span><b>Monatlich</b>Ich möchte gerne monatlich unterstützen.</span></label>
+      <label><input type="radio" name="art" value="einmalig" required><span><b>Einmalig</b>Ich möchte gerne einmalig unterstützen.</span></label>
+    </fieldset>
+    <div class="uf-zeile">
+      <label class="uf-f"><span>Vorname <i aria-hidden="true">*</i></span><input name="vorname" autocomplete="given-name" required maxlength="80"></label>
+      <label class="uf-f"><span>Nachname <i aria-hidden="true">*</i></span><input name="nachname" autocomplete="family-name" required maxlength="80"></label>
+    </div>
+    <div class="uf-zeile">
+      <label class="uf-f"><span>E-Mail <i aria-hidden="true">*</i></span><input name="email" type="email" autocomplete="email" required maxlength="160"></label>
+      <label class="uf-f"><span>Telefon <small>optional</small></span><input name="telefon" type="tel" autocomplete="tel" maxlength="40"></label>
+    </div>
+    <label class="uf-f"><span>Möchtest Du uns noch etwas sagen? <small>optional</small></span><textarea name="nachricht" rows="3" maxlength="2000"></textarea></label>
+    <label class="uf-hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+    <p class="uf-err" role="alert" hidden></p>
+    <button class="btn btn-block helfen-btn uf-los" type="submit">Absenden</button>
+    <p class="uf-note">Mit dem Absenden verarbeiten wir Deine Angaben, um Deine Anfrage zu beantworten. Das Formular löst noch keine Zahlung aus. Mehr dazu in der <a href="/datenschutz/#kontakt">Datenschutzerklärung</a>.</p>
+  </form>
+  <div class="uf-fertig" hidden tabindex="-1">
+    <span class="uf-herz" aria-hidden="true">♥</span>
+    <h2>Danke<span class="uf-name"></span>!</h2>
+    <p>Deine Nachricht ist bei uns angekommen. Wir melden uns persönlich bei Dir.</p>
+    <button type="button" class="btn uf-ende">Schließen</button>
+  </div>
+</dialog>
 
 </main>
 <!--#fuss-->
@@ -275,5 +313,6 @@
 <script src="/assets/site/sprachassistent.js?v=f949424a" defer></script>
 <!--/fuss-->
 <script src="/condoo-paws/galerie.js?v=c56b4570" defer></script>
+<script src="/condoo-paws/unterstuetzen.js?v=dc90e26e" defer></script>
 </body>
 </html>

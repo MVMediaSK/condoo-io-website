@@ -1,0 +1,42 @@
+/* Unterstützer-Formular (Fenster) */
+.helfen-btn{border:0;cursor:pointer;font-family:inherit}
+.helfen-btn:focus-visible,.uf button:focus-visible{outline:3px solid #2A4DD1;outline-offset:3px}
+.uf{width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);margin:auto;padding:0;border:0;border-radius:24px;background:#fff;color:var(--ink);box-shadow:0 50px 100px -30px #000a;overflow:auto;overscroll-behavior:contain}
+.uf::backdrop{background:#0b1222b8;backdrop-filter:blur(5px)}
+.uf [hidden]{display:none!important}
+.uf-zu{position:absolute;top:14px;right:14px;z-index:1;width:44px;height:44px;border:0;border-radius:50%;background:#f0f3f8;color:var(--ink);font:400 26px/1 var(--sans);cursor:pointer}
+.uf-zu:hover{background:#e1e7f1}
+.uf-form{display:grid;gap:18px;padding:36px}
+.uf h2{font:500 30px/1.15 var(--display);letter-spacing:-.03em;margin:0;padding-right:44px}
+.uf-text{margin:-8px 0 0;color:#4a5568;font-size:16px;line-height:1.5}
+.uf i{font-style:normal;color:#c2335f}
+.uf-wahl{border:0;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-width:0}
+.uf-wahl legend{font-size:14px;font-weight:600;margin-bottom:8px;padding:0}
+.uf-wahl label{display:flex;gap:12px;align-items:flex-start;padding:16px;border:1.5px solid #d5dce6;border-radius:14px;cursor:pointer;transition:border-color .15s,background .15s}
+.uf-wahl label:hover{border-color:#c2335f80}
+.uf-wahl label:has(:checked){border-color:#c2335f;background:#fdf2f5}
+.uf-wahl label:has(:focus-visible){box-shadow:0 0 0 3px #c2335f33}
+.uf-wahl.bad label{border-color:#d14343}
+.uf-wahl input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:#c2335f}
+.uf-wahl span{font-size:14px;line-height:1.4;color:#4a5568}
+.uf-wahl b{display:block;font-size:17px;font-weight:600;color:var(--ink)}
+.uf-zeile{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.uf-f{display:grid;gap:6px;font-size:14px;font-weight:600;min-width:0}
+.uf-f small{font-weight:400;font-size:13px;color:#5b6676;margin-left:4px}
+.uf-f input,.uf-f textarea{width:100%;font:400 16px/1.45 var(--sans);color:var(--ink);padding:11px 13px;border:1px solid #d5dce6;border-radius:10px;background:#fff}
+.uf-f textarea{resize:vertical;min-height:84px}
+.uf-f input:focus,.uf-f textarea:focus{outline:none;border-color:#c2335f;box-shadow:0 0 0 3px #c2335f26}
+.uf-f .bad{border-color:#d14343}
+.uf-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.uf-err{margin:0;padding:10px 12px;border-radius:10px;background:#fdf0f0;color:#a12c2c;font-size:15px}
+.uf-err a,.uf-note a{color:inherit;text-decoration:underline}
+.uf-los[disabled]{opacity:.7;cursor:wait}
+.uf-note{margin:0;font-size:13px;line-height:1.5;color:#5b6676}
+.uf-fertig{padding:64px 36px 48px;text-align:center}
+.uf-fertig:focus{outline:none}
+.uf-fertig h2{padding:0;margin-bottom:10px}
+.uf-fertig p{margin:0 0 24px;color:#4a5568;font-size:16px;line-height:1.5}
+.uf-fertig .btn{border:0;cursor:pointer;font-family:inherit}
+.uf-herz{display:inline-grid;place-items:center;width:64px;height:64px;margin-bottom:18px;border-radius:50%;background:#c2335f;color:#fff;font-size:30px;line-height:1}
+@media (max-width:560px){.uf-form{padding:26px 20px;gap:16px}.uf h2{font-size:25px}.uf-wahl,.uf-zeile{grid-template-columns:1fr}.uf-wahl label{padding:13px 14px}}
+.uf h2:focus{outline:none}
