@@ -61,3 +61,26 @@
     v.addEventListener('play',function(){b.classList.add('an');v.controls=true});
   });
 })();
+
+// Film im Kopfbereich: Klick öffnet das Video groß und startet es mit Ton (Direktlink: /condoo-paws/#film)
+(function () {
+  const w = document.getElementById('pfilm'), auf = document.getElementById('pfilm-auf');
+  if (!w || !auf) return;
+  const v = w.querySelector('video');
+  const oeffnen = () => {
+    if (w.open) return;
+    document.querySelectorAll('.vid video').forEach(x => x.pause());
+    w.showModal(); document.documentElement.style.overflow = 'hidden';
+    v.muted = false; const p = v.play(); if (p) p.catch(() => {}); // beim Direktlink erlaubt der Browser evtl. keinen Ton-Start: dann Play-Knopf im Video
+  };
+  auf.addEventListener('click', oeffnen);
+  const hash = () => { if (location.hash === '#film') oeffnen(); };
+  addEventListener('hashchange', hash); hash();
+  w.querySelector('.pfilm-zu').addEventListener('click', () => w.close());
+  w.addEventListener('click', e => { if (e.target === w) w.close(); });
+  w.addEventListener('close', () => {
+    v.pause(); if (v.ended) v.currentTime = 0;
+    document.documentElement.style.overflow = '';
+    if (location.hash === '#film') history.replaceState(null, '', location.pathname + location.search);
+  });
+})();
