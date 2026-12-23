@@ -34,3 +34,19 @@
   gs.addEventListener('input', calc);
   calc();
 })();
+
+// Erklärvideo: großes Play-Symbol, Klick irgendwo aufs Bild startet mit Ton
+(function () {
+  const v = document.getElementById('gf-video');
+  if (!v) return;
+  const b = v.parentNode, k = b.querySelector('.gf-play');
+  const ruhe = () => { b.classList.remove('an'); v.controls = false; };
+  k.hidden = false; v.controls = false;
+  k.addEventListener('click', () => {
+    b.classList.add('an'); v.controls = true;
+    v.play().catch(ruhe);
+    v.focus({ preventScroll: true });
+  });
+  v.addEventListener('play', () => { b.classList.add('an'); v.controls = true; });
+  v.addEventListener('ended', () => { v.load(); ruhe(); }); // zurück zum Vorschaubild
+})();
