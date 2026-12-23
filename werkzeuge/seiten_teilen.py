@@ -18,7 +18,7 @@ SEITEN = {
     'changelog': ('Neues in condooOS', 'funktionen/teams.webp', 66),
     'clickfunnels-alternative': ('Vergleich mit Quellen', 'vergleich/clickfunnels-hero.webp', 72),
     'community': ('Community Calls', 'community/hero.webp', 72),
-    'condoo-paws': ('condoo.Paws', 'paws/paws-hero.jpg', 62),
+    'condoo-paws': ('condooPaws', 'paws/paws-hero.jpg', 62),
     'dsgvo': ('DSGVO & Datenschutz', 'dsgvo/frankfurt.webp', 68),
     'features': ('Funktionen', 'funktionen/online.webp', 62),
     'fuer-wen': ('Für wen?', 'fuer-wen/szene-agenturen.webp', 62),

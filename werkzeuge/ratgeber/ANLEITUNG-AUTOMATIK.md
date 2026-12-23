@@ -18,6 +18,7 @@ titel, seitentitel (max. 62 Zeichen), beschreibung (100–160 Zeichen), kurz (2�
 - 900 bis 1.400 Wörter, Deutsch, Leser mit großgeschriebenem „Du“. Kurze Sätze, einfache Wörter, Fachbegriffe sofort erklären.
 - Einstieg mit einer Alltagsszene, kein „In der heutigen Zeit“. Jede Überschrift sagt etwas Konkretes.
 - Mindestens zwei Dinge zum sofortigen Verwenden: Vorlage (```-Block), Tabelle, Checkliste oder Rechenbeispiel.
+- Markennamen ohne Punkt: condooHost, condooPage, condooVibe, condooStudio, condooPrompts, condooPaws. Internetadressen (condoo.io) bleiben mit Punkt.
 - Ehrlich bleiben: auch sagen, wann es ohne Software geht oder wo KI nicht taugt. condooOS höchstens zweimal im Text.
 - Beispiele als Beispiele erkennbar machen. Keine erfundenen Kunden, Zitate oder Statistiken.
 - 1–3 interne Links aus der erlaubten Liste, möglichst zu einem passenden Artikel.

@@ -1,4 +1,4 @@
-// condoo.Paws – Unterstützer-Formular: Fenster öffnen, prüfen, an /api/unterstuetzen.php senden
+// condooPaws – Unterstützer-Formular: Fenster öffnen, prüfen, an /api/unterstuetzen.php senden
 // Direktlink, der das Fenster gleich öffnet: /condoo-paws/#helfen
 (function () {
   const w = document.getElementById('uf'), f = document.getElementById('uf-form'), auf = document.getElementById('uf-auf');

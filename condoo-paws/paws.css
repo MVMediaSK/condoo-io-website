@@ -1,4 +1,4 @@
-/* condoo.Paws: Überschriften ohne Silbentrennung, Hero mit Glow, Handy-Foto als Streifen */
+/* condooPaws: Überschriften ohne Silbentrennung, Hero mit Glow, Handy-Foto als Streifen */
 #main h1,#main h2,#main h3{hyphens:none;-webkit-hyphens:none;overflow-wrap:normal;text-wrap:balance}
 .paws-hero{isolation:isolate}
 .paws-hero img{z-index:-2}

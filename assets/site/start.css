@@ -97,7 +97,7 @@
 .st-solo .quote figcaption{justify-content:center}
 .st-solo .quote .body{margin-inline:auto;max-width:60ch}
 
-/* condoo.Paws: eigene Bühne */
+/* condooPaws: eigene Bühne */
 .st-paws{position:relative;overflow:hidden;isolation:isolate;background:#2A1608;color:#fff;min-height:clamp(560px,82vh,780px);display:flex;align-items:center}
 .st-paws>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:88% 40%}
 .st-paws::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#2A1608f2 0%,#2A1608c4 34%,#2A160800 64%),linear-gradient(0deg,#2A1608aa 0%,#2A160800 30%)}

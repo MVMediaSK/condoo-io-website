@@ -41,7 +41,7 @@ VIDEOS = {
            'condooos-film-v2.mp4', 'condooos-film-poster.jpg', '2026-11-28', 'PT1M54S'),
           ('condooOS in 45 Sekunden', 'Das Promo-Video zu condooOS, der All-in-One-Software für Unternehmen in Europa.',
            'condooos-promo-v2.mp4', 'condooos-promo-45s-poster.jpg', '2026-11-28', 'PT45S')],
-    'condoo-paws': [('condoo.Paws – Software, die Spuren hinterlässt', 'Wie aus condooOS-Abos Hilfe für Straßentiere in Varna (Bulgarien) und Umgebung wird: Futter, Wasser und medizinische Versorgung.',
+    'condoo-paws': [('condooPaws – Software, die Spuren hinterlässt', 'Wie aus condooOS-Abos Hilfe für Straßentiere in Varna (Bulgarien) und Umgebung wird: Futter, Wasser und medizinische Versorgung.',
                      'condoo-paws-film.mp4', 'condoo-paws-film-poster.webp', '2026-12-22', 'PT1M18S')],
     'gebuehren': [('condooOS: Warum zahle ich manches extra?', 'Die Kosten von condooOS einfach erklärt: Die Grundgebühr ist das Auto mit Vollausstattung, der Verbrauch der Sprit und 10 € Guthaben pro Monat sind in Complete enthalten.',
                    'condooos-kosten-erklaert.mp4', 'condooos-kosten-erklaert-poster.webp', '2026-12-23', 'PT1M34S')],

@@ -2,7 +2,7 @@
 titel: Seite fertig: So kommt sie unter Deine eigene Domain
 seitentitel: Domain mit Website verbinden: So geht’s einfach
 beschreibung: Deine neue Seite ist fertig, jetzt fehlt die Adresse. So kaufst Du Deine Domain oder ziehst sie um, verbindest sie und hast alles aus einer Hand.
-kurz: Am einfachsten geht es, wenn Deine Domain bei uns liegt. Du kaufst sie bei condoo.Host oder ziehst sie dorthin um, verbindest sie in fünf Schritten mit Deiner Seite und bekommst direkte Hilfe vom condoo Team. Du kannst aber auch bei nahezu jedem gängigen Anbieter bleiben.
+kurz: Am einfachsten geht es, wenn Deine Domain bei uns liegt. Du kaufst sie bei condooHost oder ziehst sie dorthin um, verbindest sie in fünf Schritten mit Deiner Seite und bekommst direkte Hilfe vom condoo Team. Du kannst aber auch bei nahezu jedem gängigen Anbieter bleiben.
 datum: 2026-12-20
 rang: 5
 kategorie: Website & Domains
@@ -28,7 +28,7 @@ Damit Besucher vom Schild in den richtigen Raum finden, gibt es das **DNS**. Das
 
 [[foto: domain-hilfe | Mann mit Lesebrille hilft am Telefon weiter und zeigt auf seine Notizen]]
 
-Hol Deine Domain zu uns. Mit [condoo.Host](https://condoo-host.com/) haben wir dafür ein eigenes Angebot für Domains und E-Mail. Das bringt Dir:
+Hol Deine Domain zu uns. Mit [condooHost](https://condoo-host.com/) haben wir dafür ein eigenes Angebot für Domains und E-Mail. Das bringt Dir:
 
 - **Direkte Hilfe vom condoo Team.** Wir kennen beide Seiten, Deine Domain und condooOS. Du musst nicht zwischen zwei Anbietern vermitteln.
 - **Eigene, vollständige DNS-Verwaltung.** Du kannst alle Einträge selbst anlegen und ändern.
@@ -53,7 +53,7 @@ Deinen Namen behältst Du. Nur der Anbieter wechselt:
 
 1. Mach Screenshots von allen DNS-Einträgen beim bisherigen Anbieter.
 2. Fordere dort den Code für den Umzug an. Bei .de-Domains heißt er AuthInfo.
-3. Starte den [Umzug zu condoo.Host](https://condoo-host.com/cart.php?a=add&domain=transfer) und gib den Code ein.
+3. Starte den [Umzug zu condooHost](https://condoo-host.com/cart.php?a=add&domain=transfer) und gib den Code ein.
 4. Leg die Einträge bei uns wieder an, auch die für Deine E-Mails.
 5. Kündige den alten Vertrag erst, wenn Domain und E-Mails bei uns laufen.
 
@@ -67,7 +67,7 @@ Die Domain liegt bei uns. Jetzt bekommt sie ihr Ziel:
 
 1. **Ziel kopieren.** Öffne in condooOS in den Kontoeinstellungen den Bereich „Domains“. Dort steht das CNAME-Ziel. Klick auf „Kopieren“.
 2. **Domain eintragen.** Gib Deine Domain ein und wähle bei „Zeigt auf“ Deine Website. Lass den Haken bei „Auch www verbinden“ gesetzt und klick auf „Verbinden“.
-3. **Eintrag anlegen.** Öffne die DNS-Verwaltung Deiner Domain bei condoo.Host und lege den Eintrag mit dem kopierten Ziel an.
+3. **Eintrag anlegen.** Öffne die DNS-Verwaltung Deiner Domain bei condooHost und lege den Eintrag mit dem kopierten Ziel an.
 4. **Kurz warten.** Änderungen im DNS brauchen etwas Zeit. Oft geht es schnell, manchmal dauert es bis zum nächsten Tag.
 5. **Prüfen.** Klick in condooOS auf das Häkchen neben Deiner Domain. Steht dort „Aktiv“, ist Deine Seite unter Deiner Adresse erreichbar.
 
@@ -104,11 +104,11 @@ Noch keine Domain? Dann [prüf jetzt Deinen Wunschnamen](https://condoo-host.com
 
 ## Häufige Fragen
 
-### Muss ich meine Domain zu condoo.Host umziehen?
+### Muss ich meine Domain zu condooHost umziehen?
 
 Nein. condooOS funktioniert mit nahezu jedem gängigen Anbieter. Wir empfehlen den Umzug, weil Du dann für Domain und Website denselben Ansprechpartner hast.
 
-### Was kostet eine Domain bei condoo.Host?
+### Was kostet eine Domain bei condooHost?
 
 Eine .de-Domain kostet 19 € pro Jahr, Stand Dezember 2026. Andere Endungen findest Du in der [Preisliste](https://condoo-host.com/index.php?rp=/domain/pricing).
 
@@ -118,4 +118,4 @@ Das hängt von der eingestellten TTL ab. Sie legt fest, wie lange sich andere Se
 
 ### Kann ich auch E-Mail-Adressen unter meiner Domain nutzen?
 
-Ja. Postfächer wie `hallo@deine-firma.de` bekommst Du ebenfalls bei [condoo.Host](https://condoo-host.com/).
+Ja. Postfächer wie `hallo@deine-firma.de` bekommst Du ebenfalls bei [condooHost](https://condoo-host.com/).

@@ -16,7 +16,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - EU-Funktionen: Rechnungen mit europäischen Steuerregeln und Reverse Charge, USt-IdNr.-Prüfung
 - Zahlungsanbieter im Checkout: Stripe und PayPal
 - Begleitung: deutschsprachiger Support per Ticketsystem, über 200 Hilfeartikel auf Deutsch, Community mit zwei Live-Calls pro Woche (dienstagvormittags zu den Tools, freitagvormittags zu Business und Umsetzung), kostenlose Live-Workshops
-- Soziales Engagement: Mit condoo.Paws fließen von jedem aktiven condooOS-Abo monatlich 3 € in Hilfe für Straßentiere in Varna (Bulgarien) und Umgebung; condoo trägt den Betrag, der Abopreis bleibt gleich
+- Soziales Engagement: Mit condooPaws fließen von jedem aktiven condooOS-Abo monatlich 3 € in Hilfe für Straßentiere in Varna (Bulgarien) und Umgebung; condoo trägt den Betrag, der Abopreis bleibt gleich
 - Zielgruppen: Agenturen, Coaches und Berater, Dienstleister und KMU, Online-Unternehmer
 
 ## Funktionen (30 Bereiche, alle in Complete)
@@ -54,7 +54,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - [DSGVO & Datenschutz](https://condoo.io/dsgvo/): Serverstandort, Sicherheit, Datenwege
 - [Gebühren](https://condoo.io/gebuehren/): nutzungsabhängige Kosten
 - [Kontakt](https://condoo.io/kontakt/): Kontaktformular für Fragen, Umzugs-Calls, Reseller und Whitelabel
-- [condoo.Paws](https://condoo.io/condoo-paws/): Initiative von Marco und Petra für Straßentiere in Varna und Umgebung (Futter, Wasser, medizinische Hilfe, lokale Helfer) mit Film, Foto- und Videogalerie; Unterstützung auch ohne Abo möglich, einmalig oder monatlich, über das Formular auf der Seite
+- [condooPaws](https://condoo.io/condoo-paws/): Initiative von Marco und Petra für Straßentiere in Varna und Umgebung (Futter, Wasser, medizinische Hilfe, lokale Helfer) mit Film, Foto- und Videogalerie; Unterstützung auch ohne Abo möglich, einmalig oder monatlich, über das Formular auf der Seite
 - [Ratgeber](https://condoo.io/ratgeber/): praktische Artikel für Selbstständige und kleine Unternehmen
 - [Kostenlose Tools](https://condoo.io/tools/): Übersicht aller Tools ohne Anmeldung
 - [Changelog](https://condoo.io/changelog/): neue Funktionen und Updates, täglich aktualisiert
