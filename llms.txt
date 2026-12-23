@@ -15,7 +15,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 - Datenhaltung: CRM-Kerndaten in Frankfurt am Main, eigene Datenbank je Account, TLS 1.2+; Double-Opt-in möglich; AVV verfügbar; KI-Verarbeitung kann außerhalb der EU stattfinden
 - EU-Funktionen: Rechnungen mit europäischen Steuerregeln und Reverse Charge, USt-IdNr.-Prüfung
 - Zahlungsanbieter im Checkout: Stripe und PayPal
-- Begleitung: deutschsprachiger Support per Ticketsystem, über 200 Hilfeartikel auf Deutsch, Community mit zwei Live-Calls pro Woche (dienstagvormittags zu den Tools, freitagvormittags zu Business und Umsetzung), kostenlose Live-Workshops
+- Begleitung: deutschsprachiger Support per Ticketsystem, über 250 Hilfeartikel auf Deutsch, Community mit zwei Live-Calls pro Woche (dienstagvormittags zu den Tools, freitagvormittags zu Business und Umsetzung), kostenlose Live-Workshops
 - Soziales Engagement: Mit condooPaws fließen von jedem aktiven condooOS-Abo monatlich 3 € in Hilfe für Straßentiere in Varna (Bulgarien) und Umgebung; condoo trägt den Betrag, der Abopreis bleibt gleich
 - Zielgruppen: Agenturen, Coaches und Berater, Dienstleister und KMU, Online-Unternehmer
 
