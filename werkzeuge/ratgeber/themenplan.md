@@ -14,7 +14,7 @@ Nach der Veröffentlichung: `- [x]` und Datum ans Zeilenende.
 
 ## Als Nächstes
 - [x] Was passiert mit einer Anfrage um 21 Uhr? Der Test, den Du heute machen kannst | Kunden gewinnen | nacht | anfrage-21-uhr | anfrage-nach-feierabend-test | 2026-12-22
-- [ ] Was kosten Deine acht Tools wirklich? Rechne es in 5 Minuten aus | Ordnung im Business | tools | tool-kosten | tool-kosten-berechnen
+- [x] Was kosten Deine acht Tools wirklich? Rechne es in 5 Minuten aus | Ordnung im Business | tools | tool-kosten | tool-kosten-berechnen | 2026-12-25
 - [ ] „Ich überleg’s mir“: Was Kunden damit wirklich meinen | Kunden gewinnen | ueberleg | ich-ueberlegs-mir | kunde-sagt-ich-ueberlegs-mir
 - [ ] KI am Telefon: Wo sie glänzt und wo Du besser selbst rangehst | KI im Alltag | telefon | ki-telefon-grenzen | ki-am-telefon-einsatz-und-grenzen
 - [ ] Nicht erschienen: So werden aus leeren Terminen wieder volle | Kunden gewinnen | kalender | termin-nicht-erschienen | termin-nicht-erschienen

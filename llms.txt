@@ -62,6 +62,7 @@ Anbieter: condoo Systems OOD, Rilski Manastir 68, 9022 Varna, Bulgarien (USt-IdN
 <!--#ratgeber-->
 ## Ratgeber
 
+- [Was kosten Deine acht Tools wirklich? Rechne es in 5 Minuten aus](https://condoo.io/ratgeber/tool-kosten-berechnen/): Website, Newsletter, CRM, Rechnungen: Was zahlst Du monatlich wirklich? Mit Arbeitsblatt, Rechenbeispiel und der Reihenfolge, in der Du sauber kündigst.
 - [Was passiert mit einer Anfrage um 21 Uhr? Der Test, den Du heute machen kannst](https://condoo.io/ratgeber/anfrage-nach-feierabend-test/): Was erlebt ein Kunde, der abends bei Dir anfragt? Mach den Test mit zweitem Handy, trag es in eine Tabelle ein und nimm die drei Vorlagen mit.
 - [Falsches Vorschaubild auf Facebook? So zeigt Dein Link das richtige](https://condoo.io/ratgeber/vorschaubild-beim-teilen/): Deine Seite ist neu, aber Facebook zeigt das alte Bild oder gar keins? So legst Du ein Vorschaubild fest und aktualisierst es im Sharing Debugger.
 - [Seite fertig: So kommt sie unter Deine eigene Domain](https://condoo.io/ratgeber/domain-verbinden/): Deine neue Seite ist fertig, jetzt fehlt die Adresse. So kaufst Du Deine Domain oder ziehst sie um, verbindest sie und hast alles aus einer Hand.
