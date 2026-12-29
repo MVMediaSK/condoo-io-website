@@ -127,3 +127,83 @@
   .sh-stage::after{background:linear-gradient(0deg,#0B1222 0%,#0B1222cc 12%,#0B122266 26%,#0B122200 45%);height:min(92vw,520px)}
 }
 .cm-links{display:flex;flex-wrap:wrap;gap:10px 28px}
+
+/* ===== Dashboard-Nachbau wie die echte App (app.condoo.io): Schriftzug, gruppiertes Menü, farbige Kennzahlen ===== */
+.sh .db{background:radial-gradient(90% 60% at 0 0,#B5E6E2 0,#B5E6E200 70%),radial-gradient(80% 55% at 0 100%,#CFC3F3 0,#CFC3F300 72%),radial-gradient(60% 60% at 100% 0,#C3DBFB 0,#C3DBFB00 75%),#DDEAFB;border-color:#CFDDF0}
+.sh .db-bar{border-radius:21px 21px 0 0;border-bottom-color:#ffffff80;background:#ffffff80}
+.sh .db .dots i:nth-child(1){background:#FF6B61}.sh .db .dots i:nth-child(2){background:#FDBE41}.sh .db .dots i:nth-child(3){background:#35C759}
+.sh .db-url{color:#5B6B82;white-space:nowrap}.sh .db-live{white-space:nowrap}
+.sh .db-body{grid-template-columns:216px minmax(0,1fr);min-height:0}
+.sh .db-nav{padding:16px 12px 12px;border:0;background:none;gap:0}
+.db-logo{display:block;width:172px;height:auto;margin:2px 4px 14px}
+.sh .db-ws{padding:7px 9px;margin-bottom:9px;border-color:#ffffffb3;border-radius:12px;background:#ffffff8c;box-shadow:0 1px 2px #1D3B7A12}
+.sh .db-ws .av{border-radius:9px}
+.sh .db-ws small{color:#5B6B82}
+.sh .db-sw{writing-mode:initial;line-height:0;color:#475467}
+.db-sw svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sh .db-search{margin-bottom:9px;border-color:#ffffffb3;border-radius:11px;background:#ffffff80;color:#6B7A90;white-space:nowrap}
+.sh .db-search kbd{color:#7C8AA0}
+.sh .db-ni{padding:5px 9px;border-radius:10px;color:#22304A;font-size:13px}
+.sh .db-ni svg{stroke:#2563EB}
+.sh .db-ni.on{padding-block:7.5px;background:linear-gradient(90deg,#0B8791,#2563EB 52%,#6D4FD8);color:#fff;font-weight:600;box-shadow:0 8px 18px -8px #2563EB99}
+.sh .db-ni.on svg{stroke:#fff}
+.db-lab{display:flex;align-items:center;gap:8px;margin:8px 4px 3px}
+.db-lab::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#9DBCEB,#9DBCEB00)}
+.db-lab b{padding:4px 7px;border:1px solid #BCD4FA;border-radius:7px;background:#D9E8FF;color:#1D55D0;font:700 8.5px/1 var(--sans);letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.sh .db-sep{border-top-color:#A9C3EC;margin:8px 6px}
+.db-hd{display:grid;grid-template-columns:1fr 1fr;margin-top:auto;padding:3px;border-radius:11px;background:#ffffff66}
+.db-hd i{display:grid;place-items:center;height:27px;border-radius:9px;color:#5B6B82}
+.db-hd i.on{background:#fff;color:#2563EB;box-shadow:0 1px 3px #1D3B7A26}
+.db-hd svg,.db-ics svg,.db-kic svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sh .db-user{margin:9px 0 0}
+.db-user img{width:30px;height:30px;border-radius:9px;object-fit:cover;background:#DCE8FA}
+.db-panel{display:flex;flex-direction:column;min-width:0;margin:8px 8px 8px 0;border:1px solid #fff;border-radius:18px;background:linear-gradient(180deg,#F7FBFF,#EDF4FE);box-shadow:0 10px 30px -18px #1D3B7A66}
+.db-top{display:flex;align-items:center;gap:14px;height:48px;padding:0 18px;border-bottom:1px solid #DCE7F6}
+.db-top .db-logo{display:none;width:132px;margin:0}
+.db-tabs{display:flex;align-items:center;gap:20px;font-weight:500;font-size:12.5px;color:#22304A;white-space:nowrap}
+.db-tabs b{padding:7px 12px;border-radius:99px;background:#DCE9FF;color:#1D55D0;font-weight:600}
+.db-ics{display:flex;gap:16px;margin-left:auto;color:#475E80}
+.db-inh{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 236px}
+.sh .db-main{display:flex;flex-direction:column;padding:20px 18px 20px 20px}
+.sh .db-pipe{flex:1;display:flex;flex-direction:column}
+.sh .db-cols{flex:1}
+.sh .db-side{padding:20px 18px 20px 0}
+.sh .db-range{background:#fff;border-color:#DCE7F6}
+.sh .db-kpi{overflow:hidden;border:0;border-radius:16px;color:#fff;box-shadow:0 14px 26px -18px #1D3B7A}
+.db-kpi.k1{background:radial-gradient(70% 90% at 100% 100%,#4FB3BC,#4FB3BC00),linear-gradient(120deg,#0A7C78,#0B8593)}
+.db-kpi.k2{background:radial-gradient(70% 90% at 100% 100%,#4C9BEE,#4C9BEE00),linear-gradient(120deg,#0C74AE,#1669D3)}
+.db-kpi.k3{background:radial-gradient(70% 90% at 100% 100%,#7F78E6,#7F78E600),linear-gradient(120deg,#1F62E6,#4653DC)}
+.sh .db-kpi small{padding-right:34px;color:#fff;font-weight:600;font-size:12px}
+.sh .db-kpi>b{color:#fff;font-weight:600}
+.db-kic{position:absolute;top:11px;right:11px;display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:#ffffff2e}
+.db-kic svg{width:15px;height:15px}
+.sh .db-up{top:47px;right:11px;background:#ffffff2e;color:#fff}
+.sh .db-bars i{background:#ffffff59}.sh .db-bars i.hi{background:#fff}
+.db-kpi #sp-g stop{stop-color:#fff}.sh .db-kpi .db-line{stroke:#fff}
+.sh .db-week i{background:#ffffff26;color:#fff}.sh .db-week i.on{background:#fff;color:#2F55D8}
+.sh .db-col{background:#E6EEFA}
+.sh .db-col-h em,.sh .db-pipe-h span{color:#5B6B82}
+.sh .db-card{border-color:#fff;box-shadow:0 2px 6px -2px #1D3B7A26}
+.sh .db-card.won{border-color:#BFE6DE}
+.sh .db-box{border-color:#fff;box-shadow:0 2px 8px -4px #1D3B7A26}
+.sh .db-box-h,.sh .db-date{color:#5B6B82}
+.sh .db-toast.t1{left:50%;bottom:26px}
+@media (max-width:1180px){.db-tabs span:last-child{display:none}}
+@media (max-width:1080px){
+  .sh .db-body{grid-template-columns:minmax(0,1fr)}
+  .db-panel{margin:8px}
+  .db-top .db-logo{display:block}
+}
+@media (max-width:860px){
+  .db-inh{grid-template-columns:minmax(0,1fr)}
+  .db-tabs{display:none}
+  .sh .db-side{padding:0 20px 34px}
+}
+@media (max-width:560px){
+  .sh .db-bar{gap:10px;padding:0 13px;border-radius:15px 15px 0 0}.sh .db-url{letter-spacing:-.04em}
+  .db-panel{margin:6px;border-radius:13px}
+  .db-top{padding:0 13px}.db-top .db-logo{width:118px}.db-ics{gap:13px}
+  .sh .db-main{padding:16px 13px}
+  .sh .db-side{padding:0 13px 34px}
+  .sh .db-up{position:static;margin-top:6px}
+}
